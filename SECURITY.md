@@ -1,20 +1,44 @@
 # Security Policy
 
+> This project follows the [Zairakai Global Security Policy][handbook-security].  
+> Please refer to it for standard protections, response timeline, and contact information.
+
+---
+
 ## Supported Versions
 
-Only the latest version of this browser extension currently receives security updates.
+Only the latest version of this extension receives security updates.
 
-| Version | Supported          |
-| ------- | ------------------ |
-| 1.x     | :white_check_mark: |
+---
 
-## Reporting a Vulnerability
+## Reporting Vulnerabilities
 
-If you discover a security vulnerability within this project, please **do not** open a public issue.
+| Channel | Description | Contact / Link |
+| :--- | :--- | :--- |
+| **Issues** | For non-sensitive issues (bugs, public vulnerabilities). | [Open Issue][issues] |
+| **Email** | Private contact, for a vulnerability. | `stanislas.p@the-white-rabbits.fr` |
 
-Instead, report it privately through GitHub:
-1. Go to the **Security** tab of this repository.
-2. Click **Report a vulnerability**.
-3. Fill out the details including steps to reproduce, potential impact, and any proposed fixes.
+Please **do not disclose vulnerabilities publicly** until they have been reviewed.
 
-You will receive an answer as soon as possible.
+---
+
+## Security Features
+
+| Layer | Protection |
+| :--- | :--- |
+| **Permissions** | The manifest asks for the least: what the extension does not use is not requested. |
+| **Code** | No remote code: everything that runs is in the package. Strict TypeScript and ESLint. |
+| **Data** | The settings stay in the storage of the browser; nothing is sent anywhere. |
+| **Supply chain** | Dependencies are updated and audited automatically; commits and tags are signed. |
+| **CI** | The quality gate, the tests in a real browser and the zips are made by the pipeline. |
+
+---
+
+## Security Scope
+
+`Teams Auto Presence`: Switches your Microsoft Teams presence on a schedule: work, lunch break and outside hours.
+
+---
+
+[handbook-security]: https://gitlab.com/zairakai/handbook/-/blob/main/SECURITY.md
+[issues]: https://github.com/Stanislas-Poisson/teams-auto-presence/issues
