@@ -132,7 +132,61 @@ function withHost(dir, host) {
 
 // Starts the browser with the extension loaded, and returns the driver and the base address of its pages. With `host`,
 // the extension also works on that host.
-export async function launch({ host } = {}) {
+//
+// On a busy runner a start can hang for good (a driver to download, a browser that does not answer), and the whole suite
+// then waits for its limit. A start that does not answer in time is given up and tried again; a browser that answers too
+// late is closed, so that nothing keeps the tests from ending.
+const START_TIMEOUT = 90_000
+const START_ATTEMPTS = 3
+
+export async function launch(options = {}) {
+  let lastError
+
+  for (let attempt = 1; attempt <= START_ATTEMPTS; attempt++) {
+    let abandoned = false
+    const started = start(options)
+
+    started.then(
+      async (result) => {
+        if (abandoned) {
+          await quitBrowser(result.driver)
+        }
+      },
+      () => {},
+    )
+
+    let timer
+
+    try {
+      return await Promise.race([
+        started,
+        new Promise((_, reject) => {
+          timer = setTimeout(
+            () =>
+              reject(
+                new Error(
+                  `${browser} did not start in ${START_TIMEOUT / 1000}s`,
+                ),
+              ),
+            START_TIMEOUT,
+          )
+        }),
+      ])
+    } catch (error) {
+      abandoned = true
+      lastError = error
+      console.warn(
+        `start ${attempt} of ${START_ATTEMPTS} failed: ${error.message}`,
+      )
+    } finally {
+      clearTimeout(timer)
+    }
+  }
+
+  throw lastError
+}
+
+async function start({ host } = {}) {
   const dir = host ? withHost(buildDir(), host) : buildDir()
 
   if (browser === 'firefox') {
