@@ -1,0 +1,142 @@
+{
+  "ext": {
+    "name": "Teams Auto Presence",
+    "description": "Ngarobih kahadiran anjeun di Microsoft Teams numutkeun jadwal: gawé, istirahat dahar beurang jeung di luar jam gawé."
+  },
+  "options": {
+    "title": "Setélan",
+    "enabled": "Diaktifkeun",
+    "enabledHelp": "Pareuman otomatisasi tanpa miceun éksténsi. Teams tetep sakumaha adana.",
+    "language": "Basa",
+    "languageAuto": "Tuturkeun panyungsi",
+    "languageUnreviewed": "Tarjamahan ieu acan dipariksa ku jalma nu nyarita basa éta. Bisa jadi aya kasalahan.",
+    "languageReport": "Laporkeun kasalahan",
+    "languageEdit": "Pikeun dibenerkeun dina koropak",
+    "debug": "Log debug",
+    "debugHelp": "Nyimpen log ngeunaan naon anu dilakukeun éksténsi di Teams, dipidangkeun dina tampilan Log debug, sarta nulis leuwih loba rincian dina konsol kaca Teams. Pareum sacara baku.",
+    "saved": "Disimpen.",
+    "navigation": "Bagian setélan",
+    "about": "Ngeunaan"
+  },
+  "about": {
+    "text": "Ngarobih kahadiran anjeun di Microsoft Teams numutkeun jadwal, supados status anjeun nuturkeun poé anjeun. Maca token sési Teams dina mémori pikeun nelepon layanan kahadiran Teams, sarta euweuh nu kaluar ti panyungsi anjeun iwal telepon éta.",
+    "project": "Proyék",
+    "source": "Kode sumber",
+    "issues": "Laporkeun masalah",
+    "privacy": "Kawijakan privasi",
+    "licence": "Lisénsi MIT",
+    "version": "Vérsi :version",
+    "website": "Situs wéb",
+    "support": "Rojong streaming",
+    "madeBy": "Dijieun ku Stanislas Poisson (Zairakai)",
+    "profiles": "Mendakan abdi",
+    "footerTitle": "Ngeunaan nu nyieun",
+    "footerText": "Stanislas Poisson, pamekar fullstack senior, ngawangun ékosistem Zairakai sacara kabuka tur ngoding langsung di Twitch.",
+    "group": "Grup Zairakai"
+  },
+  "debug": {
+    "title": "Log debug",
+    "record": "Rékam log",
+    "on": "Log hurung.",
+    "off": "Log dipareuman. Teu aya anu direkam.",
+    "clear": "Hapus",
+    "empty": "Can aya nu dirékam."
+  },
+  "appearance": {
+    "title": "Tampilan",
+    "help": "Warna, kontras, gerak, jeung téks, supaya anjeun bisa ningali jeung maca kalayan hadé. Unggal kaca éksténsi nurut kana pilihan ieu.",
+    "themeLabel": "Téma",
+    "theme": {
+      "auto": "Tuturkeun sistem",
+      "light": "Caang",
+      "dark": "Poék"
+    },
+    "visionLabel": "Panénjoan warna",
+    "vision": {
+      "standard": "Baku",
+      "red-green": "Buta warna beureum-héjo",
+      "blue-yellow": "Buta warna biru-koneng",
+      "monochrome": "Tanpa warna"
+    },
+    "contrastLabel": "Kontras",
+    "contrast": {
+      "auto": "Tuturkeun sistem",
+      "standard": "Baku",
+      "high": "Luhur"
+    },
+    "motionLabel": "Gerak",
+    "motion": {
+      "auto": "Tuturkeun sistem",
+      "reduce": "Dikurangan"
+    },
+    "scaleLabel": "Ukuran téks",
+    "spacingLabel": "Jarak téks",
+    "spacing": {
+      "default": "Biasa",
+      "wide": "Lega",
+      "wcag": "Minimum WCAG 1.4.12",
+      "widest": "Pangleguna"
+    },
+    "previewTitle": "Pratayang",
+    "previewHelp": "Kieu tampilan kaca jeung pilihan anjeun. Unggal parobahan langsung katingali di dieu.",
+    "previewText": "Ieu paragraf conto, pikeun meunteun ukuran téks jeung jarak antara hurup, kecap, jeung baris.",
+    "previewLink": "Tumbu",
+    "previewPrimary": "Aksi utama",
+    "previewSecondary": "Aksi sejen",
+    "palette": "Warna",
+    "primary": "Utama",
+    "success": "Hasil",
+    "warning": "Peringatan",
+    "error": "Kasalahan",
+    "info": "Inpormasi",
+    "successText": "Setélan geus disimpen.",
+    "warningText": "Éksténsi bakal dimuat deui.",
+    "errorText": "Nilaina aya di luar rentang.",
+    "infoText": "Parobahan lumaku langsung."
+  },
+  "status": {
+    "available": "Sayogi",
+    "busy": "Sibuk",
+    "doNotDisturb": "Ulah ngaganggu",
+    "beRightBack": "Geura balik",
+    "away": "Jauh",
+    "offline": "Offline"
+  },
+  "schedule": {
+    "title": "Jadwal",
+    "help": "Status nu disetél ku éksténsi di Teams pikeun unggal bagian poé. Dina Saptu jeung Minggu, status di luar jam gawé lumaku sapopoé.",
+    "times": "Waktu",
+    "workStart": "Awal poé",
+    "lunchStart": "Awal istirahat dahar beurang",
+    "lunchEnd": "Tungtung istirahat dahar beurang",
+    "workEnd": "Tungtung poé",
+    "order": "Opat waktu kudu nuturkeun urutan poé.",
+    "statuses": "Status",
+    "duringWork": "Nalika digawé",
+    "duringLunch": "Nalika istirahat dahar beurang",
+    "afterWork": "Di luar jam gawé jeung sabtu-minggu",
+    "afterWorkHelp": "Lumaku saméméh awal poé, sanggeus tungtung poé, jeung sapopoé dina Saptu jeung Minggu.",
+    "save": "Simpen",
+    "reset": "Setél ulang ka baku",
+    "resetDone": "Nilai baku geus balik.",
+    "errorFill": "Eusian kabéh opat waktu.",
+    "errorOrder": "Opat waktu kudu nuturkeun urutan poé: awal, awal dahar beurang, tungtung dahar beurang, tungtung."
+  },
+  "popup": {
+    "off": "Otomatisasi pareum. Teams tetep sakumaha adana.",
+    "accessNeeded": "Éksténsi peryogi idin anjeun pikeun digawé di Teams (Firefox nyuhunkeunana tinimbang méré éta waktu instalasi).",
+    "grantAccess": "Idinan aksés ka Teams",
+    "accessGranted": "Aksés dipasihan: muat deui tab Teams anjeun.",
+    "paused": "Eureun samentara: aya parobahan nu dilakukeun di Teams. Éksténsi nyokot deui dina parobahan jadwal salajengna, atawa langsung ku tombol di handap.",
+    "target": "Status jadwal",
+    "lastApplied": "Status panungtungan nu disetél",
+    "token": "Sési Teams",
+    "captured": "katewak",
+    "notCaptured": "teu katewak",
+    "resume": "Neruskeun otomatisasi",
+    "resumeSent": "Lanjut geus dikirim.",
+    "noTab": "Euweuh tab Teams nu muka.",
+    "debug": "Mode debug",
+    "configure": "Jadwal jeung setélan"
+  }
+}

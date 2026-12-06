@@ -1,0 +1,142 @@
+{
+  "ext": {
+    "name": "Teams Auto Presence",
+    "description": "Inochinja kuvapo kwako muMicrosoft Teams zvichienderana nechirongwa: basa, kuzorora masikati uye kunze kwenguva yebasa."
+  },
+  "options": {
+    "title": "Masetingi",
+    "enabled": "Yakadzikwa",
+    "enabledHelp": "Inodzima kuita zvega pasina kubvisa chiwedzera. Teams inoramba yakadaro.",
+    "language": "Mutauro",
+    "languageAuto": "Tevera brauza",
+    "languageUnreviewed": "Shanduro iyi haina kutarisirwa nemunhu anotaura mutauro uyu. Inogona kunge ine mhosva.",
+    "languageReport": "Ratidza kukanganisa",
+    "languageEdit": "Chigadzirise mufaera",
+    "debug": "Rekodhi yekugadzirisa",
+    "debugHelp": "Inochengeta rekodhi yezvinoitwa nechiwedzera muTeams, inoratidzwa muchiratidziro cheRekodhi yekugadzirisa, uye inonyora ruzivo rwakawanda muconsole yepeji reTeams. Yakadzimwa nenzira yakasarudzwa.",
+    "saved": "Yachengetwa.",
+    "navigation": "Zvikamu zvemasetingi",
+    "about": "Nezve"
+  },
+  "about": {
+    "text": "Inochinja kuvapo kwako muMicrosoft Teams zvichienderana nechirongwa, kuti mamiriro ako atevere zuva rako. Inoverenga chiratidzo chesvondo reTeams mundangariro kuti ishevedze sevhisi yekuvapo yeTeams, uye hapana chinobuda mubrowzer yako kunze kwekufona uku.",
+    "project": "Purojekiti",
+    "source": "Kodhi yemuvhiri",
+    "issues": "Ratidza dambudziko",
+    "privacy": "Mutemo wekuvanzika",
+    "licence": "Rezinesi yeMIT",
+    "version": "Vhezheni :version",
+    "website": "Webhusaiti",
+    "support": "Tsigira stream",
+    "madeBy": "Yakagadzirwa naStanislas Poisson (Zairakai)",
+    "profiles": "Ndiwanei",
+    "footerTitle": "Nezve munyori",
+    "footerText": "Stanislas Poisson, mugadziri wefullstack mukuru, anovaka nzira yeZairakai pachena uye anoinyora zvakananga paTwitch.",
+    "group": "Boka reZairakai"
+  },
+  "debug": {
+    "title": "Rekodhi yekugadzirisa",
+    "record": "Nyora log",
+    "on": "Rekodhi yakaiswa.",
+    "off": "Log yakadzimwa. Hapana chinonyorwa.",
+    "clear": "Bvisa",
+    "empty": "Hapana chakanyorwa parizvino."
+  },
+  "appearance": {
+    "title": "Kuonekwa",
+    "help": "Mavara, musiyano wechiedza, kufamba nezvinyorwa, kuti uone uye uverenge zvakanaka. Peji rimwe nerimwe rechiwedzero rinotevera sarudzo idzi.",
+    "themeLabel": "Dingindira",
+    "theme": {
+      "auto": "Tevera sisitimu",
+      "light": "Rinopenya",
+      "dark": "Rima"
+    },
+    "visionLabel": "Kuona mavara",
+    "vision": {
+      "standard": "Zvakajairika",
+      "red-green": "Kuoma kuona mavara tsvuku-girini",
+      "blue-yellow": "Kuoma kuona mavara bhuruu-yero",
+      "monochrome": "Pasina ruvara"
+    },
+    "contrastLabel": "Musiyano wechiedza",
+    "contrast": {
+      "auto": "Tevera sisitimu",
+      "standard": "Zvakajairika",
+      "high": "Wepamusoro"
+    },
+    "motionLabel": "Kufamba",
+    "motion": {
+      "auto": "Tevera sisitimu",
+      "reduce": "Kwakaderedzwa"
+    },
+    "scaleLabel": "Kukura kwezvinyorwa",
+    "spacingLabel": "Nzvimbo yezvinyorwa",
+    "spacing": {
+      "default": "Yakajairika",
+      "wide": "Yakafara",
+      "wcag": "Shoma yeWCAG 1.4.12",
+      "widest": "Yakafara kupfuura dzose"
+    },
+    "previewTitle": "Kutarisa kwekutanga",
+    "previewHelp": "Izvi ndizvo zvinoitika mapeji nesarudzo dzako. Shanduko imwe neimwe inoonekwa pano ipapo.",
+    "previewText": "Ichi ndicho chikamu chekuenzanisira, chekuongorora kukura kwezvinyorwa nenzvimbo iri pakati pemavara, mazwi nemitsara.",
+    "previewLink": "Chinongedzo",
+    "previewPrimary": "Basa guru",
+    "previewSecondary": "Rimwe basa",
+    "palette": "Mavara",
+    "primary": "Epakutanga",
+    "success": "Kubudirira",
+    "warning": "Yambiro",
+    "error": "Kukanganisa",
+    "info": "Ruzivo",
+    "successText": "Setingi yachengetwa.",
+    "warningText": "Chiwedzera chichatorwa zvakare.",
+    "errorText": "Kukosha kuri kunze kwerukoko.",
+    "infoText": "Shanduko inoshanda pakarepo."
+  },
+  "status": {
+    "available": "Ndiripo",
+    "busy": "Ndakabatikana",
+    "doNotDisturb": "Musandinetsa",
+    "beRightBack": "Ndichadzoka nokukurumidza",
+    "away": "Handipo",
+    "offline": "Haapo paindaneti"
+  },
+  "schedule": {
+    "title": "Chirongwa",
+    "help": "Mamiriro anoiswa nechiwedzera muTeams kuchikamu chimwe nechimwe chezuva. Muchitatu nemuSvondo, mamiriro ekunze kwenguva yebasa anoshanda zuva rose.",
+    "times": "Nguva",
+    "workStart": "Kutanga kwezuva",
+    "lunchStart": "Kutanga kwekuzorora masikati",
+    "lunchEnd": "Kupera kwekuzorora masikati",
+    "workEnd": "Kupera kwezuva",
+    "order": "Nguva ina dzinofanira kutevedzera kurongeka kwezuva.",
+    "statuses": "Mamiriro",
+    "duringWork": "Panguva yebasa",
+    "duringLunch": "Panguva yekuzorora masikati",
+    "afterWork": "Kunze kwenguva yebasa nemhedziso yevhiki",
+    "afterWorkHelp": "Inoshanda pamberi pekutanga kwezuva, mushure mekupera kwezuva, uye zuva rose muChitanhatu neSvondo.",
+    "save": "Chengeta",
+    "reset": "Dzorera kune zvakasarudzwa",
+    "resetDone": "Zvakasarudzwa zvadzoka.",
+    "errorFill": "Zadza nguva ina dzose.",
+    "errorOrder": "Nguva ina dzinofanira kutevedzera kurongeka kwezuva: kutanga, kutanga masikati, kupera masikati, kupera."
+  },
+  "popup": {
+    "off": "Kuita zvega kwadzimwa. Teams inoramba yakadaro.",
+    "accessNeeded": "Chiwedzera chinoda mvumo yako kuti ishande muTeams (Firefox inoikumbira panzvimbo pokuipa panguva yekuisa).",
+    "grantAccess": "Pa mvumo yekupinda muTeams",
+    "accessGranted": "Mvumo yekupinda yapiwa: tora zvakare tebhu yako yeTeams.",
+    "paused": "Yamiswa: shanduko yaitwa muTeams. Chiwedzera chichatora zvakare pashanduko inotevera yechirongwa, kana pakarepo nebhatani riri pazasi.",
+    "target": "Mamiriro echirongwa",
+    "lastApplied": "Mamiriro ekupedzisira akaiswa",
+    "token": "Svondo reTeams",
+    "captured": "rakabatwa",
+    "notCaptured": "harina kubatwa",
+    "resume": "Enderera mberi nekuita zvega",
+    "resumeSent": "Kuenderera mberi kwatumirwa.",
+    "noTab": "Hakuna tebhu yeTeams yakavhurwa.",
+    "debug": "Modhi yekugadzirisa",
+    "configure": "Chirongwa nezvirongwa"
+  }
+}

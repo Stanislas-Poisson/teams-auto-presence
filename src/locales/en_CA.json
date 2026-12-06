@@ -1,0 +1,142 @@
+{
+  "ext": {
+    "name": "Teams Auto Presence",
+    "description": "Switches your Microsoft Teams presence on a schedule: work, lunch break and outside hours."
+  },
+  "options": {
+    "title": "Settings",
+    "enabled": "Enabled",
+    "enabledHelp": "Turn the automation off without removing the extension. Teams is left as it is.",
+    "language": "Language",
+    "languageAuto": "Follow the browser",
+    "languageUnreviewed": "This translation was not checked by a person who speaks the language. It may contain mistakes.",
+    "languageReport": "Report a mistake",
+    "languageEdit": "Fix it in the file",
+    "debug": "Debug log",
+    "debugHelp": "Keep a log of what the extension does on Teams, shown in the Debug log view, and write more details in the console of the Teams page. Off by default.",
+    "saved": "Saved.",
+    "navigation": "Settings sections",
+    "about": "About"
+  },
+  "about": {
+    "text": "Switches your Microsoft Teams presence on a schedule, so that your status follows your day. It reads the session token of Teams in memory to call the presence service of Teams, and nothing leaves your browser except that call.",
+    "project": "Project",
+    "source": "Source",
+    "issues": "Report an issue",
+    "privacy": "Privacy policy",
+    "licence": "MIT licence",
+    "version": "Version :version",
+    "website": "Website",
+    "support": "Support the stream",
+    "madeBy": "Made by Stanislas Poisson (Zairakai)",
+    "profiles": "Find me",
+    "footerTitle": "About the author",
+    "footerText": "Stanislas Poisson, a senior fullstack developer, builds the Zairakai ecosystem in the open and live-codes it on Twitch.",
+    "group": "The Zairakai group"
+  },
+  "debug": {
+    "title": "Debug log",
+    "record": "Record the log",
+    "on": "The log is on.",
+    "off": "The log is off. Nothing is recorded.",
+    "clear": "Clear",
+    "empty": "Nothing logged yet."
+  },
+  "appearance": {
+    "title": "Appearance",
+    "help": "Colours, contrast, movement and text, for the way you see and read best. Each page of the extension follows these choices.",
+    "themeLabel": "Theme",
+    "theme": {
+      "auto": "Follow the system",
+      "light": "Light",
+      "dark": "Dark"
+    },
+    "visionLabel": "Colour vision",
+    "vision": {
+      "standard": "Standard",
+      "red-green": "Red-green colour blindness",
+      "blue-yellow": "Blue-yellow colour blindness",
+      "monochrome": "No colour"
+    },
+    "contrastLabel": "Contrast",
+    "contrast": {
+      "auto": "Follow the system",
+      "standard": "Standard",
+      "high": "High"
+    },
+    "motionLabel": "Movement",
+    "motion": {
+      "auto": "Follow the system",
+      "reduce": "Reduced"
+    },
+    "scaleLabel": "Text size",
+    "spacingLabel": "Text spacing",
+    "spacing": {
+      "default": "Usual",
+      "wide": "Wide",
+      "wcag": "Minimum of WCAG 1.4.12",
+      "widest": "Widest"
+    },
+    "previewTitle": "Preview",
+    "previewHelp": "What the pages look like with your choices. Every change shows here at once.",
+    "previewText": "This is a sample paragraph, to judge the size of the text and the space between the letters, the words and the lines.",
+    "previewLink": "A link",
+    "previewPrimary": "Main action",
+    "previewSecondary": "Other action",
+    "palette": "Colours",
+    "primary": "Primary",
+    "success": "Success",
+    "warning": "Warning",
+    "error": "Error",
+    "info": "Information",
+    "successText": "The setting was saved.",
+    "warningText": "The extension will reload.",
+    "errorText": "The value is out of range.",
+    "infoText": "The change applies at once."
+  },
+  "status": {
+    "available": "Available",
+    "busy": "Busy",
+    "doNotDisturb": "Do not disturb",
+    "beRightBack": "Be right back",
+    "away": "Away",
+    "offline": "Offline"
+  },
+  "schedule": {
+    "title": "Schedule",
+    "help": "The status that the extension sets on Teams for each part of the day. On Saturday and Sunday, the outside hours status applies all day.",
+    "times": "Times",
+    "workStart": "Start of day",
+    "lunchStart": "Lunch break start",
+    "lunchEnd": "Lunch break end",
+    "workEnd": "End of day",
+    "order": "The four times must follow the order of the day.",
+    "statuses": "Statuses",
+    "duringWork": "During work",
+    "duringLunch": "During the lunch break",
+    "afterWork": "Outside hours and weekend",
+    "afterWorkHelp": "Applied before the start of the day, after the end of the day, and all day on Saturday and Sunday.",
+    "save": "Save",
+    "reset": "Reset to the defaults",
+    "resetDone": "The defaults are back.",
+    "errorFill": "Fill in the four times.",
+    "errorOrder": "The four times must follow the order of the day: start, lunch start, lunch end, end."
+  },
+  "popup": {
+    "off": "The automation is off. Teams is left as it is.",
+    "accessNeeded": "The extension needs your permission to work on Teams (Firefox asks for it instead of granting it at install).",
+    "grantAccess": "Allow access to Teams",
+    "accessGranted": "Access granted: reload your Teams tab.",
+    "paused": "Paused: a change was made in Teams. The extension takes over again at the next change of the schedule, or at once with the button below.",
+    "target": "Status of the schedule",
+    "lastApplied": "Last status set",
+    "token": "Teams session",
+    "captured": "captured",
+    "notCaptured": "not captured",
+    "resume": "Resume the automation",
+    "resumeSent": "Resume sent.",
+    "noTab": "No Teams tab is open.",
+    "debug": "Debug mode",
+    "configure": "Schedule and settings"
+  }
+}

@@ -1,0 +1,142 @@
+{
+  "ext": {
+    "name": "Teams Auto Presence",
+    "description": "Ndryshon praninë tënde në Microsoft Teams sipas një orari: punë, pushim dreke dhe jashtë orarit."
+  },
+  "options": {
+    "title": "Cilësimet",
+    "enabled": "Aktivizuar",
+    "enabledHelp": "E çaktivizon automatizimin pa e hequr zgjerimin. Teams mbetet siç është.",
+    "language": "Gjuha",
+    "languageAuto": "Ndiq shfletuesin",
+    "languageUnreviewed": "Ky përkthim nuk është kontrolluar nga një person që flet gjuhën. Mund të përmbajë gabime.",
+    "languageReport": "Raporto një gabim",
+    "languageEdit": "Korrigjo në skedar",
+    "debug": "Regjistri i korrigjimit",
+    "debugHelp": "Mban një regjistër të asaj që bën zgjerimi në Teams, të shfaqur në pamjen Regjistri i korrigjimit, dhe shkruan më shumë detaje në konsolën e faqes së Teams. Si parazgjedhje i çaktivizuar.",
+    "saved": "U ruajt.",
+    "navigation": "Seksionet e cilësimeve",
+    "about": "Rreth"
+  },
+  "about": {
+    "text": "Ndryshon praninë tënde në Microsoft Teams sipas një orari, që statusi yt të ndjekë ditën tënde. Lexon në memorie shenjën e sesionit të Teams për të thirrur shërbimin e pranisë së Teams, dhe asgjë nuk del nga shfletuesi yt përveç kësaj thirrjeje.",
+    "project": "Projekti",
+    "source": "Kodi burimor",
+    "issues": "Raporto një problem",
+    "privacy": "Politika e privatësisë",
+    "licence": "Licenca MIT",
+    "version": "Versioni :version",
+    "website": "Faqja e internetit",
+    "support": "Mbështet transmetimin",
+    "madeBy": "Krijuar nga Stanislas Poisson (Zairakai)",
+    "profiles": "Më gjeni",
+    "footerTitle": "Rreth autorit",
+    "footerText": "Stanislas Poisson, zhvillues fullstack i lartë, ndërton ekosistemin Zairakai hapur dhe e programon drejtpërdrejt në Twitch.",
+    "group": "Grupi Zairakai"
+  },
+  "debug": {
+    "title": "Regjistri i korrigjimit",
+    "record": "Regjistro ditarin",
+    "on": "Regjistri është i aktivizuar.",
+    "off": "Ditari është i çaktivizuar. Asgjë nuk regjistrohet.",
+    "clear": "Pastro",
+    "empty": "Ende asgjë e regjistruar."
+  },
+  "appearance": {
+    "title": "Pamja",
+    "help": "Ngjyra, kontrast, lëvizje dhe tekst, që të shihni e të lexoni sa më mirë. Çdo faqe e shtesës ndjek këto zgjedhje.",
+    "themeLabel": "Tema",
+    "theme": {
+      "auto": "Ndiq sistemin",
+      "light": "E çelët",
+      "dark": "E errët"
+    },
+    "visionLabel": "Shikimi i ngjyrave",
+    "vision": {
+      "standard": "Standard",
+      "red-green": "Daltonizëm i kuq-gjelbër",
+      "blue-yellow": "Daltonizëm i kaltër-verdhë",
+      "monochrome": "Pa ngjyrë"
+    },
+    "contrastLabel": "Kontrasti",
+    "contrast": {
+      "auto": "Ndiq sistemin",
+      "standard": "Standard",
+      "high": "I lartë"
+    },
+    "motionLabel": "Lëvizja",
+    "motion": {
+      "auto": "Ndiq sistemin",
+      "reduce": "E reduktuar"
+    },
+    "scaleLabel": "Madhësia e tekstit",
+    "spacingLabel": "Hapësira e tekstit",
+    "spacing": {
+      "default": "E zakonshme",
+      "wide": "E gjerë",
+      "wcag": "Minimumi i WCAG 1.4.12",
+      "widest": "Më e gjerë"
+    },
+    "previewTitle": "Pamja paraprake",
+    "previewHelp": "Kështu duken faqet me zgjedhjet tuaja. Çdo ndryshim shfaqet këtu menjëherë.",
+    "previewText": "Ky është një paragraf shembull, për të gjykuar madhësinë e tekstit dhe hapësirën midis shkronjave, fjalëve dhe rreshtave.",
+    "previewLink": "Një lidhje",
+    "previewPrimary": "Veprimi kryesor",
+    "previewSecondary": "Veprim tjetër",
+    "palette": "Ngjyrat",
+    "primary": "Parësore",
+    "success": "Sukses",
+    "warning": "Paralajmërim",
+    "error": "Gabim",
+    "info": "Informacion",
+    "successText": "Cilësimi u ruajt.",
+    "warningText": "Zgjerimi do të ringarkohet.",
+    "errorText": "Vlera është jashtë kufijve.",
+    "infoText": "Ndryshimi zbatohet menjëherë."
+  },
+  "status": {
+    "available": "I disponueshëm",
+    "busy": "I zënë",
+    "doNotDisturb": "Mos shqetëso",
+    "beRightBack": "Kthehem menjëherë",
+    "away": "Larg",
+    "offline": "Jashtë linje"
+  },
+  "schedule": {
+    "title": "Orari",
+    "help": "Statusi që zgjerimi vendos në Teams për çdo pjesë të ditës. Të shtunën dhe të dielën, statusi jashtë orarit vlen gjithë ditën.",
+    "times": "Orët",
+    "workStart": "Fillimi i ditës",
+    "lunchStart": "Fillimi i pushimit të drekës",
+    "lunchEnd": "Fundi i pushimit të drekës",
+    "workEnd": "Fundi i ditës",
+    "order": "Katër orët duhet të ndjekin radhën e ditës.",
+    "statuses": "Statuset",
+    "duringWork": "Gjatë punës",
+    "duringLunch": "Gjatë pushimit të drekës",
+    "afterWork": "Jashtë orarit dhe fundjavë",
+    "afterWorkHelp": "Zbatohet përpara fillimit të ditës, pas fundit të ditës dhe gjithë ditën të shtunën dhe të dielën.",
+    "save": "Ruaj",
+    "reset": "Rivendos në vlerat e paracaktuara",
+    "resetDone": "Vlerat e paracaktuara u kthyen.",
+    "errorFill": "Plotëso të katër orët.",
+    "errorOrder": "Katër orët duhet të ndjekin radhën e ditës: fillimi, fillimi i drekës, fundi i drekës, fundi."
+  },
+  "popup": {
+    "off": "Automatizimi është i çaktivizuar. Teams mbetet siç është.",
+    "accessNeeded": "Zgjerimi ka nevojë për lejen tënde për të punuar në Teams (Firefox e kërkon në vend që ta japë gjatë instalimit).",
+    "grantAccess": "Lejo qasjen në Teams",
+    "accessGranted": "Qasja u dha: ringarko skedën e Teams.",
+    "paused": "Në pauzë: u bë një ndryshim në Teams. Zgjerimi merr përsëri kontrollin në ndryshimin e radhës të orarit ose menjëherë me butonin më poshtë.",
+    "target": "Statusi i orarit",
+    "lastApplied": "Statusi i fundit i vendosur",
+    "token": "Sesioni i Teams",
+    "captured": "kapur",
+    "notCaptured": "i pakapur",
+    "resume": "Vazhdo automatizimin",
+    "resumeSent": "Vazhdimi u dërgua.",
+    "noTab": "Asnjë skedë e Teams nuk është e hapur.",
+    "debug": "Modaliteti i korrigjimit",
+    "configure": "Orari dhe cilësimet"
+  }
+}

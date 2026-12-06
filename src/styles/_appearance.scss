@@ -1,0 +1,210 @@
+// The look: the modes for people who cannot rely on colour or need more contrast, and less movement.
+// The page answers to the attributes of the root element that appearance.ts writes: data-theme (light or dark, absent
+// to follow the system), data-vision, data-contrast and data-motion.
+// The colours come from the tokens of mithril-scss (--primary, --surface, --zk-success...), which these rules change.
+
+@mixin for-light($extra: '') {
+  :root#{$extra} {
+    @content;
+  }
+}
+
+@mixin for-dark($extra: '') {
+  :root[data-theme='dark']#{$extra} {
+    @content;
+  }
+
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme='light'])#{$extra} {
+      @content;
+    }
+  }
+}
+
+// The colours of the messages (success, warning, error, information) of the standard look, darkened on the light
+// surface: the ones of mithril-scss are under 4.5:1 there, and these are text colours (WCAG 1.4.3).
+@include for-light("[data-vision='standard']") {
+  --zk-success: #2e7d32;
+  --zk-warning: #a85d00;
+  --error: #d32f2f;
+  --zk-info: #1565c0;
+}
+
+// Colour blindness: the colours of the messages are chosen to stay apart under the simulation of the kind of colour
+// blindness (Machado et al.) and to keep 4.5:1 or more against their surface. The messages also get a sign (below).
+@include for-light("[data-vision='red-green']") {
+  --zk-success: #156079;
+  --zk-warning: #a35f00;
+  --error: #792615;
+  --zk-info: #8612d9;
+}
+
+@include for-dark("[data-vision='red-green']") {
+  --zk-success: #8ed4eb;
+  --zk-warning: #ffd400;
+  --error: #e06952;
+  --zk-info: #a666ff;
+}
+
+@include for-light("[data-vision='blue-yellow']") {
+  --zk-success: #0b841f;
+  --zk-warning: #975d0c;
+  --error: #d91222;
+  --zk-info: #850aff;
+}
+
+@include for-dark("[data-vision='blue-yellow']") {
+  --zk-success: #38dc53;
+  --zk-warning: #fff152;
+  --error: #ff3c14;
+  --zk-info: #d3f;
+}
+
+// No colour at all: the messages keep the colour of the text, the accent is a grey, and the signs tell them apart.
+@include for-light("[data-vision='monochrome']") {
+  --primary: #4a4a4a;
+  --on-primary: #fff;
+  --zk-success: var(--on-surface);
+  --zk-warning: var(--on-surface);
+  --error: var(--on-surface);
+  --on-error: var(--surface);
+  --zk-info: var(--on-surface);
+}
+
+@include for-dark("[data-vision='monochrome']") {
+  --primary: #c8c8c8;
+  --on-primary: #1e1e1e;
+  --zk-success: var(--on-surface);
+  --zk-warning: var(--on-surface);
+  --error: var(--on-surface);
+  --on-error: var(--surface);
+  --zk-info: var(--on-surface);
+}
+
+// A sign goes with a message whenever the colour may not be seen: in the vision modes, and when the system forces its
+// colours. The alternative text after the slash keeps the screen readers from saying it: the role of the message
+// already does.
+@mixin message-signs {
+  .error::before {
+    content: '\26A0\FE0E  ' / '';
+  }
+
+  .success::before {
+    content: '\2713  ' / '';
+  }
+}
+
+:root:not([data-vision='standard']) {
+  @include message-signs;
+}
+
+// High contrast: black on white or white on black, strong lines, underlined links. It is chosen, or it follows the
+// system (more contrast asked, or the colours forced). The colours are "important" so that a taste does not take them
+// back: a person who needs more contrast comes first. The colours of the messages come only in the standard vision,
+// since the vision modes have colours made for their own need.
+@mixin more-contrast($scope) {
+  @include for-light($scope) {
+    --background: #fff !important;
+    --on-background: #000 !important;
+    --surface: #fff !important;
+    --on-surface: #000 !important;
+    --primary: #03c !important;
+    --on-primary: #fff !important;
+    --zk-border: #000 !important;
+    --zk-border-strong: #000 !important;
+    --zk-muted: #000 !important;
+  }
+
+  @include for-dark($scope) {
+    --background: #000 !important;
+    --on-background: #fff !important;
+    --surface: #000 !important;
+    --on-surface: #fff !important;
+    --primary: #66b3ff !important;
+    --on-primary: #000 !important;
+    --zk-border: #fff !important;
+    --zk-border-strong: #fff !important;
+    --zk-muted: #fff !important;
+  }
+
+  @include for-light("#{$scope}[data-vision='monochrome']") {
+    --primary: #000 !important;
+  }
+
+  @include for-dark("#{$scope}[data-vision='monochrome']") {
+    --primary: #fff !important;
+  }
+
+  @include for-light("#{$scope}[data-vision='standard']") {
+    --zk-success: #006400 !important;
+    --zk-warning: #7a4a00 !important;
+    --error: #b00020 !important;
+    --zk-info: #03c !important;
+  }
+
+  @include for-dark("#{$scope}[data-vision='standard']") {
+    --zk-success: #7cfc00 !important;
+    --zk-warning: #ffd54f !important;
+    --error: #ff8a80 !important;
+    --zk-info: #66b3ff !important;
+  }
+
+  :root#{$scope} {
+    a {
+      text-decoration: underline;
+    }
+
+    button,
+    input,
+    select,
+    textarea {
+      border-width: 2px;
+    }
+
+    :focus-visible {
+      outline: 3px solid var(--primary);
+      outline-offset: 2px;
+    }
+  }
+}
+
+// The emojis have colours of their own, not the ones of the tokens: in the mode without colour they go grey.
+:root[data-vision='monochrome'] {
+  .symbol {
+    filter: grayscale(1);
+  }
+}
+
+@include more-contrast("[data-contrast='high']");
+
+@media (prefers-contrast: more), (forced-colors: active) {
+  @include more-contrast("[data-contrast='auto']");
+}
+
+// The system forces its colours (Windows contrast themes): a message gets its sign, and the borders are solid, since a
+// transparent one disappears.
+@media (forced-colors: active) {
+  :root[data-contrast='auto'],
+  :root[data-contrast='high'] {
+    @include message-signs;
+  }
+}
+
+// The movement is reduced when the system asks for it, or when the user does.
+:root[data-motion='reduce'] *,
+:root[data-motion='reduce'] *::before,
+:root[data-motion='reduce'] *::after {
+  transition: none !important;
+  animation: none !important;
+  scroll-behavior: auto !important;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    transition: none !important;
+    animation: none !important;
+    scroll-behavior: auto !important;
+  }
+}

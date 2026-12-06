@@ -1,0 +1,142 @@
+{
+  "ext": {
+    "name": "Teams Auto Presence",
+    "description": "Microsoft Teams-də mövcudluğunuzu cədvələ görə dəyişir: iş, nahar fasiləsi və iş saatlarından kənar."
+  },
+  "options": {
+    "title": "Parametrlər",
+    "enabled": "Aktivdir",
+    "enabledHelp": "Genişləndirməni silmədən avtomatlaşdırmanı söndürür. Teams olduğu kimi qalır.",
+    "language": "Dil",
+    "languageAuto": "Brauzeri izlə",
+    "languageUnreviewed": "Bu tərcüməni dildə danışan şəxs yoxlamayıb. Səhvlər ola bilər.",
+    "languageReport": "Səhv barədə məlumat ver",
+    "languageEdit": "Faylda düzəlt",
+    "debug": "Sazlama jurnalı",
+    "debugHelp": "Genişləndirmənin Teams-də etdiklərinin jurnalını saxlayır, Sazlama jurnalı görünüşündə göstərir və Teams səhifəsinin konsoluna daha çox təfərrüat yazır. Defolt olaraq söndürülüb.",
+    "saved": "Yadda saxlanıldı.",
+    "navigation": "Parametr bölmələri",
+    "about": "Haqqında"
+  },
+  "about": {
+    "text": "Microsoft Teams-də mövcudluğunuzu cədvələ görə dəyişir ki, statusunuz gününüzü izləsin. Teams-in sessiya tokenini yaddaşda oxuyaraq Teams-in mövcudluq xidmətini çağırır və bu çağırışdan başqa brauzerinizdən heç nə çıxmır.",
+    "project": "Layihə",
+    "source": "Mənbə kodu",
+    "issues": "Problem barədə məlumat ver",
+    "privacy": "Məxfilik siyasəti",
+    "licence": "MIT lisenziyası",
+    "version": "Versiya :version",
+    "website": "Vebsayt",
+    "support": "Yayımı dəstəklə",
+    "madeBy": "Müəllif: Stanislas Poisson (Zairakai)",
+    "profiles": "Məni tapın",
+    "footerTitle": "Müəllif haqqında",
+    "footerText": "Baş fullstack developer Stanislas Poisson Zairakai ekosistemini açıq şəkildə qurur və Twitch-də canlı kodlaşdırır.",
+    "group": "Zairakai qrupu"
+  },
+  "debug": {
+    "title": "Sazlama jurnalı",
+    "record": "Jurnalı qeyd et",
+    "on": "Jurnal açıqdır.",
+    "off": "Jurnal söndürülüb. Heç nə qeydə alınmır.",
+    "clear": "Təmizlə",
+    "empty": "Hələ heç nə qeyd olunmayıb."
+  },
+  "appearance": {
+    "title": "Görünüş",
+    "help": "Rənglər, kontrast, hərəkət və mətn; ən yaxşı görmək və oxumaq üçün. Genişləndirmənin hər səhifəsi bu seçimlərə əməl edir.",
+    "themeLabel": "Mövzu",
+    "theme": {
+      "auto": "Sistemi izlə",
+      "light": "İşıqlı",
+      "dark": "Tünd"
+    },
+    "visionLabel": "Rəng görmə",
+    "vision": {
+      "standard": "Standart",
+      "red-green": "Qırmızı-yaşıl rəng korluğu",
+      "blue-yellow": "Mavi-sarı rəng korluğu",
+      "monochrome": "Rəngsiz"
+    },
+    "contrastLabel": "Kontrast",
+    "contrast": {
+      "auto": "Sistemi izlə",
+      "standard": "Standart",
+      "high": "Yüksək"
+    },
+    "motionLabel": "Hərəkət",
+    "motion": {
+      "auto": "Sistemi izlə",
+      "reduce": "Azaldılmış"
+    },
+    "scaleLabel": "Mətnin ölçüsü",
+    "spacingLabel": "Mətn aralığı",
+    "spacing": {
+      "default": "Adi",
+      "wide": "Geniş",
+      "wcag": "WCAG 1.4.12 minimumu",
+      "widest": "Ən geniş"
+    },
+    "previewTitle": "Öncədən baxış",
+    "previewHelp": "Səhifələr seçimlərinizlə belə görünür. Hər dəyişiklik burada dərhal görünür.",
+    "previewText": "Bu, mətnin ölçüsünü və hərflər, sözlər və sətirlər arasındakı məsafəni qiymətləndirmək üçün nümunə abzasdır.",
+    "previewLink": "Bir keçid",
+    "previewPrimary": "Əsas əməliyyat",
+    "previewSecondary": "Digər əməliyyat",
+    "palette": "Rənglər",
+    "primary": "Əsas",
+    "success": "Uğurlu",
+    "warning": "Xəbərdarlıq",
+    "error": "Xəta",
+    "info": "Məlumat",
+    "successText": "Parametr yadda saxlanıldı.",
+    "warningText": "Genişləndirmə yenidən yüklənəcək.",
+    "errorText": "Dəyər diapazondan kənardadır.",
+    "infoText": "Dəyişiklik dərhal tətbiq olunur."
+  },
+  "status": {
+    "available": "Əlçatan",
+    "busy": "Məşğul",
+    "doNotDisturb": "Narahat etməyin",
+    "beRightBack": "Tezliklə qayıdacağam",
+    "away": "Kənarda",
+    "offline": "Oflayn"
+  },
+  "schedule": {
+    "title": "Cədvəl",
+    "help": "Genişləndirmənin Teams-də günün hər hissəsi üçün təyin etdiyi status. Şənbə və bazar günləri iş saatlarından kənar status bütün gün qüvvədədir.",
+    "times": "Vaxtlar",
+    "workStart": "Günün başlanğıcı",
+    "lunchStart": "Nahar fasiləsinin başlanğıcı",
+    "lunchEnd": "Nahar fasiləsinin sonu",
+    "workEnd": "Günün sonu",
+    "order": "Dörd vaxt günün ardıcıllığına uyğun olmalıdır.",
+    "statuses": "Statuslar",
+    "duringWork": "İş zamanı",
+    "duringLunch": "Nahar fasiləsi zamanı",
+    "afterWork": "İş saatlarından kənar və həftə sonu",
+    "afterWorkHelp": "Günün başlanğıcından əvvəl, günün sonundan sonra və şənbə və bazar günləri bütün gün tətbiq olunur.",
+    "save": "Yadda saxla",
+    "reset": "Defolt dəyərlərə sıfırla",
+    "resetDone": "Defolt dəyərlər geri qayıtdı.",
+    "errorFill": "Dörd vaxtın hamısını doldurun.",
+    "errorOrder": "Dörd vaxt günün ardıcıllığına uyğun olmalıdır: başlanğıc, naharın başlanğıcı, naharın sonu, son."
+  },
+  "popup": {
+    "off": "Avtomatlaşdırma söndürülüb. Teams olduğu kimi qalır.",
+    "accessNeeded": "Genişləndirmənin Teams-də işləməsi üçün icazəniz lazımdır (Firefox onu quraşdırma zamanı vermək əvəzinə soruşur).",
+    "grantAccess": "Teams-ə girişə icazə ver",
+    "accessGranted": "Giriş verildi: Teams səkməsini yenidən yükləyin.",
+    "paused": "Dayandırıldı: Teams-də dəyişiklik edildi. Genişləndirmə cədvəlin növbəti dəyişməsində və ya aşağıdakı düymə ilə dərhal yenidən nəzarəti götürür.",
+    "target": "Cədvəlin statusu",
+    "lastApplied": "Son təyin olunan status",
+    "token": "Teams sessiyası",
+    "captured": "tutulub",
+    "notCaptured": "tutulmayıb",
+    "resume": "Avtomatlaşdırmanı davam etdir",
+    "resumeSent": "Davam etdirmə göndərildi.",
+    "noTab": "Heç bir Teams səkməsi açıq deyil.",
+    "debug": "Sazlama rejimi",
+    "configure": "Cədvəl və parametrlər"
+  }
+}

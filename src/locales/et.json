@@ -1,0 +1,142 @@
+{
+  "ext": {
+    "name": "Teams Auto Presence",
+    "description": "Muudab su kohalolekut Microsoft Teamsis ajakava järgi: töö, lõunapaus ja väljaspool tööaega."
+  },
+  "options": {
+    "title": "Seaded",
+    "enabled": "Sees",
+    "enabledHelp": "Lülitab automatiseerimise välja ilma laiendust eemaldamata. Teams jääb samaks.",
+    "language": "Keel",
+    "languageAuto": "Järgi brauserit",
+    "languageUnreviewed": "Seda tõlget pole kontrollinud keelt oskav inimene. See võib sisaldada vigu.",
+    "languageReport": "Teata veast",
+    "languageEdit": "Paranda failis",
+    "debug": "Silumislogi",
+    "debugHelp": "Peab logi sellest, mida laiend Teamsis teeb, näitab seda vaates Silumislogi ja kirjutab rohkem üksikasju Teamsi lehe konsooli. Vaikimisi väljas.",
+    "saved": "Salvestatud.",
+    "navigation": "Seadete jaotised",
+    "about": "Teave"
+  },
+  "about": {
+    "text": "Muudab su kohalolekut Microsoft Teamsis ajakava järgi, et sinu olek järgiks sinu päeva. See loeb mälus Teamsi seansitunnust, et kutsuda Teamsi kohaloleku teenust, ja midagi peale selle kutse sinu brauserist ei lahku.",
+    "project": "Projekt",
+    "source": "Lähtekood",
+    "issues": "Teata probleemist",
+    "privacy": "Privaatsuspoliitika",
+    "licence": "MIT-litsents",
+    "version": "Versioon :version",
+    "website": "Veebisait",
+    "support": "Toeta striimi",
+    "madeBy": "Autor: Stanislas Poisson (Zairakai)",
+    "profiles": "Leia mind",
+    "footerTitle": "Autorist",
+    "footerText": "Stanislas Poisson, vanemarendaja (fullstack), ehitab Zairakai ökosüsteemi avalikult ja programmeerib seda otse Twitchis.",
+    "group": "Zairakai rühm"
+  },
+  "debug": {
+    "title": "Silumislogi",
+    "record": "Salvesta logi",
+    "on": "Logi on sees.",
+    "off": "Logi on välja lülitatud. Midagi ei salvestata.",
+    "clear": "Tühjenda",
+    "empty": "Midagi pole veel logitud."
+  },
+  "appearance": {
+    "title": "Välimus",
+    "help": "Värvid, kontrast, liikumine ja tekst, et näeksid ja loeksid võimalikult hästi. Laienduse iga leht järgib neid valikuid.",
+    "themeLabel": "Teema",
+    "theme": {
+      "auto": "Järgi süsteemi",
+      "light": "Hele",
+      "dark": "Tume"
+    },
+    "visionLabel": "Värvinägemine",
+    "vision": {
+      "standard": "Tavaline",
+      "red-green": "Punase-rohelise värvipimedus",
+      "blue-yellow": "Sinise-kollase värvipimedus",
+      "monochrome": "Ilma värvita"
+    },
+    "contrastLabel": "Kontrast",
+    "contrast": {
+      "auto": "Järgi süsteemi",
+      "standard": "Tavaline",
+      "high": "Kõrge"
+    },
+    "motionLabel": "Liikumine",
+    "motion": {
+      "auto": "Järgi süsteemi",
+      "reduce": "Vähendatud"
+    },
+    "scaleLabel": "Teksti suurus",
+    "spacingLabel": "Teksti vahed",
+    "spacing": {
+      "default": "Tavaline",
+      "wide": "Lai",
+      "wcag": "WCAG 1.4.12 miinimum",
+      "widest": "Kõige laiem"
+    },
+    "previewTitle": "Eelvaade",
+    "previewHelp": "Nii näevad lehed välja sinu valikutega. Iga muudatus on siin kohe näha.",
+    "previewText": "See on näidislõik, mille põhjal hinnata teksti suurust ning tähtede, sõnade ja ridade vahelisi vahesid.",
+    "previewLink": "Link",
+    "previewPrimary": "Põhitoiming",
+    "previewSecondary": "Muu toiming",
+    "palette": "Värvid",
+    "primary": "Esmane",
+    "success": "Õnnestus",
+    "warning": "Hoiatus",
+    "error": "Viga",
+    "info": "Teave",
+    "successText": "Säte salvestati.",
+    "warningText": "Laiend laaditakse uuesti.",
+    "errorText": "Väärtus on vahemikust väljas.",
+    "infoText": "Muudatus rakendub kohe."
+  },
+  "status": {
+    "available": "Saadaval",
+    "busy": "Hõivatud",
+    "doNotDisturb": "Mitte segada",
+    "beRightBack": "Tulen kohe tagasi",
+    "away": "Eemal",
+    "offline": "Võrguühenduseta"
+  },
+  "schedule": {
+    "title": "Ajakava",
+    "help": "Olek, mille laiend Teamsis päeva iga osa jaoks määrab. Laupäeval ja pühapäeval kehtib tööajavälise oleku olek terve päeva.",
+    "times": "Kellaajad",
+    "workStart": "Päeva algus",
+    "lunchStart": "Lõunapausi algus",
+    "lunchEnd": "Lõunapausi lõpp",
+    "workEnd": "Päeva lõpp",
+    "order": "Neli kellaaega peavad järgima päeva järjekorda.",
+    "statuses": "Olekud",
+    "duringWork": "Töö ajal",
+    "duringLunch": "Lõunapausi ajal",
+    "afterWork": "Väljaspool tööaega ja nädalavahetus",
+    "afterWorkHelp": "Kehtib enne päeva algust, pärast päeva lõppu ning laupäeval ja pühapäeval terve päeva.",
+    "save": "Salvesta",
+    "reset": "Lähtesta vaikeväärtustele",
+    "resetDone": "Vaikeväärtused on tagasi.",
+    "errorFill": "Täida kõik neli kellaaega.",
+    "errorOrder": "Neli kellaaega peavad järgima päeva järjekorda: algus, lõuna algus, lõuna lõpp, lõpp."
+  },
+  "popup": {
+    "off": "Automatiseerimine on väljas. Teams jääb samaks.",
+    "accessNeeded": "Laiend vajab sinu luba, et Teamsis töötada (Firefox küsib seda selle asemel, et anda see paigaldamisel).",
+    "grantAccess": "Luba juurdepääs Teamsile",
+    "accessGranted": "Juurdepääs antud: laadi Teamsi vahekaart uuesti.",
+    "paused": "Peatatud: Teamsis tehti muudatus. Laiend võtab juhtimise tagasi ajakava järgmisel muutumisel või kohe allolevat nuppu kasutades.",
+    "target": "Ajakava olek",
+    "lastApplied": "Viimati määratud olek",
+    "token": "Teamsi seanss",
+    "captured": "kinni püütud",
+    "notCaptured": "kinni püüdmata",
+    "resume": "Jätka automatiseerimist",
+    "resumeSent": "Jätkamine saadetud.",
+    "noTab": "Ühtegi Teamsi vahekaarti pole avatud.",
+    "debug": "Silumisrežiim",
+    "configure": "Ajakava ja seaded"
+  }
+}

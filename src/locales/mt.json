@@ -1,0 +1,142 @@
+{
+  "ext": {
+    "name": "Teams Auto Presence",
+    "description": "Ibiddel il-preżenza tiegħek f'Microsoft Teams skont skeda: xogħol, waqfa tal-ikel u barra mill-ħinijiet tax-xogħol."
+  },
+  "options": {
+    "title": "Issettings",
+    "enabled": "Attivat",
+    "enabledHelp": "Itfi l-awtomazzjoni mingħajr ma tneħħi l-estensjoni. Teams jibqa' kif inhu.",
+    "language": "Lingwa",
+    "languageAuto": "Segwi l-browser",
+    "languageUnreviewed": "Din it-traduzzjoni ma ġietx ivvalutata minn persuna li titkellem il-lingwa. Jista' jkun fiha żbalji.",
+    "languageReport": "Irrapporta żball",
+    "languageEdit": "Ikkoreġi fil-fajl",
+    "debug": "Reġistru tad-debug",
+    "debugHelp": "Iżomm reġistru ta' dak li tagħmel l-estensjoni f'Teams, murija fil-vista Reġistru tad-debug, u tikteb aktar dettalji fil-console tal-paġna ta' Teams. Mitfi awtomatikament.",
+    "saved": "Salvat.",
+    "navigation": "Taqsimiet tal-issettings",
+    "about": "Dwar"
+  },
+  "about": {
+    "text": "Ibiddel il-preżenza tiegħek f'Microsoft Teams skont skeda, biex l-istatus tiegħek isegwi ġurnata tiegħek. Taqra t-token tas-sessjoni ta' Teams fil-memorja biex issejjaħ is-servizz tal-preżenza ta' Teams, u xejn ma johroġ mill-browser tiegħek ħlief dik is-sejħa.",
+    "project": "Proġett",
+    "source": "Kodiċi sors",
+    "issues": "Irrapporta problema",
+    "privacy": "Politika tal-privatezza",
+    "licence": "Liċenzja MIT",
+    "version": "Verżjoni :version",
+    "website": "Websajt",
+    "support": "Appoġġja l-istream",
+    "madeBy": "Magħmul minn Stanislas Poisson (Zairakai)",
+    "profiles": "Sibni",
+    "footerTitle": "Dwar l-awtur",
+    "footerText": "Stanislas Poisson, żviluppatur fullstack anzjan, jibni l-ekosistema Zairakai b'mod miftuħ u jipprogrammaha live fuq Twitch.",
+    "group": "Il-grupp Zairakai"
+  },
+  "debug": {
+    "title": "Reġistru tad-debug",
+    "record": "Irreġistra l-log",
+    "on": "Ir-reġistru huwa mixgħul.",
+    "off": "Il-log huwa mitfi. Xejn ma jiġi rreġistrat.",
+    "clear": "Ċara",
+    "empty": "Għadu ma ġie rreġistrat xejn."
+  },
+  "appearance": {
+    "title": "Dehra",
+    "help": "Kuluri, kuntrast, moviment u test, biex tara u taqra l-aħjar possibbli. Kull paġna tal-estensjoni ssegwi dawn l-għażliet.",
+    "themeLabel": "Tema",
+    "theme": {
+      "auto": "Segwi s-sistema",
+      "light": "Ċar",
+      "dark": "Skur"
+    },
+    "visionLabel": "Vista tal-kuluri",
+    "vision": {
+      "standard": "Standard",
+      "red-green": "Daltonizmu aħmar-aħdar",
+      "blue-yellow": "Daltonizmu blu-isfar",
+      "monochrome": "Mingħajr kulur"
+    },
+    "contrastLabel": "Kuntrast",
+    "contrast": {
+      "auto": "Segwi s-sistema",
+      "standard": "Standard",
+      "high": "Għoli"
+    },
+    "motionLabel": "Moviment",
+    "motion": {
+      "auto": "Segwi s-sistema",
+      "reduce": "Imnaqqas"
+    },
+    "scaleLabel": "Daqs tat-test",
+    "spacingLabel": "Spazjar tat-test",
+    "spacing": {
+      "default": "Tas-soltu",
+      "wide": "Wiesa'",
+      "wcag": "Minimu tal-WCAG 1.4.12",
+      "widest": "L-aktar wiesa'"
+    },
+    "previewTitle": "Previżjoni",
+    "previewHelp": "Hekk jidhru l-paġni bl-għażliet tiegħek. Kull bidla tidher hawn immedjatament.",
+    "previewText": "Dan huwa paragrafu ta' eżempju, biex tiġġudika d-daqs tat-test u l-ispazju bejn l-ittri, il-kliem u r-ringieli.",
+    "previewLink": "Link",
+    "previewPrimary": "Azzjoni prinċipali",
+    "previewSecondary": "Azzjoni oħra",
+    "palette": "Kuluri",
+    "primary": "Primarju",
+    "success": "Suċċess",
+    "warning": "Twissija",
+    "error": "Żball",
+    "info": "Informazzjoni",
+    "successText": "L-issettjar ġie salvat.",
+    "warningText": "L-estensjoni se terġa' titgħabba.",
+    "errorText": "Il-valur huwa barra mill-medda.",
+    "infoText": "It-tibdil japplika minnufih."
+  },
+  "status": {
+    "available": "Disponibbli",
+    "busy": "Okkupat",
+    "doNotDisturb": "Tiddisturbax",
+    "beRightBack": "Nirritorna dalwaqt",
+    "away": "Assenti",
+    "offline": "Offline"
+  },
+  "schedule": {
+    "title": "Skeda",
+    "help": "L-istatus li l-estensjoni tistabbilixxi f'Teams għal kull parti tal-ġurnata. Is-Sibt u l-Ħadd, l-istatus barra mill-ħinijiet tax-xogħol japplika l-ġurnata kollha.",
+    "times": "Ħinijiet",
+    "workStart": "Il-bidu tal-ġurnata",
+    "lunchStart": "Il-bidu tal-waqfa tal-ikel",
+    "lunchEnd": "It-tmiem tal-waqfa tal-ikel",
+    "workEnd": "It-tmiem tal-ġurnata",
+    "order": "L-erba' ħinijiet iridu jsegwu l-ordni tal-ġurnata.",
+    "statuses": "Stati",
+    "duringWork": "Waqt ix-xogħol",
+    "duringLunch": "Waqt il-waqfa tal-ikel",
+    "afterWork": "Barra mill-ħinijiet tax-xogħol u t-tmiem tal-ġimgħa",
+    "afterWorkHelp": "Japplika qabel il-bidu tal-ġurnata, wara t-tmiem tal-ġurnata, u l-ġurnata kollha s-Sibt u l-Ħadd.",
+    "save": "Ssejvja",
+    "reset": "Irrisettja għall-valuri awtomatiċi",
+    "resetDone": "Il-valuri awtomatiċi reġgħu lura.",
+    "errorFill": "Imla l-erba' ħinijiet kollha.",
+    "errorOrder": "L-erba' ħinijiet iridu jsegwu l-ordni tal-ġurnata: bidu, bidu tal-ikel, tmiem tal-ikel, tmiem."
+  },
+  "popup": {
+    "off": "L-awtomazzjoni mitfija. Teams jibqa' kif inhu.",
+    "accessNeeded": "L-estensjoni teħtieġ il-permess tiegħek biex taħdem f'Teams (Firefox jitolbu minflok ma jagħtih mal-installazzjoni).",
+    "grantAccess": "Ippermetti l-aċċess għal Teams",
+    "accessGranted": "Aċċess mogħti: erġa' tgħabbi t-tab ta' Teams.",
+    "paused": "Fil-pawża: sar tibdil f'Teams. L-estensjoni terġa' tieħu f'idejha fl-eqreb tibdil tal-iskeda, jew minnufih bil-buttuna t'hawn taħt.",
+    "target": "L-istatus tal-iskeda",
+    "lastApplied": "L-aħħar status stabbilit",
+    "token": "Sessjoni ta' Teams",
+    "captured": "maqbuda",
+    "notCaptured": "mhux maqbuda",
+    "resume": "Kompli bl-awtomazzjoni",
+    "resumeSent": "It-tkomplija ntbagħtet.",
+    "noTab": "Ebda tab ta' Teams mhu miftuħ.",
+    "debug": "Modalità tad-debug",
+    "configure": "Skeda u settings"
+  }
+}

@@ -1,0 +1,142 @@
+{
+  "ext": {
+    "name": "Teams Auto Presence",
+    "description": "Ändert deinen Microsoft-Teams-Status nach Zeitplan: Arbeit, Mittagspause und außerhalb der Arbeitszeit."
+  },
+  "options": {
+    "title": "Einstellungen",
+    "enabled": "Aktiviert",
+    "enabledHelp": "Schaltet die Automatik aus, ohne die Erweiterung zu entfernen. Teams bleibt unverändert.",
+    "language": "Sprache",
+    "languageAuto": "Dem Browser folgen",
+    "languageUnreviewed": "Diese Übersetzung wurde nicht von einer Person geprüft, die die Sprache spricht. Sie kann Fehler enthalten.",
+    "languageReport": "Fehler melden",
+    "languageEdit": "In der Datei korrigieren",
+    "debug": "Debug-Protokoll",
+    "debugHelp": "Führt ein Protokoll darüber, was die Erweiterung in Teams tut, zeigt es in der Ansicht Debug-Protokoll an und schreibt weitere Details in die Konsole der Teams-Seite. Standardmäßig aus.",
+    "saved": "Gespeichert.",
+    "navigation": "Bereiche der Einstellungen",
+    "about": "Über"
+  },
+  "about": {
+    "text": "Ändert deinen Microsoft-Teams-Status nach Zeitplan, damit dein Status deinem Tag folgt. Sie liest das Sitzungstoken von Teams im Arbeitsspeicher, um den Präsenzdienst von Teams aufzurufen, und nichts verlässt deinen Browser außer diesem Aufruf.",
+    "project": "Projekt",
+    "source": "Quellcode",
+    "issues": "Problem melden",
+    "privacy": "Datenschutzerklärung",
+    "licence": "MIT-Lizenz",
+    "version": "Version :version",
+    "website": "Website",
+    "support": "Den Stream unterstützen",
+    "madeBy": "Entwickelt von Stanislas Poisson (Zairakai)",
+    "profiles": "Mich finden",
+    "footerTitle": "Über den Autor",
+    "footerText": "Stanislas Poisson, Senior-Fullstack-Entwickler, baut das Zairakai-Ökosystem offen auf und programmiert es live auf Twitch.",
+    "group": "Die Zairakai-Gruppe"
+  },
+  "debug": {
+    "title": "Debug-Protokoll",
+    "record": "Protokoll aufzeichnen",
+    "on": "Das Protokoll ist an.",
+    "off": "Das Protokoll ist aus. Es wird nichts aufgezeichnet.",
+    "clear": "Leeren",
+    "empty": "Noch nichts protokolliert."
+  },
+  "appearance": {
+    "title": "Darstellung",
+    "help": "Farben, Kontrast, Bewegung und Text, damit Sie am besten sehen und lesen. Jede Seite der Erweiterung folgt diesen Einstellungen.",
+    "themeLabel": "Design",
+    "theme": {
+      "auto": "Dem System folgen",
+      "light": "Hell",
+      "dark": "Dunkel"
+    },
+    "visionLabel": "Farbsehen",
+    "vision": {
+      "standard": "Standard",
+      "red-green": "Rot-Grün-Sehschwäche",
+      "blue-yellow": "Blau-Gelb-Sehschwäche",
+      "monochrome": "Keine Farbe"
+    },
+    "contrastLabel": "Kontrast",
+    "contrast": {
+      "auto": "Dem System folgen",
+      "standard": "Standard",
+      "high": "Hoch"
+    },
+    "motionLabel": "Bewegung",
+    "motion": {
+      "auto": "Dem System folgen",
+      "reduce": "Reduziert"
+    },
+    "scaleLabel": "Textgröße",
+    "spacingLabel": "Textabstand",
+    "spacing": {
+      "default": "Üblich",
+      "wide": "Weit",
+      "wcag": "Mindestwert nach WCAG 1.4.12",
+      "widest": "Am weitesten"
+    },
+    "previewTitle": "Vorschau",
+    "previewHelp": "So sehen die Seiten mit Ihren Einstellungen aus. Jede Änderung erscheint hier sofort.",
+    "previewText": "Dies ist ein Beispielabsatz, um die Textgröße und den Abstand zwischen Buchstaben, Wörtern und Zeilen zu beurteilen.",
+    "previewLink": "Ein Link",
+    "previewPrimary": "Hauptaktion",
+    "previewSecondary": "Weitere Aktion",
+    "palette": "Farben",
+    "primary": "Primär",
+    "success": "Erfolg",
+    "warning": "Warnung",
+    "error": "Fehler",
+    "info": "Information",
+    "successText": "Die Einstellung wurde gespeichert.",
+    "warningText": "Die Erweiterung wird neu geladen.",
+    "errorText": "Der Wert liegt außerhalb des zulässigen Bereichs.",
+    "infoText": "Die Änderung gilt sofort."
+  },
+  "status": {
+    "available": "Verfügbar",
+    "busy": "Beschäftigt",
+    "doNotDisturb": "Nicht stören",
+    "beRightBack": "Bin gleich zurück",
+    "away": "Abwesend",
+    "offline": "Offline"
+  },
+  "schedule": {
+    "title": "Zeitplan",
+    "help": "Der Status, den die Erweiterung in Teams für jeden Teil des Tages setzt. Samstags und sonntags gilt der Status außerhalb der Arbeitszeit den ganzen Tag.",
+    "times": "Zeiten",
+    "workStart": "Arbeitsbeginn",
+    "lunchStart": "Beginn der Mittagspause",
+    "lunchEnd": "Ende der Mittagspause",
+    "workEnd": "Arbeitsende",
+    "order": "Die vier Zeiten müssen der Reihenfolge des Tages folgen.",
+    "statuses": "Status",
+    "duringWork": "Während der Arbeit",
+    "duringLunch": "Während der Mittagspause",
+    "afterWork": "Außerhalb der Arbeitszeit und Wochenende",
+    "afterWorkHelp": "Gilt vor Arbeitsbeginn, nach Arbeitsende und samstags und sonntags den ganzen Tag.",
+    "save": "Speichern",
+    "reset": "Auf Standardwerte zurücksetzen",
+    "resetDone": "Die Standardwerte sind wieder da.",
+    "errorFill": "Fülle alle vier Zeiten aus.",
+    "errorOrder": "Die vier Zeiten müssen der Reihenfolge des Tages folgen: Beginn, Beginn der Mittagspause, Ende der Mittagspause, Ende."
+  },
+  "popup": {
+    "off": "Die Automatik ist aus. Teams bleibt unverändert.",
+    "accessNeeded": "Die Erweiterung braucht deine Erlaubnis, um in Teams zu arbeiten (Firefox fragt danach, statt sie bei der Installation zu erteilen).",
+    "grantAccess": "Zugriff auf Teams erlauben",
+    "accessGranted": "Zugriff erteilt: Lade deinen Teams-Tab neu.",
+    "paused": "Pausiert: In Teams wurde eine Änderung vorgenommen. Die Erweiterung übernimmt bei der nächsten Änderung des Zeitplans wieder, oder sofort mit der Schaltfläche unten.",
+    "target": "Status des Zeitplans",
+    "lastApplied": "Zuletzt gesetzter Status",
+    "token": "Teams-Sitzung",
+    "captured": "erfasst",
+    "notCaptured": "nicht erfasst",
+    "resume": "Automatik fortsetzen",
+    "resumeSent": "Fortsetzen gesendet.",
+    "noTab": "Kein Teams-Tab ist geöffnet.",
+    "debug": "Debug-Modus",
+    "configure": "Zeitplan und Einstellungen"
+  }
+}

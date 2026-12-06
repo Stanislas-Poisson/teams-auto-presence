@@ -1,0 +1,142 @@
+{
+  "ext": {
+    "name": "Teams Auto Presence",
+    "description": "Breytir viðveru þinni í Microsoft Teams eftir áætlun: vinna, hádegishlé og utan vinnutíma."
+  },
+  "options": {
+    "title": "Stillingar",
+    "enabled": "Virkt",
+    "enabledHelp": "Slekkur á sjálfvirkni án þess að fjarlægja viðbótina. Teams helst eins og það er.",
+    "language": "Tungumál",
+    "languageAuto": "Fylgja vafranum",
+    "languageUnreviewed": "Þessi þýðing hefur ekki verið yfirfarin af einstaklingi sem talar tungumálið. Hún getur innihaldið villur.",
+    "languageReport": "Tilkynna villu",
+    "languageEdit": "Laga í skránni",
+    "debug": "Villuleitarskrá",
+    "debugHelp": "Heldur skrá yfir það sem viðbótin gerir í Teams, sýnda í yfirlitinu Villuleitarskrá, og skrifar frekari upplýsingar í stjórnborð Teams-síðunnar. Slökkt sjálfgefið.",
+    "saved": "Vistað.",
+    "navigation": "Hlutar stillinganna",
+    "about": "Um"
+  },
+  "about": {
+    "text": "Breytir viðveru þinni í Microsoft Teams eftir áætlun, svo að staða þín fylgi deginum þínum. Hún les lotulykil Teams í minni til að kalla á viðveruþjónustu Teams og ekkert fer úr vafranum þínum nema það kall.",
+    "project": "Verkefni",
+    "source": "Frumkóði",
+    "issues": "Tilkynna vandamál",
+    "privacy": "Persónuverndarstefna",
+    "licence": "MIT-leyfi",
+    "version": "Útgáfa :version",
+    "website": "Vefsvæði",
+    "support": "Styðja streymið",
+    "madeBy": "Gert af Stanislas Poisson (Zairakai)",
+    "profiles": "Finndu mig",
+    "footerTitle": "Um höfundinn",
+    "footerText": "Stanislas Poisson, yfirforritari (fullstack), byggir Zairakai-vistkerfið opinberlega og forritar það í beinni á Twitch.",
+    "group": "Zairakai-hópurinn"
+  },
+  "debug": {
+    "title": "Villuleitarskrá",
+    "record": "Skrá annálinn",
+    "on": "Kveikt er á skránni.",
+    "off": "Slökkt er á annálnum. Ekkert er skráð.",
+    "clear": "Hreinsa",
+    "empty": "Ekkert skráð enn."
+  },
+  "appearance": {
+    "title": "Útlit",
+    "help": "Litir, birtuskil, hreyfing og texti, svo þú sjáir og lesir sem best. Hver síða viðbótarinnar fylgir þessum valkostum.",
+    "themeLabel": "Þema",
+    "theme": {
+      "auto": "Fylgja kerfinu",
+      "light": "Ljóst",
+      "dark": "Dökkt"
+    },
+    "visionLabel": "Litasjón",
+    "vision": {
+      "standard": "Staðlað",
+      "red-green": "Rauðgræn litblinda",
+      "blue-yellow": "Blágul litblinda",
+      "monochrome": "Enginn litur"
+    },
+    "contrastLabel": "Birtuskil",
+    "contrast": {
+      "auto": "Fylgja kerfinu",
+      "standard": "Staðlað",
+      "high": "Mikið"
+    },
+    "motionLabel": "Hreyfing",
+    "motion": {
+      "auto": "Fylgja kerfinu",
+      "reduce": "Minnkuð"
+    },
+    "scaleLabel": "Textastærð",
+    "spacingLabel": "Textabil",
+    "spacing": {
+      "default": "Venjulegt",
+      "wide": "Vítt",
+      "wcag": "Lágmark samkvæmt WCAG 1.4.12",
+      "widest": "Víðast"
+    },
+    "previewTitle": "Forskoðun",
+    "previewHelp": "Svona líta síðurnar út með þínum valkostum. Hver breyting birtist hér strax.",
+    "previewText": "Þetta er dæmi um efnisgrein til að meta textastærðina og bilið milli bókstafa, orða og lína.",
+    "previewLink": "Tengill",
+    "previewPrimary": "Aðalaðgerð",
+    "previewSecondary": "Önnur aðgerð",
+    "palette": "Litir",
+    "primary": "Aðal",
+    "success": "Tókst",
+    "warning": "Viðvörun",
+    "error": "Villa",
+    "info": "Upplýsingar",
+    "successText": "Stillingin var vistuð.",
+    "warningText": "Viðbótin verður endurhlaðin.",
+    "errorText": "Gildið er utan marka.",
+    "infoText": "Breytingin tekur gildi strax."
+  },
+  "status": {
+    "available": "Laus",
+    "busy": "Upptekin(n)",
+    "doNotDisturb": "Ekki trufla",
+    "beRightBack": "Kem fljótt aftur",
+    "away": "Fjarverandi",
+    "offline": "Ótengd(ur)"
+  },
+  "schedule": {
+    "title": "Áætlun",
+    "help": "Staðan sem viðbótin setur í Teams fyrir hvern hluta dagsins. Á laugardögum og sunnudögum gildir staðan utan vinnutíma allan daginn.",
+    "times": "Tímar",
+    "workStart": "Upphaf dagsins",
+    "lunchStart": "Upphaf hádegishlés",
+    "lunchEnd": "Lok hádegishlés",
+    "workEnd": "Lok dagsins",
+    "order": "Tímarnir fjórir verða að fylgja röð dagsins.",
+    "statuses": "Stöður",
+    "duringWork": "Meðan á vinnu stendur",
+    "duringLunch": "Meðan á hádegishléi stendur",
+    "afterWork": "Utan vinnutíma og helgar",
+    "afterWorkHelp": "Gildir fyrir upphaf dagsins, eftir lok dagsins og allan daginn á laugardögum og sunnudögum.",
+    "save": "Vista",
+    "reset": "Endurstilla á sjálfgefin gildi",
+    "resetDone": "Sjálfgefnu gildin eru komin aftur.",
+    "errorFill": "Fylltu út alla fjóra tímana.",
+    "errorOrder": "Tímarnir fjórir verða að fylgja röð dagsins: upphaf, upphaf hádegis, lok hádegis, lok."
+  },
+  "popup": {
+    "off": "Slökkt er á sjálfvirkninni. Teams helst eins og það er.",
+    "accessNeeded": "Viðbótin þarf leyfi frá þér til að virka í Teams (Firefox biður um það í stað þess að veita það við uppsetningu).",
+    "grantAccess": "Leyfa aðgang að Teams",
+    "accessGranted": "Aðgangur veittur: endurhladdu Teams-flipann.",
+    "paused": "Í bið: breyting var gerð í Teams. Viðbótin tekur aftur við við næstu breytingu á áætluninni eða strax með hnappnum hér að neðan.",
+    "target": "Staða áætlunarinnar",
+    "lastApplied": "Síðasta staða sem var stillt",
+    "token": "Teams-lota",
+    "captured": "numin",
+    "notCaptured": "ekki numin",
+    "resume": "Halda sjálfvirkninni áfram",
+    "resumeSent": "Áframhald sent.",
+    "noTab": "Enginn Teams-flipi er opinn.",
+    "debug": "Villuleitarhamur",
+    "configure": "Áætlun og stillingar"
+  }
+}

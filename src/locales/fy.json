@@ -1,0 +1,142 @@
+{
+  "ext": {
+    "name": "Teams Auto Presence",
+    "description": "Feroaret jo oanwêzigens yn Microsoft Teams neffens in skema: wurk, middeisskoft en bûten wurktiid."
+  },
+  "options": {
+    "title": "Ynstellings",
+    "enabled": "Ynskeakele",
+    "enabledHelp": "Set de automatisearring út sûnder de útwreiding te ferwiderjen. Teams bliuwt sa't it is.",
+    "language": "Taal",
+    "languageAuto": "De browser folgje",
+    "languageUnreviewed": "Dizze oersetting is net kontrolearre troch immen dy't de taal sprekt. Se kin flaters befetsje.",
+    "languageReport": "In flater melde",
+    "languageEdit": "Yn it bestân korrigearje",
+    "debug": "Debuglochboek",
+    "debugHelp": "Hâldt in log by fan wat de útwreiding docht yn Teams, toand yn de werjefte Debuglog, en skriuwt mear details nei de konsole fan de Teams-side. Standert út.",
+    "saved": "Bewarre.",
+    "navigation": "Dielen fan de ynstellings",
+    "about": "Oer"
+  },
+  "about": {
+    "text": "Feroaret jo oanwêzigens yn Microsoft Teams neffens in skema, sadat jo status jo dei folget. It lêst it sesjetoken fan Teams yn it ûnthâld om de oanwêzigenstsjinst fan Teams oan te roppen, en neat ferlit jo browser útsein dy oanroppen.",
+    "project": "Projekt",
+    "source": "Boarnekoade",
+    "issues": "In probleem melde",
+    "privacy": "Privacybelied",
+    "licence": "MIT-lisinsje",
+    "version": "Ferzje :version",
+    "website": "Webside",
+    "support": "De stream stypje",
+    "madeBy": "Makke troch Stanislas Poisson (Zairakai)",
+    "profiles": "Fyn my",
+    "footerTitle": "Oer de skriuwer",
+    "footerText": "Stanislas Poisson, senior fullstack-ûntwikkelder, bout it Zairakai-ekosysteem iepen en programmearret it live op Twitch.",
+    "group": "De Zairakai-groep"
+  },
+  "debug": {
+    "title": "Debuglochboek",
+    "record": "It logboek opnimme",
+    "on": "It log stiet oan.",
+    "off": "It logboek is út. Der wurdt neat opnommen.",
+    "clear": "Wiskje",
+    "empty": "Noch neat fêstlein."
+  },
+  "appearance": {
+    "title": "Uterlik",
+    "help": "Kleuren, kontrast, beweging en tekst, om sa goed mooglik te sjen en te lêzen. Elke side fan de útwreiding folget dizze kar.",
+    "themeLabel": "Tema",
+    "theme": {
+      "auto": "It systeem folgje",
+      "light": "Ljocht",
+      "dark": "Tsjuster"
+    },
+    "visionLabel": "Kleursjen",
+    "vision": {
+      "standard": "Standert",
+      "red-green": "Read-grien kleurblinens",
+      "blue-yellow": "Blau-giel kleurblinens",
+      "monochrome": "Gjin kleur"
+    },
+    "contrastLabel": "Kontrast",
+    "contrast": {
+      "auto": "It systeem folgje",
+      "standard": "Standert",
+      "high": "Heech"
+    },
+    "motionLabel": "Beweging",
+    "motion": {
+      "auto": "It systeem folgje",
+      "reduce": "Fermindere"
+    },
+    "scaleLabel": "Tekstgrutte",
+    "spacingLabel": "Tekstôfstân",
+    "spacing": {
+      "default": "Gewoan",
+      "wide": "Breed",
+      "wcag": "Minimum fan WCAG 1.4.12",
+      "widest": "Breedst"
+    },
+    "previewTitle": "Foarbyld",
+    "previewHelp": "Sa sjogge de siden der út mei jo kar. Elke wiziging is hjir fuortdaliks te sjen.",
+    "previewText": "Dit is in foarbyldalinea om de tekstgrutte en de romte tusken letters, wurden en rigels te beoardieljen.",
+    "previewLink": "In keppeling",
+    "previewPrimary": "Haadaksje",
+    "previewSecondary": "Oare aksje",
+    "palette": "Kleuren",
+    "primary": "Primêr",
+    "success": "Slagge",
+    "warning": "Warskôging",
+    "error": "Flater",
+    "info": "Ynformaasje",
+    "successText": "De ynstelling is bewarre.",
+    "warningText": "De útwreiding wurdt opnij laden.",
+    "errorText": "De wearde is bûten it berik.",
+    "infoText": "De feroaring jildt daliks."
+  },
+  "status": {
+    "available": "Beskikber",
+    "busy": "Dwaande",
+    "doNotDisturb": "Net steure",
+    "beRightBack": "Bin daliks werom",
+    "away": "Fuort",
+    "offline": "Offline"
+  },
+  "schedule": {
+    "title": "Skema",
+    "help": "De status dy't de útwreiding yn Teams ynstelt foar elk diel fan de dei. Op sneon en snein jildt de status bûten wurktiid de hiele dei.",
+    "times": "Tiden",
+    "workStart": "Begjin fan de dei",
+    "lunchStart": "Begjin fan it middeisskoft",
+    "lunchEnd": "Ein fan it middeisskoft",
+    "workEnd": "Ein fan de dei",
+    "order": "De fjouwer tiden moatte de folchoarder fan de dei folgje.",
+    "statuses": "Statussen",
+    "duringWork": "Under it wurk",
+    "duringLunch": "Under it middeisskoft",
+    "afterWork": "Bûten wurktiid en wykein",
+    "afterWorkHelp": "Jildt foar it begjin fan de dei, nei it ein fan de dei, en de hiele dei op sneon en snein.",
+    "save": "Bewarje",
+    "reset": "Weromsette nei de standertwearden",
+    "resetDone": "De standertwearden binne werom.",
+    "errorFill": "Folje alle fjouwer tiden yn.",
+    "errorOrder": "De fjouwer tiden moatte de folchoarder fan de dei folgje: begjin, begjin middei, ein middei, ein."
+  },
+  "popup": {
+    "off": "De automatisearring is út. Teams bliuwt sa't it is.",
+    "accessNeeded": "De útwreiding hat jo tastimming nedich om yn Teams te wurkjen (Firefox freget derom yn plak fan it by de ynstallaasje te jaan).",
+    "grantAccess": "Tagong ta Teams tastean",
+    "accessGranted": "Tagong jûn: laad jo Teams-ljepper opnij.",
+    "paused": "Pauzearre: der is in feroaring makke yn Teams. De útwreiding nimt it wer oer by de folgjende feroaring fan it skema, of daliks mei de knop hjirûnder.",
+    "target": "Status fan it skema",
+    "lastApplied": "Lêst ynstelde status",
+    "token": "Teams-sesje",
+    "captured": "fêstlein",
+    "notCaptured": "net fêstlein",
+    "resume": "Automatisearring trochsette",
+    "resumeSent": "Trochsette ferstjoerd.",
+    "noTab": "Der is gjin Teams-ljepper iepen.",
+    "debug": "Debugmodus",
+    "configure": "Skema en ynstellingen"
+  }
+}

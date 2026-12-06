@@ -1,6 +1,6 @@
 # Privacy Policy - Teams Auto Presence
 
-Last updated: 2026-08-03
+Last updated: 2026-12-05
 
 **Teams Auto Presence does not collect, transmit, or share any user data
 with the developer or any third party.** Everything it does happens
@@ -48,17 +48,24 @@ extension):
 
 - **Configuration** - the 4 schedule times and the 3 target statuses you
   set on the options page.
-- **Debug flag** - on/off, from the popup toggle.
+- **Settings** - whether the automation is on, the language, the debug
+  switch, and the appearance choices (theme, colour vision, contrast,
+  movement, size and spacing of the text).
 - **Runtime state** - the currently computed target status, the last
   status actually applied, and whether the automation is paused. Read by
   the popup to show live status. No page content, no token value, no
   message data.
+- **Debug log** - only while the debug mode is on: the last 100 lines of
+  what the extension did on Teams (times, status names, "token
+  captured", a change detected). No token value, no message data. It is
+  shown on the options page, and a button clears it.
 
 The auth token itself (`x-skypetoken` and related headers) is kept only
 in memory for the lifetime of the tab - never written to
-`chrome.storage`, never logged unless you turn on debug mode (in which
-case it only appears in your own browser's console on the Teams tab,
-never sent anywhere).
+`chrome.storage`, never logged, never sent anywhere other than back to
+Microsoft's own presence endpoint. The debug mode adds more detail (the
+addresses of the requests, not their content) to the console of your own
+browser on the Teams tab, and nothing else.
 
 ## Permissions used
 
@@ -79,9 +86,9 @@ line with whatever policies apply to you.
 ## Source code
 
 The full source is public and MIT-licensed:
-https://github.com/Stanislas-Poisson/teams-auto-presence
+<https://github.com/Stanislas-Poisson/teams-auto-presence>
 
 ## Contact
 
 Questions or concerns: open an issue at
-https://github.com/Stanislas-Poisson/teams-auto-presence/issues
+<https://github.com/Stanislas-Poisson/teams-auto-presence/issues>

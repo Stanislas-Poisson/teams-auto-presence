@@ -1,0 +1,142 @@
+{
+  "ext": {
+    "name": "Teams Auto Presence",
+    "description": "Ändrar din närvaro i Microsoft Teams efter ett schema: arbete, lunchrast och utanför arbetstid."
+  },
+  "options": {
+    "title": "Inställningar",
+    "enabled": "Aktiverad",
+    "enabledHelp": "Stänger av automatiseringen utan att ta bort tillägget. Teams förblir som det är.",
+    "language": "Språk",
+    "languageAuto": "Följ webbläsaren",
+    "languageUnreviewed": "Den här översättningen har inte kontrollerats av en person som talar språket. Den kan innehålla fel.",
+    "languageReport": "Rapportera ett fel",
+    "languageEdit": "Rätta i filen",
+    "debug": "Felsökningslogg",
+    "debugHelp": "För en logg över vad tillägget gör i Teams, visad i vyn Felsökningslogg, och skriver fler detaljer i konsolen på Teams-sidan. Av som standard.",
+    "saved": "Sparat.",
+    "navigation": "Avsnitt i inställningarna",
+    "about": "Om"
+  },
+  "about": {
+    "text": "Ändrar din närvaro i Microsoft Teams efter ett schema, så att din status följer din dag. Det läser Teams sessionstoken i minnet för att anropa Teams närvarotjänst, och inget lämnar din webbläsare förutom det anropet.",
+    "project": "Projekt",
+    "source": "Källkod",
+    "issues": "Rapportera ett problem",
+    "privacy": "Integritetspolicy",
+    "licence": "MIT-licens",
+    "version": "Version :version",
+    "website": "Webbplats",
+    "support": "Stöd streamen",
+    "madeBy": "Gjord av Stanislas Poisson (Zairakai)",
+    "profiles": "Hitta mig",
+    "footerTitle": "Om skaparen",
+    "footerText": "Stanislas Poisson, senior fullstackutvecklare, bygger Zairakai-ekosystemet öppet och kodar det live på Twitch.",
+    "group": "Zairakai-gruppen"
+  },
+  "debug": {
+    "title": "Felsökningslogg",
+    "record": "Spela in loggen",
+    "on": "Loggen är på.",
+    "off": "Loggen är avstängd. Ingenting spelas in.",
+    "clear": "Rensa",
+    "empty": "Inget loggat ännu."
+  },
+  "appearance": {
+    "title": "Utseende",
+    "help": "Färger, kontrast, rörelse och text, så att du ser och läser så bra som möjligt. Varje sida i tillägget följer dessa val.",
+    "themeLabel": "Tema",
+    "theme": {
+      "auto": "Följ systemet",
+      "light": "Ljust",
+      "dark": "Mörkt"
+    },
+    "visionLabel": "Färgseende",
+    "vision": {
+      "standard": "Standard",
+      "red-green": "Rödgrön färgblindhet",
+      "blue-yellow": "Blågul färgblindhet",
+      "monochrome": "Ingen färg"
+    },
+    "contrastLabel": "Kontrast",
+    "contrast": {
+      "auto": "Följ systemet",
+      "standard": "Standard",
+      "high": "Hög"
+    },
+    "motionLabel": "Rörelse",
+    "motion": {
+      "auto": "Följ systemet",
+      "reduce": "Minskad"
+    },
+    "scaleLabel": "Textstorlek",
+    "spacingLabel": "Textavstånd",
+    "spacing": {
+      "default": "Vanligt",
+      "wide": "Brett",
+      "wcag": "Minimum enligt WCAG 1.4.12",
+      "widest": "Bredast"
+    },
+    "previewTitle": "Förhandsvisning",
+    "previewHelp": "Så ser sidorna ut med dina val. Varje ändring syns här direkt.",
+    "previewText": "Det här är ett exempelstycke för att bedöma textstorleken och avståndet mellan bokstäver, ord och rader.",
+    "previewLink": "En länk",
+    "previewPrimary": "Huvudåtgärd",
+    "previewSecondary": "Annan åtgärd",
+    "palette": "Färger",
+    "primary": "Primär",
+    "success": "Lyckades",
+    "warning": "Varning",
+    "error": "Fel",
+    "info": "Information",
+    "successText": "Inställningen sparades.",
+    "warningText": "Tillägget läses in på nytt.",
+    "errorText": "Värdet ligger utanför intervallet.",
+    "infoText": "Ändringen gäller direkt."
+  },
+  "status": {
+    "available": "Tillgänglig",
+    "busy": "Upptagen",
+    "doNotDisturb": "Stör ej",
+    "beRightBack": "Strax tillbaka",
+    "away": "Borta",
+    "offline": "Offline"
+  },
+  "schedule": {
+    "title": "Schema",
+    "help": "Den status som tillägget sätter i Teams för varje del av dagen. På lördag och söndag gäller statusen utanför arbetstid hela dagen.",
+    "times": "Tider",
+    "workStart": "Dagens början",
+    "lunchStart": "Lunchrastens början",
+    "lunchEnd": "Lunchrastens slut",
+    "workEnd": "Dagens slut",
+    "order": "De fyra tiderna måste följa dagens ordning.",
+    "statuses": "Statusar",
+    "duringWork": "Under arbetet",
+    "duringLunch": "Under lunchrasten",
+    "afterWork": "Utanför arbetstid och helg",
+    "afterWorkHelp": "Gäller före dagens början, efter dagens slut och hela dagen på lördag och söndag.",
+    "save": "Spara",
+    "reset": "Återställ till standardvärden",
+    "resetDone": "Standardvärdena är tillbaka.",
+    "errorFill": "Fyll i alla fyra tiderna.",
+    "errorOrder": "De fyra tiderna måste följa dagens ordning: början, lunchstart, lunchslut, slut."
+  },
+  "popup": {
+    "off": "Automatiseringen är avstängd. Teams förblir som det är.",
+    "accessNeeded": "Tillägget behöver ditt tillstånd för att fungera i Teams (Firefox frågar efter det i stället för att ge det vid installationen).",
+    "grantAccess": "Tillåt åtkomst till Teams",
+    "accessGranted": "Åtkomst beviljad: läs in din Teams-flik på nytt.",
+    "paused": "Pausad: en ändring gjordes i Teams. Tillägget tar över igen vid nästa ändring av schemat eller direkt med knappen nedan.",
+    "target": "Schemats status",
+    "lastApplied": "Senast inställd status",
+    "token": "Teams-session",
+    "captured": "fångad",
+    "notCaptured": "inte fångad",
+    "resume": "Återuppta automatiseringen",
+    "resumeSent": "Återupptagning skickad.",
+    "noTab": "Ingen Teams-flik är öppen.",
+    "debug": "Felsökningsläge",
+    "configure": "Schema och inställningar"
+  }
+}

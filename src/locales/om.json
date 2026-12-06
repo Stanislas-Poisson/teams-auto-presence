@@ -1,0 +1,142 @@
+{
+  "ext": {
+    "name": "Teams Auto Presence",
+    "description": "Argamuu keessan Microsoft Teams keessatti sagantaa irratti hundaa'uun jijjiira: hojii, boqonnaa laaftoo fi sa'aatii hojii alaa."
+  },
+  "options": {
+    "title": "Qindaa'inoota",
+    "enabled": "Banameera",
+    "enabledHelp": "Amala ofumaan hojjatu cufa utuu dabalata hin baasin. Teams akkuma jirutti hafa.",
+    "language": "Afaan",
+    "languageAuto": "Biraawzara hordofi",
+    "languageUnreviewed": "Namni afaan sana dubbatu hiikni kun hin sakatta'in. Dogoggoraan keessatti argamuu danda'a.",
+    "languageReport": "Dogoggora gabaasi",
+    "languageEdit": "Faayilii keessatti sirreessi",
+    "debug": "Galmee dogoggora sirreessuu",
+    "debugHelp": "Galmee waan dabalamni Teams keessatti raawwatu qaba, mul'ata Galmee sirreessuu keessatti agarsiifama, akkasumas odeeffannoo dabalataa console fuula Teams irratti barreessa. Durtii cufamee jira.",
+    "saved": "Kuufameera.",
+    "navigation": "Kutaalee qindaa'inootaa",
+    "about": "Waa'ee"
+  },
+  "about": {
+    "text": "Argamuu keessan Microsoft Teams keessatti sagantaa irratti hundaa'uun jijjiira, haalli keessan guyyaa keessan hordofuuf. Mallattoo walga'ii Teams yaadannoo keessatti dubbisa tajaajila argamuu Teams waamuuf, waamicha sana malees homtuu biraawzarii keessan hin dhiisu.",
+    "project": "Pirojektii",
+    "source": "Koodii madda",
+    "issues": "Rakkoo gabaasi",
+    "privacy": "Imaammata iccitii",
+    "licence": "Hayyama MIT",
+    "version": "Gosa :version",
+    "website": "Marsariitii",
+    "support": "Stream deeggari",
+    "madeBy": "Stanislas Poisson (Zairakai) tiin hojjetame",
+    "profiles": "Na barbaadi",
+    "footerTitle": "Waa'ee barreessaa",
+    "footerText": "Stanislas Poisson, misoomsaa fullstack ol'aanaan, ekosistemii Zairakai ifatti ijaaraa kallattiin Twitch irratti koodii barreessa.",
+    "group": "Gareen Zairakai"
+  },
+  "debug": {
+    "title": "Galmee dogoggora sirreessuu",
+    "record": "Galmee galmeessi",
+    "on": "Galmeen banameera.",
+    "off": "Galmeen cufameera. Homaatuu hin galmaa’u.",
+    "clear": "Haqi",
+    "empty": "Ammaaf homaatu hin galmaa'in."
+  },
+  "appearance": {
+    "title": "Bifa",
+    "help": "Halluu, garaagarummaa ibsaa, socho'uu fi barreeffama, akka gaariitti argituu fi dubbistuuf. Fuulli dabalataa hundi filannoowwan kana hordofa.",
+    "themeLabel": "Mataduree",
+    "theme": {
+      "auto": "Sirna hordofi",
+      "light": "Ifaa",
+      "dark": "Dukkanaa'aa"
+    },
+    "visionLabel": "Argaa halluu",
+    "vision": {
+      "standard": "Idilee",
+      "red-green": "Jaamummaa halluu diimaa-magariisaa",
+      "blue-yellow": "Jaamummaa halluu cuquliisaa-bulloo",
+      "monochrome": "Halluu malee"
+    },
+    "contrastLabel": "Garaagarummaa ibsaa",
+    "contrast": {
+      "auto": "Sirna hordofi",
+      "standard": "Idilee",
+      "high": "Ol'aanaa"
+    },
+    "motionLabel": "Socho'uu",
+    "motion": {
+      "auto": "Sirna hordofi",
+      "reduce": "Hir'ifame"
+    },
+    "scaleLabel": "Hamma barreeffamaa",
+    "spacingLabel": "Iddoo barreeffamaa",
+    "spacing": {
+      "default": "Idilee",
+      "wide": "Bal'aa",
+      "wcag": "Xiqqaan WCAG 1.4.12",
+      "widest": "Kan caalaatti bal'aa"
+    },
+    "previewTitle": "Dursa ilaaluu",
+    "previewHelp": "Akkasitti fuulonni filannoo keetiin mul'atu. Jijjiiramni hundi asitti battalumatti mul'ata.",
+    "previewText": "Kun keewwata fakkeenyaati, hamma barreeffamaa fi iddoo qubeewwan, jechootaa fi sarara gidduu jiru madaaluuf.",
+    "previewLink": "Hidhaa",
+    "previewPrimary": "Gochaa ijoo",
+    "previewSecondary": "Gochaa biraa",
+    "palette": "Halluuwwan",
+    "primary": "Inni jalqabaa",
+    "success": "Milkaa'ina",
+    "warning": "Akeekkachiisa",
+    "error": "Dogoggora",
+    "info": "Odeeffannoo",
+    "successText": "Qindaa'inni kuufameera.",
+    "warningText": "Dabalamni deebi'ee ni fe'ama.",
+    "errorText": "Gatiin daangaa ala jira.",
+    "infoText": "Jijjiiramni battalumatti hojii irra oola."
+  },
+  "status": {
+    "available": "Argama",
+    "busy": "Jiru hojii",
+    "doNotDisturb": "Hin cinqamin",
+    "beRightBack": "Dafee deebi'a",
+    "away": "Hin jiru",
+    "offline": "Toora irra hin jiru"
+  },
+  "schedule": {
+    "title": "Sagantaa",
+    "help": "Haala dabalamni Teams keessatti kutaa guyyaa tokkoo tokkoof kaa'u. Sambata fi Dilbata, haalli sa'aatii hojii alaa guyyaa guutuu hojii irra oola.",
+    "times": "Yeroowwan",
+    "workStart": "Jalqaba guyyaa",
+    "lunchStart": "Jalqaba boqonnaa laaftoo",
+    "lunchEnd": "Xumura boqonnaa laaftoo",
+    "workEnd": "Xumura guyyaa",
+    "order": "Yeroowwan afran tartiiba guyyaa hordofuu qabu.",
+    "statuses": "Haalawwan",
+    "duringWork": "Yeroo hojii",
+    "duringLunch": "Yeroo boqonnaa laaftoo",
+    "afterWork": "Sa'aatii hojii alaa fi xumura torbanii",
+    "afterWorkHelp": "Dura jalqaba guyyaa, booda xumura guyyaa, fi guyyaa guutuu Sambata fi Dilbata hojii irra oola.",
+    "save": "Olkaa'i",
+    "reset": "Gara durtiitti deebisi",
+    "resetDone": "Gatiiwwan durtii deebi'aniiru.",
+    "errorFill": "Yeroowwan afran hunda guuti.",
+    "errorOrder": "Yeroowwan afran tartiiba guyyaa hordofuu qabu: jalqaba, jalqaba laaftoo, xumura laaftoo, xumura."
+  },
+  "popup": {
+    "off": "Amalli ofumaan cufameera. Teams akkuma jirutti hafa.",
+    "accessNeeded": "Dabalamni Teams keessatti hojjachuuf option keessan barbaada (Firefox yeroo kaa'uu kennuu mannaa gaafata).",
+    "grantAccess": "Teams seenuuf eeyyami",
+    "accessGranted": "Seensi kennameera: tab Teams keessan deebisaa fe'i.",
+    "paused": "Dhaabameera: jijjiiramni Teams keessatti godhameera. Dabalamni jijjiirama sagantaa itti aanu irratti, ykn battalumatti qabduu gadii fayyadamuun deebi'ee fudhata.",
+    "target": "Haala sagantaa",
+    "lastApplied": "Haala dhumaa kaa'ame",
+    "token": "Walga'ii Teams",
+    "captured": "qabameera",
+    "notCaptured": "hin qabamne",
+    "resume": "Amala ofumaan itti fufi",
+    "resumeSent": "Itti fufuun ergameera.",
+    "noTab": "Tab Teams tokko iyyuu hin banamne.",
+    "debug": "Haala sirreessuu",
+    "configure": "Sagantaa fi qindaa'inoota"
+  }
+}

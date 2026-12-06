@@ -1,0 +1,142 @@
+{
+  "ext": {
+    "name": "Teams Auto Presence",
+    "description": "Muda a tua presença no Microsoft Teams segundo um horário: trabalho, pausa para almoço e fora de horas."
+  },
+  "options": {
+    "title": "Definições",
+    "enabled": "Ativada",
+    "enabledHelp": "Desativa a automatização sem remover a extensão. O Teams fica como está.",
+    "language": "Idioma",
+    "languageAuto": "Seguir o navegador",
+    "languageUnreviewed": "Esta tradução não foi verificada por uma pessoa que fale o idioma. Pode conter erros.",
+    "languageReport": "Comunicar um erro",
+    "languageEdit": "Corrigir no ficheiro",
+    "debug": "Registo de depuração",
+    "debugHelp": "Mantém um registo do que a extensão faz no Teams, mostrado na vista Registo de depuração, e escreve mais detalhes na consola da página do Teams. Desativado por predefinição.",
+    "saved": "Guardado.",
+    "navigation": "Secções das definições",
+    "about": "Acerca de"
+  },
+  "about": {
+    "text": "Muda a tua presença no Microsoft Teams segundo um horário, para que o teu estado acompanhe o teu dia. Lê na memória o token de sessão do Teams para chamar o serviço de presença do Teams, e nada sai do teu navegador exceto essa chamada.",
+    "project": "Projeto",
+    "source": "Código-fonte",
+    "issues": "Comunicar um problema",
+    "privacy": "Política de privacidade",
+    "licence": "Licença MIT",
+    "version": "Versão :version",
+    "website": "Site",
+    "support": "Apoiar o stream",
+    "madeBy": "Feito por Stanislas Poisson (Zairakai)",
+    "profiles": "Encontre-me",
+    "footerTitle": "Sobre o autor",
+    "footerText": "Stanislas Poisson, programador fullstack sénior, constrói o ecossistema Zairakai em aberto e programa-o em direto na Twitch.",
+    "group": "O grupo Zairakai"
+  },
+  "debug": {
+    "title": "Registo de depuração",
+    "record": "Gravar o registo",
+    "on": "O registo está ativado.",
+    "off": "O registo está desativado. Nada é gravado.",
+    "clear": "Limpar",
+    "empty": "Ainda nada registado."
+  },
+  "appearance": {
+    "title": "Aparência",
+    "help": "Cores, contraste, movimento e texto, para ver e ler o melhor possível. Cada página da extensão segue estas escolhas.",
+    "themeLabel": "Tema",
+    "theme": {
+      "auto": "Seguir o sistema",
+      "light": "Claro",
+      "dark": "Escuro"
+    },
+    "visionLabel": "Visão das cores",
+    "vision": {
+      "standard": "Padrão",
+      "red-green": "Daltonismo vermelho-verde",
+      "blue-yellow": "Daltonismo azul-amarelo",
+      "monochrome": "Sem cor"
+    },
+    "contrastLabel": "Contraste",
+    "contrast": {
+      "auto": "Seguir o sistema",
+      "standard": "Padrão",
+      "high": "Alto"
+    },
+    "motionLabel": "Movimento",
+    "motion": {
+      "auto": "Seguir o sistema",
+      "reduce": "Reduzido"
+    },
+    "scaleLabel": "Tamanho do texto",
+    "spacingLabel": "Espaçamento do texto",
+    "spacing": {
+      "default": "Habitual",
+      "wide": "Largo",
+      "wcag": "Mínimo da WCAG 1.4.12",
+      "widest": "O mais largo"
+    },
+    "previewTitle": "Pré-visualização",
+    "previewHelp": "Assim ficam as páginas com as suas escolhas. Cada alteração aparece aqui de imediato.",
+    "previewText": "Este é um parágrafo de exemplo, para avaliar o tamanho do texto e o espaço entre as letras, as palavras e as linhas.",
+    "previewLink": "Uma ligação",
+    "previewPrimary": "Ação principal",
+    "previewSecondary": "Outra ação",
+    "palette": "Cores",
+    "primary": "Principal",
+    "success": "Sucesso",
+    "warning": "Aviso",
+    "error": "Erro",
+    "info": "Informação",
+    "successText": "A definição foi guardada.",
+    "warningText": "A extensão vai ser recarregada.",
+    "errorText": "O valor está fora do intervalo.",
+    "infoText": "A alteração aplica-se de imediato."
+  },
+  "status": {
+    "available": "Disponível",
+    "busy": "Ocupado",
+    "doNotDisturb": "Não incomodar",
+    "beRightBack": "Volto já",
+    "away": "Ausente",
+    "offline": "Offline"
+  },
+  "schedule": {
+    "title": "Horário",
+    "help": "O estado que a extensão define no Teams para cada parte do dia. Ao sábado e ao domingo, o estado de fora de horas aplica-se todo o dia.",
+    "times": "Horas",
+    "workStart": "Início do dia",
+    "lunchStart": "Início da pausa para almoço",
+    "lunchEnd": "Fim da pausa para almoço",
+    "workEnd": "Fim do dia",
+    "order": "As quatro horas têm de seguir a ordem do dia.",
+    "statuses": "Estados",
+    "duringWork": "Durante o trabalho",
+    "duringLunch": "Durante a pausa para almoço",
+    "afterWork": "Fora de horas e fim de semana",
+    "afterWorkHelp": "Aplica-se antes do início do dia, depois do fim do dia, e todo o dia ao sábado e ao domingo.",
+    "save": "Guardar",
+    "reset": "Repor os valores predefinidos",
+    "resetDone": "Os valores predefinidos voltaram.",
+    "errorFill": "Preenche as quatro horas.",
+    "errorOrder": "As quatro horas têm de seguir a ordem do dia: início, início do almoço, fim do almoço, fim."
+  },
+  "popup": {
+    "off": "A automatização está desativada. O Teams fica como está.",
+    "accessNeeded": "A extensão precisa da tua permissão para funcionar no Teams (o Firefox pede-a em vez de a conceder na instalação).",
+    "grantAccess": "Permitir o acesso ao Teams",
+    "accessGranted": "Acesso concedido: recarrega o separador do Teams.",
+    "paused": "Em pausa: foi feita uma alteração no Teams. A extensão retoma na próxima mudança do horário, ou de imediato com o botão abaixo.",
+    "target": "Estado do horário",
+    "lastApplied": "Último estado definido",
+    "token": "Sessão do Teams",
+    "captured": "capturada",
+    "notCaptured": "não capturada",
+    "resume": "Retomar a automatização",
+    "resumeSent": "Retoma enviada.",
+    "noTab": "Nenhum separador do Teams está aberto.",
+    "debug": "Modo de depuração",
+    "configure": "Horário e definições"
+  }
+}

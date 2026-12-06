@@ -1,0 +1,142 @@
+{
+  "ext": {
+    "name": "Teams Auto Presence",
+    "description": "Canvia la teva presència a Microsoft Teams segons un horari: feina, pausa per dinar i fora d'horari."
+  },
+  "options": {
+    "title": "Paràmetres",
+    "enabled": "Activada",
+    "enabledHelp": "Desactiva l'automatització sense treure l'extensió. Teams es queda tal com és.",
+    "language": "Llengua",
+    "languageAuto": "Segueix el navegador",
+    "languageUnreviewed": "Aquesta traducció no l'ha revisada una persona que parli la llengua. Pot contenir errors.",
+    "languageReport": "Informa d'un error",
+    "languageEdit": "Corregeix-ho al fitxer",
+    "debug": "Registre de depuració",
+    "debugHelp": "Manté un registre del que fa l'extensió a Teams, que es mostra a la vista Registre de depuració, i escriu més detalls a la consola de la pàgina de Teams. Desactivat per defecte.",
+    "saved": "Desat.",
+    "navigation": "Seccions dels paràmetres",
+    "about": "Quant a"
+  },
+  "about": {
+    "text": "Canvia la teva presència a Microsoft Teams segons un horari, perquè el teu estat segueixi la teva jornada. Llegeix a la memòria el testimoni de sessió de Teams per cridar el servei de presència de Teams, i res no surt del teu navegador llevat d'aquesta crida.",
+    "project": "Projecte",
+    "source": "Codi font",
+    "issues": "Informa d'un problema",
+    "privacy": "Política de privadesa",
+    "licence": "Llicència MIT",
+    "version": "Versió :version",
+    "website": "Lloc web",
+    "support": "Dona suport al stream",
+    "madeBy": "Fet per Stanislas Poisson (Zairakai)",
+    "profiles": "Trobeu-me",
+    "footerTitle": "Sobre l'autor",
+    "footerText": "Stanislas Poisson, desenvolupador fullstack sènior, construeix l'ecosistema Zairakai en obert i el programa en directe a Twitch.",
+    "group": "El grup Zairakai"
+  },
+  "debug": {
+    "title": "Registre de depuració",
+    "record": "Registra el diari",
+    "on": "El registre està activat.",
+    "off": "El diari està desactivat. No es registra res.",
+    "clear": "Esborra",
+    "empty": "Encara no s'ha registrat res."
+  },
+  "appearance": {
+    "title": "Aparença",
+    "help": "Colors, contrast, moviment i text, per veure i llegir millor. Cada pàgina de l'extensió segueix aquestes opcions.",
+    "themeLabel": "Tema",
+    "theme": {
+      "auto": "Segueix el sistema",
+      "light": "Clar",
+      "dark": "Fosc"
+    },
+    "visionLabel": "Visió dels colors",
+    "vision": {
+      "standard": "Estàndard",
+      "red-green": "Daltonisme vermell-verd",
+      "blue-yellow": "Daltonisme blau-groc",
+      "monochrome": "Sense color"
+    },
+    "contrastLabel": "Contrast",
+    "contrast": {
+      "auto": "Segueix el sistema",
+      "standard": "Estàndard",
+      "high": "Alt"
+    },
+    "motionLabel": "Moviment",
+    "motion": {
+      "auto": "Segueix el sistema",
+      "reduce": "Reduït"
+    },
+    "scaleLabel": "Mida del text",
+    "spacingLabel": "Espaiat del text",
+    "spacing": {
+      "default": "Habitual",
+      "wide": "Ampli",
+      "wcag": "Mínim de WCAG 1.4.12",
+      "widest": "El més ampli"
+    },
+    "previewTitle": "Vista prèvia",
+    "previewHelp": "Així es veuen les pàgines amb les teves opcions. Cada canvi es mostra aquí a l'instant.",
+    "previewText": "Aquest és un paràgraf d'exemple, per jutjar la mida del text i l'espai entre les lletres, les paraules i les línies.",
+    "previewLink": "Un enllaç",
+    "previewPrimary": "Acció principal",
+    "previewSecondary": "Una altra acció",
+    "palette": "Colors",
+    "primary": "Principal",
+    "success": "Èxit",
+    "warning": "Advertència",
+    "error": "Error",
+    "info": "Informació",
+    "successText": "El paràmetre s'ha desat.",
+    "warningText": "L'extensió es tornarà a carregar.",
+    "errorText": "El valor és fora de l'interval.",
+    "infoText": "El canvi s'aplica a l'instant."
+  },
+  "status": {
+    "available": "Disponible",
+    "busy": "Ocupat",
+    "doNotDisturb": "No molesteu",
+    "beRightBack": "Torno de seguida",
+    "away": "Absent",
+    "offline": "Fora de línia"
+  },
+  "schedule": {
+    "title": "Horari",
+    "help": "L'estat que l'extensió estableix a Teams per a cada part del dia. Dissabtes i diumenges, l'estat de fora d'horari s'aplica tot el dia.",
+    "times": "Hores",
+    "workStart": "Inici de la jornada",
+    "lunchStart": "Inici de la pausa per dinar",
+    "lunchEnd": "Fi de la pausa per dinar",
+    "workEnd": "Fi de la jornada",
+    "order": "Les quatre hores han de seguir l'ordre del dia.",
+    "statuses": "Estats",
+    "duringWork": "Durant la feina",
+    "duringLunch": "Durant la pausa per dinar",
+    "afterWork": "Fora d'horari i cap de setmana",
+    "afterWorkHelp": "S'aplica abans de l'inici de la jornada, després del final, i tot el dia els dissabtes i diumenges.",
+    "save": "Desa",
+    "reset": "Restableix els valors per defecte",
+    "resetDone": "Els valors per defecte han tornat.",
+    "errorFill": "Omple les quatre hores.",
+    "errorOrder": "Les quatre hores han de seguir l'ordre del dia: inici, inici del dinar, fi del dinar, fi."
+  },
+  "popup": {
+    "off": "L'automatització està desactivada. Teams es queda tal com és.",
+    "accessNeeded": "L'extensió necessita el teu permís per funcionar a Teams (Firefox el demana en lloc de concedir-lo a la instal·lació).",
+    "grantAccess": "Permet l'accés a Teams",
+    "accessGranted": "Accés concedit: torna a carregar la pestanya de Teams.",
+    "paused": "En pausa: s'ha fet un canvi a Teams. L'extensió ho torna a assumir al proper canvi de l'horari, o a l'instant amb el botó de sota.",
+    "target": "Estat de l'horari",
+    "lastApplied": "Últim estat establert",
+    "token": "Sessió de Teams",
+    "captured": "capturada",
+    "notCaptured": "no capturada",
+    "resume": "Reprèn l'automatització",
+    "resumeSent": "Represa enviada.",
+    "noTab": "No hi ha cap pestanya de Teams oberta.",
+    "debug": "Mode de depuració",
+    "configure": "Horari i configuració"
+  }
+}

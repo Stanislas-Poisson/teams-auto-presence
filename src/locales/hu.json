@@ -1,0 +1,142 @@
+{
+  "ext": {
+    "name": "Teams Auto Presence",
+    "description": "Az ütemezésed szerint módosítja a Microsoft Teams-jelenléted: munka, ebédszünet és munkaidőn kívül."
+  },
+  "options": {
+    "title": "Beállítások",
+    "enabled": "Bekapcsolva",
+    "enabledHelp": "Kikapcsolja az automatizálást a bővítmény eltávolítása nélkül. A Teams úgy marad, ahogy van.",
+    "language": "Nyelv",
+    "languageAuto": "A böngészőt követi",
+    "languageUnreviewed": "Ezt a fordítást nem ellenőrizte olyan személy, aki beszéli a nyelvet. Hibákat tartalmazhat.",
+    "languageReport": "Hiba jelentése",
+    "languageEdit": "Javítás a fájlban",
+    "debug": "Hibakeresési napló",
+    "debugHelp": "Naplót vezet arról, mit csinál a bővítmény a Teamsben, a Hibakeresési napló nézetben jeleníti meg, és több részletet ír a Teams-oldal konzoljába. Alapértelmezés szerint ki van kapcsolva.",
+    "saved": "Mentve.",
+    "navigation": "A beállítások részei",
+    "about": "Névjegy"
+  },
+  "about": {
+    "text": "Az ütemezésed szerint módosítja a Microsoft Teams-jelenléted, hogy az állapotod kövesse a napodat. A memóriában olvassa a Teams munkamenet-tokenjét a Teams jelenlét-szolgáltatásának hívásához, és ezen a híváson kívül semmi sem hagyja el a böngésződet.",
+    "project": "Projekt",
+    "source": "Forráskód",
+    "issues": "Probléma jelentése",
+    "privacy": "Adatvédelmi irányelvek",
+    "licence": "MIT-licenc",
+    "version": "Verzió: :version",
+    "website": "Weboldal",
+    "support": "A stream támogatása",
+    "madeBy": "Készítette: Stanislas Poisson (Zairakai)",
+    "profiles": "Itt találsz meg",
+    "footerTitle": "A szerzőről",
+    "footerText": "Stanislas Poisson, senior fullstack fejlesztő, nyíltan építi a Zairakai ökoszisztémát, és élőben programozza a Twitch-en.",
+    "group": "A Zairakai csoport"
+  },
+  "debug": {
+    "title": "Hibakeresési napló",
+    "record": "Napló rögzítése",
+    "on": "A napló be van kapcsolva.",
+    "off": "A napló ki van kapcsolva. Semmi sem kerül rögzítésre.",
+    "clear": "Törlés",
+    "empty": "Még nincs semmi naplózva."
+  },
+  "appearance": {
+    "title": "Megjelenés",
+    "help": "Színek, kontraszt, mozgás és szöveg, hogy a lehető legjobban láss és olvass. A bővítmény minden oldala követi ezeket a választásokat.",
+    "themeLabel": "Téma",
+    "theme": {
+      "auto": "A rendszert követi",
+      "light": "Világos",
+      "dark": "Sötét"
+    },
+    "visionLabel": "Színlátás",
+    "vision": {
+      "standard": "Alapértelmezett",
+      "red-green": "Piros-zöld színtévesztés",
+      "blue-yellow": "Kék-sárga színtévesztés",
+      "monochrome": "Szín nélkül"
+    },
+    "contrastLabel": "Kontraszt",
+    "contrast": {
+      "auto": "A rendszert követi",
+      "standard": "Alapértelmezett",
+      "high": "Magas"
+    },
+    "motionLabel": "Mozgás",
+    "motion": {
+      "auto": "A rendszert követi",
+      "reduce": "Csökkentett"
+    },
+    "scaleLabel": "Szövegméret",
+    "spacingLabel": "Szövegköz",
+    "spacing": {
+      "default": "Szokásos",
+      "wide": "Széles",
+      "wcag": "A WCAG 1.4.12 minimuma",
+      "widest": "Legszélesebb"
+    },
+    "previewTitle": "Előnézet",
+    "previewHelp": "Így néznek ki az oldalak a választásaiddal. Minden változás azonnal látszik itt.",
+    "previewText": "Ez egy példaszöveg, amelyen megítélheted a szövegméretet, valamint a betűk, a szavak és a sorok közti távolságot.",
+    "previewLink": "Egy hivatkozás",
+    "previewPrimary": "Fő művelet",
+    "previewSecondary": "Másik művelet",
+    "palette": "Színek",
+    "primary": "Elsődleges",
+    "success": "Siker",
+    "warning": "Figyelmeztetés",
+    "error": "Hiba",
+    "info": "Információ",
+    "successText": "A beállítás mentve.",
+    "warningText": "A bővítmény újratöltődik.",
+    "errorText": "Az érték a tartományon kívül esik.",
+    "infoText": "A módosítás azonnal érvénybe lép."
+  },
+  "status": {
+    "available": "Elérhető",
+    "busy": "Foglalt",
+    "doNotDisturb": "Ne zavarjanak",
+    "beRightBack": "Mindjárt jövök",
+    "away": "Távol",
+    "offline": "Offline"
+  },
+  "schedule": {
+    "title": "Ütemezés",
+    "help": "Az állapot, amelyet a bővítmény a Teamsben a nap minden részére beállít. Szombaton és vasárnap a munkaidőn kívüli állapot egész nap érvényes.",
+    "times": "Időpontok",
+    "workStart": "A nap kezdete",
+    "lunchStart": "Az ebédszünet kezdete",
+    "lunchEnd": "Az ebédszünet vége",
+    "workEnd": "A nap vége",
+    "order": "A négy időpontnak követnie kell a nap sorrendjét.",
+    "statuses": "Állapotok",
+    "duringWork": "Munka közben",
+    "duringLunch": "Ebédszünet alatt",
+    "afterWork": "Munkaidőn kívül és hétvégén",
+    "afterWorkHelp": "A nap kezdete előtt, a nap vége után, valamint szombaton és vasárnap egész nap érvényes.",
+    "save": "Mentés",
+    "reset": "Visszaállítás az alapértékekre",
+    "resetDone": "Az alapértékek visszatértek.",
+    "errorFill": "Töltsd ki mind a négy időpontot.",
+    "errorOrder": "A négy időpontnak követnie kell a nap sorrendjét: kezdet, ebéd kezdete, ebéd vége, vég."
+  },
+  "popup": {
+    "off": "Az automatizálás ki van kapcsolva. A Teams úgy marad, ahogy van.",
+    "accessNeeded": "A bővítménynek szüksége van az engedélyedre a Teamsben való működéshez (a Firefox ezt telepítéskor megadás helyett kéri).",
+    "grantAccess": "Hozzáférés engedélyezése a Teamshez",
+    "accessGranted": "Hozzáférés megadva: töltsd újra a Teams-lapot.",
+    "paused": "Szüneteltetve: a Teamsben módosítás történt. A bővítmény az ütemezés következő változásakor vagy azonnal, az alábbi gombbal veszi át újra az irányítást.",
+    "target": "Az ütemezés állapota",
+    "lastApplied": "Utoljára beállított állapot",
+    "token": "Teams-munkamenet",
+    "captured": "rögzítve",
+    "notCaptured": "nincs rögzítve",
+    "resume": "Automatizálás folytatása",
+    "resumeSent": "Folytatás elküldve.",
+    "noTab": "Nincs megnyitva Teams-lap.",
+    "debug": "Hibakeresési mód",
+    "configure": "Ütemezés és beállítások"
+  }
+}

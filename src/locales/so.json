@@ -1,0 +1,142 @@
+{
+  "ext": {
+    "name": "Teams Auto Presence",
+    "description": "Wuxuu beddelaa joogitaankaaga Microsoft Teams sida jadwal ahaan: shaqo, nasashada qadada iyo waqtiyada shaqada ka baxsan."
+  },
+  "options": {
+    "title": "Dejinta",
+    "enabled": "La shaqeeyay",
+    "enabledHelp": "Wuxuu damiyaa otomaatigga isagoo aan ka saarin kordhiyaha. Teams wuxuu ahaanayaa sidiisii.",
+    "language": "Luqad",
+    "languageAuto": "Raac browserka",
+    "languageUnreviewed": "Tarjumaadan ma hubin qof luqadda ku hadla. Waxaa laga yaabaa inay ka mid noqoto khaladaad.",
+    "languageReport": "Sheeg khalad",
+    "languageEdit": "Ku saxo faylka",
+    "debug": "Diiwaanka hagaajinta khaladaadka",
+    "debugHelp": "Wuxuu haystaa diiwaan ku saabsan waxa kordhiyuhu ku sameeyo Teams, oo lagu muujiyo muuqaalka Diiwaanka cilad-bixinta, wuxuuna ku qoraa faahfaahin dheeraad ah console-ka boggga Teams. Si caadi ah waa la damiyay.",
+    "saved": "La keydiyay.",
+    "navigation": "Qaybaha dejinta",
+    "about": "Ku saabsan"
+  },
+  "about": {
+    "text": "Wuxuu beddelaa joogitaankaaga Microsoft Teams sida jadwal ahaan, si xaaladdaadu u raacdo maalintaada. Wuxuu xusuusta ku akhriyaa token-ka kalfadhiga Teams si uu u wco adeegga joogitaanka Teams, wax kale oo ka baxaana biraawsarkaaga marka laga reebo wicitaankaas.",
+    "project": "Mashruuc",
+    "source": "Koodhka isha",
+    "issues": "Sheeg dhibaato",
+    "privacy": "Siyaasadda sirta",
+    "licence": "Shatiga MIT",
+    "version": "Nooca :version",
+    "website": "Boggga internetka",
+    "support": "Taageer stream-ka",
+    "madeBy": "Waxaa sameeyay Stanislas Poisson (Zairakai)",
+    "profiles": "I hel",
+    "footerTitle": "Ku saabsan qoraaga",
+    "footerText": "Stanislas Poisson, horumariye fullstack sare, wuxuu dhisaa nidaamka Zairakai si furan wuxuuna ku barnaamajiyaa si toos ah Twitch.",
+    "group": "Kooxda Zairakai"
+  },
+  "debug": {
+    "title": "Diiwaanka hagaajinta khaladaadka",
+    "record": "Diiwaan geli diiwaanka",
+    "on": "Diiwaanka waa shidan yahay.",
+    "off": "Diiwaanka waa damaysan yahay. Waxba lama diiwaan gelin.",
+    "clear": "Nadiifi",
+    "empty": "Wax weli lama diiwaangelin."
+  },
+  "appearance": {
+    "title": "Muuqaalka",
+    "help": "Midabada, kala duwanaanshaha iftiinka, dhaqdhaqaaqa iyo qoraalka, si aad si fiican ugu aragto oo aad u akhrido. Bog kasta oo kordhinta ah wuxuu raacaa doorashooyinkan.",
+    "themeLabel": "Muuqaal",
+    "theme": {
+      "auto": "Raac nidaamka",
+      "light": "Iftiin",
+      "dark": "Mugdi"
+    },
+    "visionLabel": "Aragga midabada",
+    "vision": {
+      "standard": "Caadi",
+      "red-green": "Indhosarcaad cas-cagaar",
+      "blue-yellow": "Indhosarcaad buluug-jaalle",
+      "monochrome": "Midab la'aan"
+    },
+    "contrastLabel": "Kala duwanaanshaha iftiinka",
+    "contrast": {
+      "auto": "Raac nidaamka",
+      "standard": "Caadi",
+      "high": "Sare"
+    },
+    "motionLabel": "Dhaqdhaqaaq",
+    "motion": {
+      "auto": "Raac nidaamka",
+      "reduce": "La yareeyay"
+    },
+    "scaleLabel": "Cabbirka qoraalka",
+    "spacingLabel": "Meelaynta qoraalka",
+    "spacing": {
+      "default": "Caadi",
+      "wide": "Ballaaran",
+      "wcag": "Ugu yaraan WCAG 1.4.12",
+      "widest": "Ugu ballaaran"
+    },
+    "previewTitle": "Hordhac",
+    "previewHelp": "Sidaas ayay boggagu u muuqdaan doorashooyinkaaga. Isbeddel kasta halkan ayuu ka muuqdaa isla markiiba.",
+    "previewText": "Kani waa tuduc tusaale ah, si loo qiimeeyo cabbirka qoraalka iyo meesha u dhaxaysa xarfaha, ereyada iyo sadarrada.",
+    "previewLink": "Xiriiriye",
+    "previewPrimary": "Tallaabada ugu muhiimsan",
+    "previewSecondary": "Tallaabo kale",
+    "palette": "Midabada",
+    "primary": "Aasaasi",
+    "success": "Guul",
+    "warning": "Digniin",
+    "error": "Khalad",
+    "info": "Macluumaad",
+    "successText": "Dejinta waa la keydiyay.",
+    "warningText": "Kordhiyaha dib ayaa loo rari doonaa.",
+    "errorText": "Qiimuhu wuu ka baxsan yahay xadka.",
+    "infoText": "Isbeddelka isla markiiba ayuu shaqeeyaa."
+  },
+  "status": {
+    "available": "La heli karo",
+    "busy": "Mashquul",
+    "doNotDisturb": "Ha dhibin",
+    "beRightBack": "Dhawaan ayaan soo laaban",
+    "away": "Maqan",
+    "offline": "Khadka ka baxsan"
+  },
+  "schedule": {
+    "title": "Jadwalka",
+    "help": "Xaaladda uu kordhiyuhu ku dejiyo Teams qayb kasta oo maalinta ah. Sabtida iyo Axadda, xaaladda waqtiyada shaqada ka baxsan waxay khuseysaa maalinta oo dhan.",
+    "times": "Waqtiyada",
+    "workStart": "Bilowga maalinta",
+    "lunchStart": "Bilowga nasashada qadada",
+    "lunchEnd": "Dhammaadka nasashada qadada",
+    "workEnd": "Dhammaadka maalinta",
+    "order": "Afarta waqti waa inay raacaan nidaamka maalinta.",
+    "statuses": "Xaaladaha",
+    "duringWork": "Inta shaqada lagu jiro",
+    "duringLunch": "Inta nasashada qadada lagu jiro",
+    "afterWork": "Waqtiyada shaqada ka baxsan iyo dhammaadka usbuuca",
+    "afterWorkHelp": "Waxay khuseysaa ka hor bilowga maalinta, ka dib dhammaadka maalinta, iyo maalinta oo dhan Sabtida iyo Axadda.",
+    "save": "Kaydi",
+    "reset": "Ku celi qiimaha caadiga ah",
+    "resetDone": "Qiimaha caadiga ah waa soo noqdeen.",
+    "errorFill": "Buuxi afarta waqti.",
+    "errorOrder": "Afarta waqti waa inay raacaan nidaamka maalinta: bilow, bilowga qadada, dhammaadka qadada, dhammaad."
+  },
+  "popup": {
+    "off": "Otomaatiggu waa dansan yahay. Teams wuxuu ahaanayaa sidiisii.",
+    "accessNeeded": "Kordhiyuhu wuxuu u baahan yahay ogolaanshahaaga si uu ugu shaqeeyo Teams (Firefox ayaa weydiista halkii uu ka bixin lahaa rakibidda).",
+    "grantAccess": "Ogolow gelitaanka Teams",
+    "accessGranted": "Gelitaan waa la bixiyay: dib u rari tab-kaaga Teams.",
+    "paused": "La hakiyay: isbeddel ayaa lagu sameeyay Teams. Kordhiyuhu wuu dib u qaadayaa isbeddelka xiga ee jadwalka, ama isla markiiba badhanka hoose.",
+    "target": "Xaaladda jadwalka",
+    "lastApplied": "Xaaladdii ugu dambaysay ee la dejiyay",
+    "token": "Kalfadhiga Teams",
+    "captured": "la qabtay",
+    "notCaptured": "lama qabsan",
+    "resume": "Sii wad otomaatigga",
+    "resumeSent": "Sii wadista waa la diray.",
+    "noTab": "Tab Teams ah ma furna.",
+    "debug": "Habka cilad-bixinta",
+    "configure": "Jadwalka iyo dejinta"
+  }
+}

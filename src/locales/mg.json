@@ -1,0 +1,142 @@
+{
+  "ext": {
+    "name": "Teams Auto Presence",
+    "description": "Manova ny fisiananao ao amin'ny Microsoft Teams araka ny fandaharam-potoana: asa, fialan-tsasatra atoandro ary ivelan'ny ora fiasana."
+  },
+  "options": {
+    "title": "Fanamboarana",
+    "enabled": "Nampiasaina",
+    "enabledHelp": "Manaisotra ny fanaovana ho azy tsy manala ny fanitarana. Mijanona toy ny teo ny Teams.",
+    "language": "Fiteny",
+    "languageAuto": "Araho ny mpizaha tany",
+    "languageUnreviewed": "Tsy nodinihin'ny olona mahay ny fiteny ity fandikan-teny ity. Mety ho misy fahadisoana.",
+    "languageReport": "Tatitra ny fahadisoana",
+    "languageEdit": "Anitsio ao amin'ny rakitra",
+    "debug": "Gazety fanitsiana hadisoana",
+    "debugHelp": "Mitahiry diary momba izay ataon'ny fanitarana ao amin'ny Teams, aseho ao amin'ny fijerena Diarin'ny fanamboarana, ary manoratra antsipiriany bebe kokoa ao amin'ny console an'ny pejin'ny Teams. Naseho ho tsy mandeha amin'ny ankapobeny.",
+    "saved": "Voatahiry.",
+    "navigation": "Ireo fizarana amin'ny fanamboarana",
+    "about": "Momba"
+  },
+  "about": {
+    "text": "Manova ny fisiananao ao amin'ny Microsoft Teams araka ny fandaharam-potoana, mba hanarahan'ny sata-nao ny andronao. Mamaky ny token-n'ny session an'ny Teams ao anaty mémoire izy mba hiantso ny serivisin'ny fisian'ny Teams, ary tsy misy mivoaka ny navigateurao afa-tsy izany antso izany.",
+    "project": "Tetikasa",
+    "source": "Kaody loharano",
+    "issues": "Tatitra olana",
+    "privacy": "Politikan'ny fiainana manokana",
+    "licence": "Fahazoan-dalana MIT",
+    "version": "Dikan-teny :version",
+    "website": "Tranokala",
+    "support": "Tohano ny stream",
+    "madeBy": "Nataon'i Stanislas Poisson (Zairakai)",
+    "profiles": "Tadiavo aho",
+    "footerTitle": "Momba ny mpanoratra",
+    "footerText": "I Stanislas Poisson, mpamorona fullstack zokiolona, dia manorina ny rafitra Zairakai ampahibemaso ary mamoaka mivantana ny kaody amin'ny Twitch.",
+    "group": "Ny vondrona Zairakai"
+  },
+  "debug": {
+    "title": "Gazety fanitsiana hadisoana",
+    "record": "Alefaso an-tsoratra ny log",
+    "on": "Mandeha ny diary.",
+    "off": "Tsy mandeha ny log. Tsy misy voasoratra.",
+    "clear": "Fafao",
+    "empty": "Tsy mbola misy voasoratra."
+  },
+  "appearance": {
+    "title": "Endrika",
+    "help": "Loko, fifanoherana, hetsika ary lahatsoratra, mba hahitanao sy hamakianao tsara indrindra. Araka ireto safidy ireto ny pejy rehetra amin'ny fanitarana.",
+    "themeLabel": "Lohahevitra",
+    "theme": {
+      "auto": "Araho ny rafitra",
+      "light": "Mazava",
+      "dark": "Maizina"
+    },
+    "visionLabel": "Fahitana loko",
+    "vision": {
+      "standard": "Mahazatra",
+      "red-green": "Fahajambana loko mena-maitso",
+      "blue-yellow": "Fahajambana loko manga-mavo",
+      "monochrome": "Tsy misy loko"
+    },
+    "contrastLabel": "Fifanoherana",
+    "contrast": {
+      "auto": "Araho ny rafitra",
+      "standard": "Mahazatra",
+      "high": "Avo"
+    },
+    "motionLabel": "Hetsika",
+    "motion": {
+      "auto": "Araho ny rafitra",
+      "reduce": "Nahena"
+    },
+    "scaleLabel": "Habeny ny lahatsoratra",
+    "spacingLabel": "Elanelan'ny lahatsoratra",
+    "spacing": {
+      "default": "Mahazatra",
+      "wide": "Malalaka",
+      "wcag": "Farafahakeliny WCAG 1.4.12",
+      "widest": "Malalaka indrindra"
+    },
+    "previewTitle": "Topi-maso",
+    "previewHelp": "Toy izao ny fisehoan'ny pejy miaraka amin'ny safidinao. Hita eto avy hatrany ny fanovana rehetra.",
+    "previewText": "Ity dia fehintsoratra ohatra, hitsarana ny haben'ny lahatsoratra sy ny elanelana eo amin'ny litera, teny ary andalana.",
+    "previewLink": "Rohy",
+    "previewPrimary": "Hetsika lehibe",
+    "previewSecondary": "Hetsika hafa",
+    "palette": "Loko",
+    "primary": "Voalohany",
+    "success": "Fahombiazana",
+    "warning": "Fampitandremana",
+    "error": "Hadisoana",
+    "info": "Fampahalalana",
+    "successText": "Voatahiry ny fanamboarana.",
+    "warningText": "Havoaka indray ny fanitarana.",
+    "errorText": "Ny sanda dia ivelan'ny elanelana.",
+    "infoText": "Mihatra avy hatrany ny fanovana."
+  },
+  "status": {
+    "available": "Misy",
+    "busy": "Sahirana",
+    "doNotDisturb": "Aza manelingelina",
+    "beRightBack": "Hiverina tsy ho ela",
+    "away": "Tsy eo",
+    "offline": "Tsy mifandray"
+  },
+  "schedule": {
+    "title": "Fandaharam-potoana",
+    "help": "Ny sata apetraky ny fanitarana ao amin'ny Teams isaky ny ampahany amin'ny andro. Amin'ny Asabotsy sy Alahady, ny sata ivelan'ny ora fiasana dia mihatra mandritra ny andro manontolo.",
+    "times": "Ora",
+    "workStart": "Fanombohan'ny andro",
+    "lunchStart": "Fanombohan'ny fialan-tsasatra atoandro",
+    "lunchEnd": "Fiafaran'ny fialan-tsasatra atoandro",
+    "workEnd": "Fiafaran'ny andro",
+    "order": "Tsy maintsy manaraka ny filaharan'ny andro ireo ora efatra.",
+    "statuses": "Sata",
+    "duringWork": "Mandritra ny asa",
+    "duringLunch": "Mandritra ny fialan-tsasatra atoandro",
+    "afterWork": "Ivelan'ny ora fiasana sy faran'ny herinandro",
+    "afterWorkHelp": "Mihatra alohan'ny fanombohan'ny andro, aorian'ny fiafaran'ny andro, ary andro manontolo amin'ny Asabotsy sy Alahady.",
+    "save": "Tahiry",
+    "reset": "Averina amin'ny sanda mahazatra",
+    "resetDone": "Niverina ny sanda mahazatra.",
+    "errorFill": "Fenoy ny ora efatra rehetra.",
+    "errorOrder": "Tsy maintsy manaraka ny filaharan'ny andro ireo ora efatra: fanombohana, fanombohan'ny atoandro, fiafaran'ny atoandro, fiafarana."
+  },
+  "popup": {
+    "off": "Tsy mandeha ny fanaovana ho azy. Mijanona toy ny teo ny Teams.",
+    "accessNeeded": "Mila ny fanomezan-dalanao ny fanitarana mba hiasa ao amin'ny Teams (angatahin'ny Firefox fa tsy omeny amin'ny fametrahana).",
+    "grantAccess": "Avelao hiditra amin'ny Teams",
+    "accessGranted": "Nomena ny fidirana: avereno ho entina ny tabilaon'ny Teams.",
+    "paused": "Najanona: nisy fanovana natao tao amin'ny Teams. Haka indray ny fanitarana amin'ny fanovana manaraka ny fandaharam-potoana, na avy hatrany amin'ny bokotra eto ambany.",
+    "target": "Sata ny fandaharam-potoana",
+    "lastApplied": "Sata farany napetraka",
+    "token": "Session an'ny Teams",
+    "captured": "voasambotra",
+    "notCaptured": "tsy voasambotra",
+    "resume": "Tohizo ny fanaovana ho azy",
+    "resumeSent": "Nalefa ny fanohizana.",
+    "noTab": "Tsy misy tabilao Teams misokatra.",
+    "debug": "Fomba fanamboarana",
+    "configure": "Fandaharam-potoana sy fanamboarana"
+  }
+}

@@ -1,0 +1,142 @@
+{
+  "ext": {
+    "name": "Teams Auto Presence",
+    "description": "Yana canza kasancewarka a Microsoft Teams bisa ga jadawali: aiki, hutun abincin rana da wajen lokacin aiki."
+  },
+  "options": {
+    "title": "Saituna",
+    "enabled": "An kunna",
+    "enabledHelp": "Yana kashe sarrafa kansa ba tare da cire kari ba. Teams yana nan yadda yake.",
+    "language": "Harshe",
+    "languageAuto": "Bi mai bincike",
+    "languageUnreviewed": "Wanda ke jin harshen bai duba wannan fassarar ba. Tana iya ƙunsar kurakurai.",
+    "languageReport": "Bayar da rahoton kuskure",
+    "languageEdit": "Gyara a cikin fayil",
+    "debug": "Rajistar gyara kurakurai",
+    "debugHelp": "Yana ajiye rajista na abin da kari yake yi a Teams, ana nuna shi a cikin duban Rajistar gyara kurakurai, kuma yana rubuta ƙarin bayani a cikin na'urar wasan bidiyo ta shafin Teams. A kashe ta tsohuwa.",
+    "saved": "An adana.",
+    "navigation": "Sassan saituna",
+    "about": "Game da"
+  },
+  "about": {
+    "text": "Yana canza kasancewarka a Microsoft Teams bisa ga jadawali, domin matsayinka ya bi ranarka. Yana karanta alamar zaman Teams a ƙwaƙwalwa don kiran sabis na kasancewa na Teams, kuma babu abin da ke barin burauzarka sai wannan kiran.",
+    "project": "Aiki",
+    "source": "Lambar tushe",
+    "issues": "Bayar da rahoton matsala",
+    "privacy": "Manufar sirri",
+    "licence": "Lasisin MIT",
+    "version": "Sigar :version",
+    "website": "Gidan yanar gizo",
+    "support": "Goyi bayan yawo",
+    "madeBy": "Stanislas Poisson (Zairakai) ne ya yi",
+    "profiles": "Nemo ni",
+    "footerTitle": "Game da marubuci",
+    "footerText": "Stanislas Poisson, babban mai haɓaka fullstack, yana gina tsarin Zairakai a fili kuma yana rubuta shi kai tsaye a Twitch.",
+    "group": "Ƙungiyar Zairakai"
+  },
+  "debug": {
+    "title": "Rajistar gyara kurakurai",
+    "record": "Yi rikodin log",
+    "on": "An kunna rajistar.",
+    "off": "An kashe log. Ba a rikodin komai.",
+    "clear": "Goge",
+    "empty": "Babu abin da aka yi rajista tukuna."
+  },
+  "appearance": {
+    "title": "Kamanni",
+    "help": "Launuka, bambancin haske, motsi da rubutu, domin ku gani kuma ku karanta sosai. Kowane shafi na ƙarin shirin yana bin waɗannan zaɓuɓɓuka.",
+    "themeLabel": "Jigo",
+    "theme": {
+      "auto": "Bi tsarin",
+      "light": "Mai haske",
+      "dark": "Mai duhu"
+    },
+    "visionLabel": "Ganin launuka",
+    "vision": {
+      "standard": "Daidaitacce",
+      "red-green": "Makantar launi ja-kore",
+      "blue-yellow": "Makantar launi shuɗi-rawaya",
+      "monochrome": "Babu launi"
+    },
+    "contrastLabel": "Bambancin haske",
+    "contrast": {
+      "auto": "Bi tsarin",
+      "standard": "Daidaitacce",
+      "high": "Mai girma"
+    },
+    "motionLabel": "Motsi",
+    "motion": {
+      "auto": "Bi tsarin",
+      "reduce": "An rage"
+    },
+    "scaleLabel": "Girman rubutu",
+    "spacingLabel": "Tazarar rubutu",
+    "spacing": {
+      "default": "Na yau da kullum",
+      "wide": "Mai faɗi",
+      "wcag": "Mafi ƙaranci na WCAG 1.4.12",
+      "widest": "Mafi faɗi"
+    },
+    "previewTitle": "Samfoti",
+    "previewHelp": "Haka shafuka ke kama da zaɓuɓɓukanku. Kowane canji yana bayyana a nan nan take.",
+    "previewText": "Wannan misalin sakin layi ne don auna girman rubutu da tazarar da ke tsakanin haruffa, kalmomi da layuka.",
+    "previewLink": "Hanyar haɗi",
+    "previewPrimary": "Babban aiki",
+    "previewSecondary": "Wani aiki",
+    "palette": "Launuka",
+    "primary": "Na farko",
+    "success": "Nasara",
+    "warning": "Gargaɗi",
+    "error": "Kuskure",
+    "info": "Bayani",
+    "successText": "An adana saitin.",
+    "warningText": "Za a sake loda kari.",
+    "errorText": "Ƙimar tana wajen kewayon.",
+    "infoText": "Canjin yana aiki nan take."
+  },
+  "status": {
+    "available": "Akwai",
+    "busy": "Yana aiki",
+    "doNotDisturb": "Kada a dame",
+    "beRightBack": "Zan dawo nan da nan",
+    "away": "Ba ya nan",
+    "offline": "Ba a kan layi"
+  },
+  "schedule": {
+    "title": "Jadawali",
+    "help": "Matsayin da kari yake saitawa a Teams ga kowane ɓangare na rana. A Asabar da Lahadi, matsayin wajen lokacin aiki yana aiki dukan rana.",
+    "times": "Lokuta",
+    "workStart": "Farkon rana",
+    "lunchStart": "Farkon hutun abincin rana",
+    "lunchEnd": "Ƙarshen hutun abincin rana",
+    "workEnd": "Ƙarshen rana",
+    "order": "Dole ne lokuta huɗun su bi tsarin rana.",
+    "statuses": "Matsayi",
+    "duringWork": "Lokacin aiki",
+    "duringLunch": "Lokacin hutun abincin rana",
+    "afterWork": "Wajen lokacin aiki da ƙarshen mako",
+    "afterWorkHelp": "Yana aiki kafin farkon rana, bayan ƙarshen rana, da dukan rana a Asabar da Lahadi.",
+    "save": "Ajiye",
+    "reset": "Mayar da tsoffin ƙima",
+    "resetDone": "Tsoffin ƙima sun dawo.",
+    "errorFill": "Cika dukan lokuta huɗun.",
+    "errorOrder": "Dole ne lokuta huɗun su bi tsarin rana: farko, farkon abincin rana, ƙarshen abincin rana, ƙarshe."
+  },
+  "popup": {
+    "off": "An kashe sarrafa kansa. Teams yana nan yadda yake.",
+    "accessNeeded": "Kari yana buƙatar izininka don aiki a Teams (Firefox yana tambayarsa maimakon ya ba da shi yayin shigarwa).",
+    "grantAccess": "Ba da damar shiga Teams",
+    "accessGranted": "An ba da damar shiga: sake loda shafin Teams ɗinka.",
+    "paused": "An dakatar: an yi canji a Teams. Kari zai sake karɓa a canji na gaba na jadawali, ko nan take da maɓallin da ke ƙasa.",
+    "target": "Matsayin jadawali",
+    "lastApplied": "Matsayin ƙarshe da aka saita",
+    "token": "Zaman Teams",
+    "captured": "an kama",
+    "notCaptured": "ba a kama ba",
+    "resume": "Ci gaba da sarrafa kansa",
+    "resumeSent": "An aika da ci gaba.",
+    "noTab": "Babu shafin Teams a buɗe.",
+    "debug": "Yanayin gyara kurakurai",
+    "configure": "Jadawali da saituna"
+  }
+}

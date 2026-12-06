@@ -1,0 +1,142 @@
+{
+  "ext": {
+    "name": "Teams Auto Presence",
+    "description": "Keičia jūsų buvimo būseną „Microsoft Teams“ pagal tvarkaraštį: darbas, pietų pertrauka ir ne darbo laikas."
+  },
+  "options": {
+    "title": "Nustatymai",
+    "enabled": "Įjungta",
+    "enabledHelp": "Išjungia automatizavimą nepašalindamas plėtinio. „Teams“ lieka toks, koks yra.",
+    "language": "Kalba",
+    "languageAuto": "Sekti naršyklę",
+    "languageUnreviewed": "Šio vertimo nepatikrino asmuo, kalbantis šia kalba. Jame gali būti klaidų.",
+    "languageReport": "Pranešti apie klaidą",
+    "languageEdit": "Taisyti faile",
+    "debug": "Derinimo žurnalas",
+    "debugHelp": "Veda žurnalą apie tai, ką plėtinys daro „Teams“, rodomą rodinyje Derinimo žurnalas, ir rašo daugiau informacijos į „Teams“ puslapio konsolę. Pagal numatytuosius nustatymus išjungta.",
+    "saved": "Išsaugota.",
+    "navigation": "Nustatymų skyriai",
+    "about": "Apie"
+  },
+  "about": {
+    "text": "Keičia jūsų buvimo būseną „Microsoft Teams“ pagal tvarkaraštį, kad jūsų būsena sektų jūsų dieną. Jis atmintyje nuskaito „Teams“ seanso prieigos raktą, kad iškviestų „Teams“ buvimo paslaugą, ir iš jūsų naršyklės neišeina nieko, išskyrus tą iškvietimą.",
+    "project": "Projektas",
+    "source": "Šaltinio kodas",
+    "issues": "Pranešti apie problemą",
+    "privacy": "Privatumo politika",
+    "licence": "MIT licencija",
+    "version": "Versija :version",
+    "website": "Svetainė",
+    "support": "Paremti transliaciją",
+    "madeBy": "Autorius: Stanislas Poisson (Zairakai)",
+    "profiles": "Raskite mane",
+    "footerTitle": "Apie autorių",
+    "footerText": "Stanislas Poisson, vyresnysis „fullstack“ programuotojas, atvirai kuria „Zairakai“ ekosistemą ir programuoja ją gyvai per „Twitch“.",
+    "group": "„Zairakai“ grupė"
+  },
+  "debug": {
+    "title": "Derinimo žurnalas",
+    "record": "Įrašyti žurnalą",
+    "on": "Žurnalas įjungtas.",
+    "off": "Žurnalas išjungtas. Nieko neįrašoma.",
+    "clear": "Išvalyti",
+    "empty": "Kol kas nieko neužregistruota."
+  },
+  "appearance": {
+    "title": "Išvaizda",
+    "help": "Spalvos, kontrastas, judėjimas ir tekstas, kad matytumėte ir skaitytumėte geriausiai. Kiekvienas plėtinio puslapis laikosi šių pasirinkimų.",
+    "themeLabel": "Tema",
+    "theme": {
+      "auto": "Sekti sistemą",
+      "light": "Šviesi",
+      "dark": "Tamsi"
+    },
+    "visionLabel": "Spalvų matymas",
+    "vision": {
+      "standard": "Standartinis",
+      "red-green": "Raudonai žalias daltonizmas",
+      "blue-yellow": "Mėlynai geltonas daltonizmas",
+      "monochrome": "Be spalvos"
+    },
+    "contrastLabel": "Kontrastas",
+    "contrast": {
+      "auto": "Sekti sistemą",
+      "standard": "Standartinis",
+      "high": "Aukštas"
+    },
+    "motionLabel": "Judėjimas",
+    "motion": {
+      "auto": "Sekti sistemą",
+      "reduce": "Sumažintas"
+    },
+    "scaleLabel": "Teksto dydis",
+    "spacingLabel": "Teksto tarpai",
+    "spacing": {
+      "default": "Įprasti",
+      "wide": "Platūs",
+      "wcag": "WCAG 1.4.12 minimumas",
+      "widest": "Platiausi"
+    },
+    "previewTitle": "Peržiūra",
+    "previewHelp": "Taip puslapiai atrodo su jūsų pasirinkimais. Kiekvienas pakeitimas čia matomas iš karto.",
+    "previewText": "Tai pavyzdinė pastraipa, pagal kurią galite įvertinti teksto dydį ir tarpus tarp raidžių, žodžių ir eilučių.",
+    "previewLink": "Nuoroda",
+    "previewPrimary": "Pagrindinis veiksmas",
+    "previewSecondary": "Kitas veiksmas",
+    "palette": "Spalvos",
+    "primary": "Pagrindinė",
+    "success": "Pavyko",
+    "warning": "Įspėjimas",
+    "error": "Klaida",
+    "info": "Informacija",
+    "successText": "Nustatymas išsaugotas.",
+    "warningText": "Plėtinys bus įkeltas iš naujo.",
+    "errorText": "Reikšmė už leistino intervalo ribų.",
+    "infoText": "Pakeitimas taikomas iškart."
+  },
+  "status": {
+    "available": "Pasiekiamas",
+    "busy": "Užimtas",
+    "doNotDisturb": "Netrukdyti",
+    "beRightBack": "Netrukus grįšiu",
+    "away": "Nėra",
+    "offline": "Neprisijungęs"
+  },
+  "schedule": {
+    "title": "Tvarkaraštis",
+    "help": "Būsena, kurią plėtinys nustato „Teams“ kiekvienai dienos daliai. Šeštadienį ir sekmadienį ne darbo laiko būsena galioja visą dieną.",
+    "times": "Laikai",
+    "workStart": "Dienos pradžia",
+    "lunchStart": "Pietų pertraukos pradžia",
+    "lunchEnd": "Pietų pertraukos pabaiga",
+    "workEnd": "Dienos pabaiga",
+    "order": "Keturi laikai turi sekti dienos tvarka.",
+    "statuses": "Būsenos",
+    "duringWork": "Dirbant",
+    "duringLunch": "Pietų pertraukos metu",
+    "afterWork": "Ne darbo laikas ir savaitgalis",
+    "afterWorkHelp": "Taikoma prieš dienos pradžią, po dienos pabaigos ir visą dieną šeštadienį bei sekmadienį.",
+    "save": "Įrašyti",
+    "reset": "Atkurti numatytąsias reikšmes",
+    "resetDone": "Numatytosios reikšmės sugrįžo.",
+    "errorFill": "Užpildykite visus keturis laikus.",
+    "errorOrder": "Keturi laikai turi sekti dienos tvarka: pradžia, pietų pradžia, pietų pabaiga, pabaiga."
+  },
+  "popup": {
+    "off": "Automatizavimas išjungtas. „Teams“ lieka toks, koks yra.",
+    "accessNeeded": "Plėtiniui reikia jūsų leidimo veikti „Teams“ (naršyklė „Firefox“ jo prašo, užuot suteikusi diegiant).",
+    "grantAccess": "Leisti prieigą prie „Teams“",
+    "accessGranted": "Prieiga suteikta: iš naujo įkelkite „Teams“ skirtuką.",
+    "paused": "Pristabdyta: „Teams“ buvo atliktas pakeitimas. Plėtinys vėl perims valdymą kitą kartą pasikeitus tvarkaraščiui arba iškart mygtuku žemiau.",
+    "target": "Tvarkaraščio būsena",
+    "lastApplied": "Paskutinė nustatyta būsena",
+    "token": "„Teams“ seansas",
+    "captured": "užfiksuotas",
+    "notCaptured": "neužfiksuotas",
+    "resume": "Tęsti automatizavimą",
+    "resumeSent": "Tęsimas išsiųstas.",
+    "noTab": "Neatidarytas joks „Teams“ skirtukas.",
+    "debug": "Derinimo režimas",
+    "configure": "Tvarkaraštis ir nustatymai"
+  }
+}

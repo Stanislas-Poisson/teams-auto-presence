@@ -1,0 +1,142 @@
+{
+  "ext": {
+    "name": "Teams Auto Presence",
+    "description": "Cambiat sa presèntzia tua in Microsoft Teams segundu unu programma: traballu, pàusa de mesudie e foras de s'oràriu de traballu."
+  },
+  "options": {
+    "title": "Impostatziones",
+    "enabled": "Ativada",
+    "enabledHelp": "Disativat s'automatizatzione sena bogare s'estensione. Teams abarrat comente est.",
+    "language": "Limba",
+    "languageAuto": "Sighi su navigadore",
+    "languageUnreviewed": "Custa tradutzione no la at controllada una persone chi faeddat sa limba. Podet cuntenere errores.",
+    "languageReport": "Signala un'errore",
+    "languageEdit": "Corrige·ddu in s'archìviu",
+    "debug": "Registru de debug",
+    "debugHelp": "Giaet unu registru de ciò chi faghet s'estensione in Teams, ammustradu in sa vista Registru de debug, e iscrit prus detàllios in sa cunsola de sa pàgina de Teams. Disativadu pro difetu.",
+    "saved": "Sarvadu.",
+    "navigation": "Setziones de is impostatziones",
+    "about": "Informatziones"
+  },
+  "about": {
+    "text": "Cambiat sa presèntzia tua in Microsoft Teams segundu unu programma, de manera chi s'istadu tuo sighat sa die tua. Leghet in memòria su token de sessione de Teams pro sighire su servìtziu de presèntzia de Teams, e nudda bessit dae su navigadore tuo foras de cussa crèsia.",
+    "project": "Progetu",
+    "source": "Còdighe fonte",
+    "issues": "Signala unu problema",
+    "privacy": "Polìtica de riservadesa",
+    "licence": "Lissèntzia MIT",
+    "version": "Versione :version",
+    "website": "Situ web",
+    "support": "Sustene s'istream",
+    "madeBy": "Fatu dae Stanislas Poisson (Zairakai)",
+    "profiles": "Agatta·mi",
+    "footerTitle": "Subra de s'autore",
+    "footerText": "Stanislas Poisson, isvilupadore fullstack sènior, costruit s'ecosistema Zairakai in abertu e dd'isvilupat in diretta in Twitch.",
+    "group": "Su grupu Zairakai"
+  },
+  "debug": {
+    "title": "Registru de debug",
+    "record": "Registra su registru",
+    "on": "Su registru est ativu.",
+    "off": "Su registru est istudadu. Nudda benit registradu.",
+    "clear": "Isbòida",
+    "empty": "Galu nudda registradu."
+  },
+  "appearance": {
+    "title": "Aspetu",
+    "help": "Colores, cuntrastu, movimentu e testu, pro bìdere e lèghere a manera mègius. Cada pàgina de s'estensione sighit custas optziones.",
+    "themeLabel": "Tema",
+    "theme": {
+      "auto": "Sighi su sistema",
+      "light": "Craru",
+      "dark": "Iscuru"
+    },
+    "visionLabel": "Vista de is colores",
+    "vision": {
+      "standard": "Istandard",
+      "red-green": "Daltonismu ruju-birde",
+      "blue-yellow": "Daltonismu biaitu-grogu",
+      "monochrome": "Chene colore"
+    },
+    "contrastLabel": "Cuntrastu",
+    "contrast": {
+      "auto": "Sighi su sistema",
+      "standard": "Istandard",
+      "high": "Artu"
+    },
+    "motionLabel": "Movimentu",
+    "motion": {
+      "auto": "Sighi su sistema",
+      "reduce": "Mancadu"
+    },
+    "scaleLabel": "Mannària de su testu",
+    "spacingLabel": "Ispàtziu de su testu",
+    "spacing": {
+      "default": "Usuale",
+      "wide": "Largu",
+      "wcag": "Mìnimu de WCAG 1.4.12",
+      "widest": "Su prus largu"
+    },
+    "previewTitle": "Antiprima",
+    "previewHelp": "Gasi si bident is pàginas cun is optziones tuas. Ogni modìfica benit mustrada inoghe in cuddu istante.",
+    "previewText": "Custu est unu paràgrafu de esèmpiu, pro giudicare sa mannària de su testu e s'ispàtziu intre lìteras, faeddos e lìnias.",
+    "previewLink": "Unu ligòngiu",
+    "previewPrimary": "Atzione printzipale",
+    "previewSecondary": "Àtera atzione",
+    "palette": "Colores",
+    "primary": "Printzipale",
+    "success": "Sutzessu",
+    "warning": "Avisu",
+    "error": "Errore",
+    "info": "Informatzione",
+    "successText": "S'impostatzione est istada sarvada.",
+    "warningText": "S'estensione at a èssere carrigada torra.",
+    "errorText": "Su valore est foras de s'intervallu.",
+    "infoText": "Su cambiamentu s'aplicat in cuddu momentu."
+  },
+  "status": {
+    "available": "Disponìbile",
+    "busy": "Ocupadu",
+    "doNotDisturb": "Non distrubare",
+    "beRightBack": "Torro luego",
+    "away": "Assente",
+    "offline": "Foras de lìnia"
+  },
+  "schedule": {
+    "title": "Programma",
+    "help": "S'istadu chi s'estensione impostat in Teams pro cada parte de sa die. Sàbadu e dominiga, s'istadu foras de s'oràriu de traballu valet totu sa die.",
+    "times": "Oràrios",
+    "workStart": "Cumintzu de sa die",
+    "lunchStart": "Cumintzu de sa pàusa de mesudie",
+    "lunchEnd": "Fine de sa pàusa de mesudie",
+    "workEnd": "Fine de sa die",
+    "order": "Sos bator oràrios depent sighire s'ordine de sa die.",
+    "statuses": "Istados",
+    "duringWork": "In su traballu",
+    "duringLunch": "In sa pàusa de mesudie",
+    "afterWork": "Foras de s'oràriu de traballu e fine de chida",
+    "afterWorkHelp": "Valet in antis de su cumintzu de sa die, a pustis de sa fine de sa die, e totu sa die sàbadu e dominiga.",
+    "save": "Sarva",
+    "reset": "Ripristina sos valores predefinidos",
+    "resetDone": "Sos valores predefinidos sunt torrados.",
+    "errorFill": "Cumpleta sos bator oràrios.",
+    "errorOrder": "Sos bator oràrios depent sighire s'ordine de sa die: cumintzu, cumintzu de mesudie, fine de mesudie, fine."
+  },
+  "popup": {
+    "off": "S'automatizatzione est disativada. Teams abarrat comente est.",
+    "accessNeeded": "S'estensione tenet bisòngiu de su permissu tuo pro traballare in Teams (Firefox lu pedit imbetzes de lu dare in s'installatzione).",
+    "grantAccess": "Permite s'atzessu a Teams",
+    "accessGranted": "Atzessu cuncèssu: carriga torra sa ischeda de Teams.",
+    "paused": "In pàusa: unu cambiamentu est istadu fatu in Teams. S'estensione torrat a leare su controllu a su cambiamentu imbeniente de su programma, o in cuddu momentu cun su butone in suta.",
+    "target": "Istadu de su programma",
+    "lastApplied": "Ùrtimu istadu impostadu",
+    "token": "Sessione de Teams",
+    "captured": "catturada",
+    "notCaptured": "non catturada",
+    "resume": "Sighi s'automatizatzione",
+    "resumeSent": "Reprìsa imbiada.",
+    "noTab": "Peruna ischeda de Teams est aberta.",
+    "debug": "Modalidade de debug",
+    "configure": "Programma e impostatziones"
+  }
+}

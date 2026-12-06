@@ -1,0 +1,142 @@
+{
+  "ext": {
+    "name": "Teams: ራስ-ሰር መገኘት",
+    "description": "የ Microsoft Teams መገኘትዎን በጊዜ ሰሌዳ ይለውጣል፦ ሥራ፣ የምሳ እረፍት እና ከሥራ ሰዓት ውጭ።"
+  },
+  "options": {
+    "title": "ቅንብሮች",
+    "enabled": "ነቅቷል",
+    "enabledHelp": "ቅጥያውን ሳያስወግድ አውቶማቲክን ያጠፋል። Teams እንዳለ ይቆያል።",
+    "language": "ቋንቋ",
+    "languageAuto": "አሳሹን ተከተል",
+    "languageUnreviewed": "ይህ ትርጉም ቋንቋውን በሚናገር ሰው አልተመረመረም። ስህተቶችን ሊይዝ ይችላል።",
+    "languageReport": "ስህተት ሪፖርት አድርግ",
+    "languageEdit": "በፋይሉ ውስጥ አስተካክል",
+    "debug": "የስህተት ማረሚያ መዝገብ",
+    "debugHelp": "ቅጥያው በ Teams ውስጥ የሚያደርገውን መዝገብ ይይዛል፣ በስህተት ማረሚያ መዝገብ እይታ ውስጥ ያሳያል፣ እና ተጨማሪ ዝርዝሮችን በ Teams ገጽ ኮንሶል ላይ ይጽፋል። በነባሪ ጠፍቷል።",
+    "saved": "ተቀምጧል።",
+    "navigation": "የቅንብሮች ክፍሎች",
+    "about": "ስለ"
+  },
+  "about": {
+    "text": "የ Microsoft Teams መገኘትዎን በጊዜ ሰሌዳ ይለውጣል፣ ሁኔታዎ ቀንዎን እንዲከተል። የ Teams መገኘት አገልግሎትን ለመጥራት በማህደረ ትውስታ ውስጥ የ Teams ክፍለ ጊዜ ቶከንን ያነባል፣ እና ከዚያ ጥሪ በስተቀር ምንም ከአሳሽዎ አይወጣም።",
+    "project": "ፕሮጀክት",
+    "source": "ምንጭ ኮድ",
+    "issues": "ችግር ሪፖርት አድርግ",
+    "privacy": "የግላዊነት መመሪያ",
+    "licence": "የMIT ፈቃድ",
+    "version": "ስሪት :version",
+    "website": "ድር ጣቢያ",
+    "support": "ዥረቱን ደግፍ",
+    "madeBy": "የተሠራው በStanislas Poisson (Zairakai)",
+    "profiles": "ፈልጉኝ",
+    "footerTitle": "ስለ ደራሲው",
+    "footerText": "ከፍተኛ fullstack ገንቢ Stanislas Poisson የZairakai ሥነ-ምህዳርን በግልጽ ይገነባል እና ኮዱን በTwitch ላይ በቀጥታ ይጽፋል።",
+    "group": "የZairakai ቡድን"
+  },
+  "debug": {
+    "title": "የስህተት ማረሚያ መዝገብ",
+    "record": "መዝገቡን ይቅዱ",
+    "on": "መዝገቡ በርቷል።",
+    "off": "መዝገቡ ጠፍቷል። ምንም አይመዘገብም።",
+    "clear": "አጽዳ",
+    "empty": "እስካሁን ምንም አልተመዘገበም።"
+  },
+  "appearance": {
+    "title": "ገጽታ",
+    "help": "ቀለሞች፣ ንፅፅር፣ እንቅስቃሴ እና ጽሑፍ፣ በተሻለ ለማየት እና ለማንበብ። እያንዳንዱ የቅጥያው ገጽ እነዚህን ምርጫዎች ይከተላል።",
+    "themeLabel": "ገጽታ",
+    "theme": {
+      "auto": "ሥርዓቱን ተከተል",
+      "light": "ብሩህ",
+      "dark": "ጨለማ"
+    },
+    "visionLabel": "የቀለም እይታ",
+    "vision": {
+      "standard": "መደበኛ",
+      "red-green": "ቀይ-አረንጓዴ የቀለም ዓይነ ስውርነት",
+      "blue-yellow": "ሰማያዊ-ቢጫ የቀለም ዓይነ ስውርነት",
+      "monochrome": "ቀለም የለም"
+    },
+    "contrastLabel": "ንፅፅር",
+    "contrast": {
+      "auto": "ሥርዓቱን ተከተል",
+      "standard": "መደበኛ",
+      "high": "ከፍተኛ"
+    },
+    "motionLabel": "እንቅስቃሴ",
+    "motion": {
+      "auto": "ሥርዓቱን ተከተል",
+      "reduce": "የተቀነሰ"
+    },
+    "scaleLabel": "የጽሑፍ መጠን",
+    "spacingLabel": "የጽሑፍ ክፍተት",
+    "spacing": {
+      "default": "የተለመደ",
+      "wide": "ሰፊ",
+      "wcag": "የWCAG 1.4.12 ዝቅተኛ",
+      "widest": "እጅግ ሰፊ"
+    },
+    "previewTitle": "ቅድመ እይታ",
+    "previewHelp": "ገጾቹ በምርጫዎችዎ እንዲህ ይታያሉ። እያንዳንዱ ለውጥ እዚህ ወዲያውኑ ይታያል።",
+    "previewText": "ይህ የጽሑፍ መጠንን እና በፊደላት፣ በቃላት እና በመስመሮች መካከል ያለውን ክፍተት ለመገምገም የናሙና አንቀጽ ነው።",
+    "previewLink": "አገናኝ",
+    "previewPrimary": "ዋና እርምጃ",
+    "previewSecondary": "ሌላ እርምጃ",
+    "palette": "ቀለሞች",
+    "primary": "ዋና",
+    "success": "ስኬት",
+    "warning": "ማስጠንቀቂያ",
+    "error": "ስህተት",
+    "info": "መረጃ",
+    "successText": "ቅንብሩ ተቀምጧል።",
+    "warningText": "ቅጥያው እንደገና ይጫናል።",
+    "errorText": "ዋጋው ከክልል ውጭ ነው።",
+    "infoText": "ለውጡ ወዲያውኑ ይተገበራል።"
+  },
+  "status": {
+    "available": "ይገኛል",
+    "busy": "ስራ በዝቶበታል",
+    "doNotDisturb": "አታስቸግሩኝ",
+    "beRightBack": "በቅርቡ እመለሳለሁ",
+    "away": "ርቋል",
+    "offline": "ከመስመር ውጭ"
+  },
+  "schedule": {
+    "title": "የጊዜ ሰሌዳ",
+    "help": "ቅጥያው በ Teams ውስጥ ለእያንዳንዱ የቀኑ ክፍል የሚያስቀምጠው ሁኔታ። ቅዳሜና እሁድ፣ ከሥራ ሰዓት ውጭ ያለው ሁኔታ ቀኑን ሙሉ ይተገበራል።",
+    "times": "ሰዓቶች",
+    "workStart": "የቀኑ መጀመሪያ",
+    "lunchStart": "የምሳ እረፍት መጀመሪያ",
+    "lunchEnd": "የምሳ እረፍት መጨረሻ",
+    "workEnd": "የቀኑ መጨረሻ",
+    "order": "አራቱ ሰዓቶች የቀኑን ቅደም ተከተል መከተል አለባቸው።",
+    "statuses": "ሁኔታዎች",
+    "duringWork": "በሥራ ጊዜ",
+    "duringLunch": "በምሳ እረፍት ጊዜ",
+    "afterWork": "ከሥራ ሰዓት ውጭ እና ቅዳሜና እሁድ",
+    "afterWorkHelp": "ከቀኑ መጀመሪያ በፊት፣ ከቀኑ መጨረሻ በኋላ፣ እና ቅዳሜና እሁድ ቀኑን ሙሉ ይተገበራል።",
+    "save": "አስቀምጥ",
+    "reset": "ወደ ነባሪ ዳግም አስጀምር",
+    "resetDone": "ነባሪ እሴቶች ተመልሰዋል።",
+    "errorFill": "አራቱንም ሰዓቶች ሙላ።",
+    "errorOrder": "አራቱ ሰዓቶች የቀኑን ቅደም ተከተል መከተል አለባቸው፦ መጀመሪያ፣ የምሳ መጀመሪያ፣ የምሳ መጨረሻ፣ መጨረሻ።"
+  },
+  "popup": {
+    "off": "አውቶማቲክ ጠፍቷል። Teams እንዳለ ይቆያል።",
+    "accessNeeded": "ቅጥያው በ Teams ውስጥ ለመሥራት የእርስዎን ፈቃድ ይፈልጋል (Firefox በመጫን ጊዜ ከመስጠት ይልቅ ይጠይቀዋል)።",
+    "grantAccess": "የ Teams መዳረሻን ፍቀድ",
+    "accessGranted": "መዳረሻ ተሰጥቷል፦ የ Teams ትርዎን እንደገና ይጫኑ።",
+    "paused": "ቆሟል፦ በ Teams ውስጥ ለውጥ ተደርጓል። ቅጥያው በሚቀጥለው የጊዜ ሰሌዳ ለውጥ ወይም ወዲያውኑ ከታች ባለው አዝራር እንደገና ይረከባል።",
+    "target": "የጊዜ ሰሌዳ ሁኔታ",
+    "lastApplied": "የመጨረሻ የተቀመጠ ሁኔታ",
+    "token": "የ Teams ክፍለ ጊዜ",
+    "captured": "ተይዟል",
+    "notCaptured": "አልተያዘም",
+    "resume": "አውቶማቲክን ቀጥል",
+    "resumeSent": "መቀጠል ተልኳል።",
+    "noTab": "የተከፈተ የ Teams ትር የለም።",
+    "debug": "የማረሚያ ሁነታ",
+    "configure": "የጊዜ ሰሌዳ እና ቅንብሮች"
+  }
+}

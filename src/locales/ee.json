@@ -1,0 +1,142 @@
+{
+  "ext": {
+    "name": "Teams Auto Presence",
+    "description": "Trɔa wò anyigbadzinɔnɔ le Microsoft Teams me le ɣeɖoɖo nu: dɔwɔwɔ, ŋdɔ nuɖuɣi ɖe si kple dɔwɔɣi godo."
+  },
+  "options": {
+    "title": "Ɖoɖowo",
+    "enabled": "Woɖo dɔ ɖe edzi",
+    "enabledHelp": "Eɖea automatic la le dɔmedzoe me evɔ womekpɔ ɖe asi le ɖoɖoa me o. Teams nɔa abe alesi wòle ene.",
+    "language": "Gbe",
+    "languageAuto": "Dze brauza dzi",
+    "languageUnreviewed": "Ame si nya gbea mekpɔ gbegɔmeɖeɖe sia me o. Ate ŋu ahe vodada.",
+    "languageReport": "Ɖe vodada ŋu nya",
+    "languageEdit": "Ɖɔe le faɛl la me",
+    "debug": "Vodada ɖeɖeɖe ƒe agbalẽ",
+    "debugHelp": "Ekpɔa nu si ɖoɖoa wɔna le Teams me ƒe ŋkɔ ɖe asi, eɖea afia le Nuŋɔŋlɔ ƒe nuwɔna me, eye wowɔa nyatakaka bubuwo ŋlɔ Teams ƒe axa ƒe konsol me. Wotɔ le eŋu le gɔmedzedze me.",
+    "saved": "Woɖoe.",
+    "navigation": "Ɖoɖowo ƒe akpa",
+    "about": "Ŋuti"
+  },
+  "about": {
+    "text": "Trɔa wò anyigbadzinɔnɔ le Microsoft Teams me le ɣeɖoɖo nu, ale be wò nɔnɔme nalé ŋkeke la ɖe asi. Eheaa Teams ƒe takpekpe token le nukpɔkpɔ me be wòafia Teams ƒe anyigbadzinɔnɔ dɔa, eye naneke melɔa wò browser o ɖe afi si wofia la ko.",
+    "project": "Dɔwɔwɔ",
+    "source": "Nuŋɔŋlɔ ƒe ɖoɖo",
+    "issues": "Ɖe nyaʋiʋli ŋu nya",
+    "privacy": "Ɣaɣla ƒe sewo",
+    "licence": "MIT ŋlɔ",
+    "version": "Ɖɔ :version",
+    "website": "Ɖeɖekpɔ",
+    "support": "Kpe ɖe stream la ŋu",
+    "madeBy": "Stanislas Poisson (Zairakai) wɔe",
+    "profiles": "Di nye",
+    "footerTitle": "Ŋuti nuŋlɔla",
+    "footerText": "Stanislas Poisson, fullstack dɔwɔla ɖe ame gãtɔ, tua Zairakai ƒe dɔwɔɖoɖo le ƒuƒoƒo me eye wòŋlɔa eƒe nuŋɔŋlɔ ƒe ɖoɖowo ɖe Twitch dzi.",
+    "group": "Zairakai ƒuƒoƒo"
+  },
+  "debug": {
+    "title": "Vodada ɖeɖeɖe ƒe agbalẽ",
+    "record": "Ŋlɔ ŋutinya la ɖe nɔnɔme me",
+    "on": "Nuŋɔŋlɔ la le dɔwɔm.",
+    "off": "Wotu ŋutinya la ɖa. Womeŋlɔ naneke o.",
+    "clear": "Ɖee ɖa",
+    "empty": "Naneke mewɔ ŋɔŋlɔ haɖe o."
+  },
+  "appearance": {
+    "title": "Nɔnɔme",
+    "help": "Amadede, vovototo, ʋuʋu kple nuŋɔŋlɔ, be nàkpɔ eye nàxlẽ nyuie. Eƒe axa ɖesiaɖe tsɔa nuŋlɔ siawo.",
+    "themeLabel": "Nukpɔkpɔ",
+    "theme": {
+      "auto": "Dze dɔwɔɖoɖo dzi",
+      "light": "Kekeme",
+      "dark": "Wuiwui"
+    },
+    "visionLabel": "Amadede kpɔkpɔ",
+    "vision": {
+      "standard": "Gbãtɔ",
+      "red-green": "Amadede dzĩ-gbɔ ƒe nukpɔmaɖi",
+      "blue-yellow": "Amadede blɔ-fiafia ƒe nukpɔmaɖi",
+      "monochrome": "Amadede aɖeke meli o"
+    },
+    "contrastLabel": "Vovototo",
+    "contrast": {
+      "auto": "Dze dɔwɔɖoɖo dzi",
+      "standard": "Gbãtɔ",
+      "high": "Dziƒo"
+    },
+    "motionLabel": "Ʋuʋu",
+    "motion": {
+      "auto": "Dze dɔwɔɖoɖo dzi",
+      "reduce": "Woɖe ɖe kpɔtɔ"
+    },
+    "scaleLabel": "Nuŋɔŋlɔ ƒe lolome",
+    "spacingLabel": "Nuŋɔŋlɔ ƒe teƒe",
+    "spacing": {
+      "default": "Eƒe dzɔdzɔme",
+      "wide": "Ega",
+      "wcag": "WCAG 1.4.12 ƒe suetɔ",
+      "widest": "Ɖe ga wu"
+    },
+    "previewTitle": "Kpɔkpɔ gbã",
+    "previewHelp": "Ale axawo dzena kple wò nuŋlɔwo. Tɔtrɔ ɖesiaɖe dona afi sia enumake.",
+    "previewText": "Esia nye nuŋɔŋlɔ ƒe akpa nɔnɔmetata, be woanya nuŋɔŋlɔ ƒe lolome kple teƒe si le nuɖaŋlɔwo, nyawo kple sɛlawo dome.",
+    "previewLink": "Kakɔdzo",
+    "previewPrimary": "Dɔdzi vevi",
+    "previewSecondary": "Dɔdzi bubu",
+    "palette": "Amadedewo",
+    "primary": "Gbãtɔ",
+    "success": "Dzidzedzekpɔkpɔ",
+    "warning": "Nuxlɔ̃ame",
+    "error": "Vodada",
+    "info": "Nyatakaka",
+    "successText": "Woɖo eɖoɖo la.",
+    "warningText": "Woagbugbɔ ɖoɖoa agbɔ.",
+    "errorText": "Asixɔxɔ la le ƒuƒoƒo la godo.",
+    "infoText": "Tɔtrɔ la wɔa dɔ enumake."
+  },
+  "status": {
+    "available": "Le afi",
+    "busy": "Le dɔ wɔm",
+    "doNotDisturb": "Mègaɖe ɖeka o",
+    "beRightBack": "Maganɔ ɖe afi",
+    "away": "Le go",
+    "offline": "Le intanet godo"
+  },
+  "schedule": {
+    "title": "Ɣeɖoɖo",
+    "help": "Nɔnɔme si ɖoɖoa ɖoa ɖe Teams me ɖe ŋkeke ƒe akpa ɖe sia ɖe nu. Memleɖa kple Kwasiɖa la, nɔnɔme si le dɔwɔɣi godo la wɔa dɔ ŋkeke bliboa.",
+    "times": "Ɣeyiɣiwo",
+    "workStart": "Ŋkeke ƒe dzɔdzɔ",
+    "lunchStart": "Ŋdɔ nuɖuɣi ƒe dzɔdzɔ",
+    "lunchEnd": "Ŋdɔ nuɖuɣi ƒe nuwuwu",
+    "workEnd": "Ŋkeke ƒe nuwuwu",
+    "order": "Ɣeyiɣi ene la nanɔ ŋkeke ƒe ɖoɖo nu.",
+    "statuses": "Nɔnɔmewo",
+    "duringWork": "Le dɔwɔɣi",
+    "duringLunch": "Le ŋdɔ nuɖuɣi",
+    "afterWork": "Dɔwɔɣi godo kple kwasiɖa ƒe nuwuwu",
+    "afterWorkHelp": "Wɔa dɔ do ŋgɔ na ŋkeke la ƒe dzɔdzɔ, ŋkeke la wu enu, kple ŋkeke bliboa Memleɖa kple Kwasiɖa.",
+    "save": "Dzra ɖe te",
+    "reset": "Trɔ yi gɔmedzedze me",
+    "resetDone": "Gɔmedzedze me nɔnɔmewo gatrɔ gbɔ.",
+    "errorFill": "Ɖe ɣeyiɣi ene la katã.",
+    "errorOrder": "Ɣeyiɣi ene la nanɔ ŋkeke ƒe ɖoɖo nu: dzɔdzɔ, ŋdɔ nuɖuɣi dzɔdzɔ, ŋdɔ nuɖuɣi nuwuwu, nuwuwu."
+  },
+  "popup": {
+    "off": "Automatic le dɔmedzoe me. Teams nɔa abe alesi wòle ene.",
+    "accessNeeded": "Ɖoɖoa di wò ɖoɖo be wòawɔ dɔ le Teams me (Firefox bia eŋu tsɔ wòaɖe asi le ɖoɖoa me).",
+    "grantAccess": "Ɖe mɔ na Teams me ʋuʋu",
+    "accessGranted": "Wotsɔ mɔ na: gbugbɔ wò Teams tab la ɖe edzi.",
+    "paused": "Wotsɔ ɖe te: wowɔ tɔtrɔ aɖe le Teams me. Ɖoɖoa agbugbɔ aɖo asi le ɣeɖoɖo ƒe tɔtrɔ si gbɔna me, alo enumake kple ɖokui si le te.",
+    "target": "Ɣeɖoɖo ƒe nɔnɔme",
+    "lastApplied": "Nɔnɔme mamlɛtɔ si woɖo",
+    "token": "Teams takpekpe",
+    "captured": "wotsɔ",
+    "notCaptured": "womeka ɖe edzi o",
+    "resume": "Yi edzi kple automatic la",
+    "resumeSent": "Woɖo yiyi edzi ɖa.",
+    "noTab": "Teams tab aɖeke mele ʋuʋu o.",
+    "debug": "Vodada ɖeɖe mɔ",
+    "configure": "Ɣeɖoɖo kple ɖoɖowo"
+  }
+}

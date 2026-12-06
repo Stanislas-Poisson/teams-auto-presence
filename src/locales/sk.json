@@ -1,0 +1,142 @@
+{
+  "ext": {
+    "name": "Teams Auto Presence",
+    "description": "Mení vašu prítomnosť v Microsoft Teams podľa rozvrhu: práca, obedňajšia prestávka a mimo pracovného času."
+  },
+  "options": {
+    "title": "Nastavenia",
+    "enabled": "Zapnuté",
+    "enabledHelp": "Vypne automatizáciu bez odstránenia rozšírenia. Teams zostane tak, ako je.",
+    "language": "Jazyk",
+    "languageAuto": "Podľa prehliadača",
+    "languageUnreviewed": "Tento preklad nekontroloval človek, ktorý daný jazyk ovláda. Môže obsahovať chyby.",
+    "languageReport": "Nahlásiť chybu",
+    "languageEdit": "Opraviť v súbore",
+    "debug": "Ladiaci záznam",
+    "debugHelp": "Vedie záznam o tom, čo rozšírenie robí v Teams, zobrazený v zobrazení Protokol ladenia, a zapisuje viac podrobností do konzoly stránky Teams. Predvolene vypnuté.",
+    "saved": "Uložené.",
+    "navigation": "Časti nastavení",
+    "about": "O rozšírení"
+  },
+  "about": {
+    "text": "Mení vašu prítomnosť v Microsoft Teams podľa rozvrhu, aby váš stav sledoval váš deň. V pamäti číta token relácie Teams, aby zavolalo službu prítomnosti Teams, a z prehliadača nič neodchádza okrem tohto volania.",
+    "project": "Projekt",
+    "source": "Zdrojový kód",
+    "issues": "Nahlásiť problém",
+    "privacy": "Zásady ochrany osobných údajov",
+    "licence": "Licencia MIT",
+    "version": "Verzia :version",
+    "website": "Web",
+    "support": "Podporiť stream",
+    "madeBy": "Autor: Stanislas Poisson (Zairakai)",
+    "profiles": "Nájdete ma",
+    "footerTitle": "O autorovi",
+    "footerText": "Stanislas Poisson, senior fullstack vývojár, buduje ekosystém Zairakai verejne a programuje ho naživo na Twitchi.",
+    "group": "Skupina Zairakai"
+  },
+  "debug": {
+    "title": "Ladiaci záznam",
+    "record": "Zaznamenávať denník",
+    "on": "Protokol je zapnutý.",
+    "off": "Denník je vypnutý. Nič sa nezaznamenáva.",
+    "clear": "Vymazať",
+    "empty": "Zatiaľ nič nezaznamenané."
+  },
+  "appearance": {
+    "title": "Vzhľad",
+    "help": "Farby, kontrast, pohyb a text, aby ste videli a čítali čo najlepšie. Každá stránka rozšírenia sa riadi týmito voľbami.",
+    "themeLabel": "Motív",
+    "theme": {
+      "auto": "Podľa systému",
+      "light": "Svetlý",
+      "dark": "Tmavý"
+    },
+    "visionLabel": "Vnímanie farieb",
+    "vision": {
+      "standard": "Štandardné",
+      "red-green": "Farboslepota červená-zelená",
+      "blue-yellow": "Farboslepota modrá-žltá",
+      "monochrome": "Bez farieb"
+    },
+    "contrastLabel": "Kontrast",
+    "contrast": {
+      "auto": "Podľa systému",
+      "standard": "Štandardný",
+      "high": "Vysoký"
+    },
+    "motionLabel": "Pohyb",
+    "motion": {
+      "auto": "Podľa systému",
+      "reduce": "Obmedzený"
+    },
+    "scaleLabel": "Veľkosť textu",
+    "spacingLabel": "Medzery v texte",
+    "spacing": {
+      "default": "Zvyčajné",
+      "wide": "Široké",
+      "wcag": "Minimum podľa WCAG 1.4.12",
+      "widest": "Najširšie"
+    },
+    "previewTitle": "Náhľad",
+    "previewHelp": "Takto vyzerajú stránky s vašimi voľbami. Každá zmena sa tu prejaví hneď.",
+    "previewText": "Toto je ukážkový odsek, podľa ktorého posúdite veľkosť textu a medzery medzi písmenami, slovami a riadkami.",
+    "previewLink": "Odkaz",
+    "previewPrimary": "Hlavná akcia",
+    "previewSecondary": "Iná akcia",
+    "palette": "Farby",
+    "primary": "Hlavná",
+    "success": "Úspech",
+    "warning": "Upozornenie",
+    "error": "Chyba",
+    "info": "Informácia",
+    "successText": "Nastavenie bolo uložené.",
+    "warningText": "Rozšírenie sa znova načíta.",
+    "errorText": "Hodnota je mimo rozsahu.",
+    "infoText": "Zmena sa použije hneď."
+  },
+  "status": {
+    "available": "K dispozícii",
+    "busy": "Zaneprázdnený",
+    "doNotDisturb": "Nerušiť",
+    "beRightBack": "Hneď som späť",
+    "away": "Preč",
+    "offline": "Offline"
+  },
+  "schedule": {
+    "title": "Rozvrh",
+    "help": "Stav, ktorý rozšírenie nastavuje v Teams pre každú časť dňa. V sobotu a v nedeľu platí stav mimo pracovného času celý deň.",
+    "times": "Časy",
+    "workStart": "Začiatok dňa",
+    "lunchStart": "Začiatok obedňajšej prestávky",
+    "lunchEnd": "Koniec obedňajšej prestávky",
+    "workEnd": "Koniec dňa",
+    "order": "Štyri časy musia nasledovať v poradí dňa.",
+    "statuses": "Stavy",
+    "duringWork": "Počas práce",
+    "duringLunch": "Počas obedňajšej prestávky",
+    "afterWork": "Mimo pracovného času a víkend",
+    "afterWorkHelp": "Použije sa pred začiatkom dňa, po jeho konci a celý deň v sobotu a v nedeľu.",
+    "save": "Uložiť",
+    "reset": "Obnoviť predvolené hodnoty",
+    "resetDone": "Predvolené hodnoty sú späť.",
+    "errorFill": "Vyplňte všetky štyri časy.",
+    "errorOrder": "Štyri časy musia nasledovať v poradí dňa: začiatok, začiatok obeda, koniec obeda, koniec."
+  },
+  "popup": {
+    "off": "Automatizácia je vypnutá. Teams zostane tak, ako je.",
+    "accessNeeded": "Rozšírenie potrebuje vaše povolenie na prácu v Teams (Firefox o ne žiada namiesto toho, aby ho udelil pri inštalácii).",
+    "grantAccess": "Povoliť prístup k Teams",
+    "accessGranted": "Prístup udelený: znova načítajte kartu Teams.",
+    "paused": "Pozastavené: v Teams bola vykonaná zmena. Rozšírenie prevezme kontrolu pri ďalšej zmene rozvrhu alebo okamžite tlačidlom nižšie.",
+    "target": "Stav rozvrhu",
+    "lastApplied": "Naposledy nastavený stav",
+    "token": "Relácia Teams",
+    "captured": "zachytená",
+    "notCaptured": "nezachytená",
+    "resume": "Obnoviť automatizáciu",
+    "resumeSent": "Obnovenie odoslané.",
+    "noTab": "Nie je otvorená žiadna karta Teams.",
+    "debug": "Režim ladenia",
+    "configure": "Rozvrh a nastavenia"
+  }
+}

@@ -1,0 +1,142 @@
+{
+  "ext": {
+    "name": "Teams Auto Presence",
+    "description": "Wijzigt je Microsoft Teams-aanwezigheid volgens een schema: werk, lunchpauze en buiten werktijd."
+  },
+  "options": {
+    "title": "Instellingen",
+    "enabled": "Ingeschakeld",
+    "enabledHelp": "Zet de automatisering uit zonder de extensie te verwijderen. Teams blijft zoals het is.",
+    "language": "Taal",
+    "languageAuto": "De browser volgen",
+    "languageUnreviewed": "Deze vertaling is niet gecontroleerd door iemand die de taal spreekt. Ze kan fouten bevatten.",
+    "languageReport": "Een fout melden",
+    "languageEdit": "In het bestand corrigeren",
+    "debug": "Foutopsporingslogboek",
+    "debugHelp": "Houdt een logboek bij van wat de extensie in Teams doet, getoond in de weergave Foutopsporingslogboek, en schrijft meer details naar de console van de Teams-pagina. Standaard uit.",
+    "saved": "Opgeslagen.",
+    "navigation": "Onderdelen van de instellingen",
+    "about": "Over"
+  },
+  "about": {
+    "text": "Wijzigt je Microsoft Teams-aanwezigheid volgens een schema, zodat je status je dag volgt. Ze leest het sessietoken van Teams in het geheugen om de aanwezigheidsdienst van Teams aan te roepen, en er verlaat niets je browser behalve die aanroep.",
+    "project": "Project",
+    "source": "Broncode",
+    "issues": "Een probleem melden",
+    "privacy": "Privacybeleid",
+    "licence": "MIT-licentie",
+    "version": "Versie :version",
+    "website": "Website",
+    "support": "De stream steunen",
+    "madeBy": "Gemaakt door Stanislas Poisson (Zairakai)",
+    "profiles": "Vind mij",
+    "footerTitle": "Over de auteur",
+    "footerText": "Stanislas Poisson, senior fullstack-ontwikkelaar, bouwt het Zairakai-ecosysteem in het openbaar en programmeert het live op Twitch.",
+    "group": "De Zairakai-groep"
+  },
+  "debug": {
+    "title": "Foutopsporingslogboek",
+    "record": "Logboek vastleggen",
+    "on": "Het logboek staat aan.",
+    "off": "Het logboek staat uit. Er wordt niets vastgelegd.",
+    "clear": "Wissen",
+    "empty": "Nog niets vastgelegd."
+  },
+  "appearance": {
+    "title": "Weergave",
+    "help": "Kleuren, contrast, beweging en tekst, om zo goed mogelijk te zien en te lezen. Elke pagina van de extensie volgt deze keuzes.",
+    "themeLabel": "Thema",
+    "theme": {
+      "auto": "Het systeem volgen",
+      "light": "Licht",
+      "dark": "Donker"
+    },
+    "visionLabel": "Kleurenzien",
+    "vision": {
+      "standard": "Standaard",
+      "red-green": "Rood-groenkleurenblindheid",
+      "blue-yellow": "Blauw-geelkleurenblindheid",
+      "monochrome": "Geen kleur"
+    },
+    "contrastLabel": "Contrast",
+    "contrast": {
+      "auto": "Het systeem volgen",
+      "standard": "Standaard",
+      "high": "Hoog"
+    },
+    "motionLabel": "Beweging",
+    "motion": {
+      "auto": "Het systeem volgen",
+      "reduce": "Verminderd"
+    },
+    "scaleLabel": "Tekstgrootte",
+    "spacingLabel": "Tekstafstand",
+    "spacing": {
+      "default": "Gebruikelijk",
+      "wide": "Ruim",
+      "wcag": "Minimum van WCAG 1.4.12",
+      "widest": "Het ruimst"
+    },
+    "previewTitle": "Voorbeeld",
+    "previewHelp": "Zo zien de pagina's eruit met uw keuzes. Elke wijziging is hier meteen te zien.",
+    "previewText": "Dit is een voorbeeldalinea om de tekstgrootte en de ruimte tussen letters, woorden en regels te beoordelen.",
+    "previewLink": "Een link",
+    "previewPrimary": "Hoofdactie",
+    "previewSecondary": "Andere actie",
+    "palette": "Kleuren",
+    "primary": "Primair",
+    "success": "Gelukt",
+    "warning": "Waarschuwing",
+    "error": "Fout",
+    "info": "Informatie",
+    "successText": "De instelling is opgeslagen.",
+    "warningText": "De extensie wordt opnieuw geladen.",
+    "errorText": "De waarde ligt buiten het bereik.",
+    "infoText": "De wijziging geldt direct."
+  },
+  "status": {
+    "available": "Beschikbaar",
+    "busy": "Bezet",
+    "doNotDisturb": "Niet storen",
+    "beRightBack": "Ben zo terug",
+    "away": "Afwezig",
+    "offline": "Offline"
+  },
+  "schedule": {
+    "title": "Schema",
+    "help": "De status die de extensie in Teams instelt voor elk deel van de dag. Op zaterdag en zondag geldt de status buiten werktijd de hele dag.",
+    "times": "Tijden",
+    "workStart": "Begin van de dag",
+    "lunchStart": "Begin van de lunchpauze",
+    "lunchEnd": "Einde van de lunchpauze",
+    "workEnd": "Einde van de dag",
+    "order": "De vier tijden moeten de volgorde van de dag volgen.",
+    "statuses": "Statussen",
+    "duringWork": "Tijdens het werk",
+    "duringLunch": "Tijdens de lunchpauze",
+    "afterWork": "Buiten werktijd en weekend",
+    "afterWorkHelp": "Geldt vóór het begin van de dag, na het einde van de dag, en de hele dag op zaterdag en zondag.",
+    "save": "Opslaan",
+    "reset": "Standaardwaarden herstellen",
+    "resetDone": "De standaardwaarden zijn terug.",
+    "errorFill": "Vul de vier tijden in.",
+    "errorOrder": "De vier tijden moeten de volgorde van de dag volgen: begin, begin lunch, einde lunch, einde."
+  },
+  "popup": {
+    "off": "De automatisering staat uit. Teams blijft zoals het is.",
+    "accessNeeded": "De extensie heeft je toestemming nodig om in Teams te werken (Firefox vraagt erom in plaats van het bij de installatie te verlenen).",
+    "grantAccess": "Toegang tot Teams toestaan",
+    "accessGranted": "Toegang verleend: laad je Teams-tabblad opnieuw.",
+    "paused": "Gepauzeerd: er is een wijziging in Teams gemaakt. De extensie neemt het weer over bij de volgende wijziging van het schema, of meteen met de knop hieronder.",
+    "target": "Status van het schema",
+    "lastApplied": "Laatst ingestelde status",
+    "token": "Teams-sessie",
+    "captured": "vastgelegd",
+    "notCaptured": "niet vastgelegd",
+    "resume": "Automatisering hervatten",
+    "resumeSent": "Hervatten verzonden.",
+    "noTab": "Er is geen Teams-tabblad geopend.",
+    "debug": "Foutopsporingsmodus",
+    "configure": "Schema en instellingen"
+  }
+}

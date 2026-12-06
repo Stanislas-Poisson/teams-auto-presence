@@ -1,0 +1,142 @@
+{
+  "ext": {
+    "name": "Teams Auto Presence",
+    "description": "Hoʻololi i kou noho ʻana ma Microsoft Teams e like me ka papa hana: hana, hoʻomaha awakea a ma waho o nā hola hana."
+  },
+  "options": {
+    "title": "Nā hoʻonohonoho",
+    "enabled": "Hoʻā ʻia",
+    "enabledHelp": "Hoʻopau i ka hana ʻakomi me ka wehe ʻole i ka hoʻonui. Noho like ʻo Teams e like me kona ʻano.",
+    "language": "ʻŌlelo",
+    "languageAuto": "Hahai i ka polokalamu kele",
+    "languageUnreviewed": "ʻAʻole i nānā ʻia kēia unuhi e ke kanaka ʻōlelo i ka ʻōlelo. Aia paha nā hewa.",
+    "languageReport": "Hōʻike i ka hewa",
+    "languageEdit": "E hoʻoponopono ma ka waihona",
+    "debug": "Moʻolelo hoʻoponopono hewa",
+    "debugHelp": "Mālama i ka moʻolelo o kā ka hoʻonui e hana nei ma Teams, hōʻike ʻia ma ka nānā Moʻolelo hoʻoponopono hewa, a kākau i nā kikoʻī hou aku ma ka console o ka ʻaoʻao Teams. Pio ma ke ʻano maʻamau.",
+    "saved": "Mālama ʻia.",
+    "navigation": "Nā māhele o nā hoʻonohonoho",
+    "about": "E pili ana"
+  },
+  "about": {
+    "text": "Hoʻololi i kou noho ʻana ma Microsoft Teams e like me ka papa hana, i hahai ke kūlana ou i kou lā. Heluhelu ia i ka hōʻailona ʻahaʻaina o Teams ma ka hoʻomanaʻo e kāhea i ka lawelawe noho ʻana o Teams, ʻaʻohe mea e haʻalele i kāu polokalamu kele ma waho o kēlā kāhea.",
+    "project": "Papahana",
+    "source": "Pūnaewele kumu",
+    "issues": "Hōʻike i ka pilikia",
+    "privacy": "Kulekele pilikino",
+    "licence": "Laikini MIT",
+    "version": "Hōʻano :version",
+    "website": "Pūnaewele",
+    "support": "Kākoʻo i ke kahe",
+    "madeBy": "Na Stanislas Poisson (Zairakai) i hana",
+    "profiles": "Huli iaʻu",
+    "footerTitle": "E pili ana i ka mea kākau",
+    "footerText": "Ke kūkulu nei ʻo Stanislas Poisson, he mea hoʻomohala fullstack kiʻekiʻe, i ka ʻōnaehana Zairakai me ka ākea a ke hana nei ma Twitch i kēlā manawa ponoʻī.",
+    "group": "Ka hui Zairakai"
+  },
+  "debug": {
+    "title": "Moʻolelo hoʻoponopono hewa",
+    "record": "E hoʻopaʻa i ka moʻolelo",
+    "on": "Ke wela nei ka moʻolelo.",
+    "off": "Ua pio ka moʻolelo. ʻAʻohe mea i hoʻopaʻa ʻia.",
+    "clear": "Holoi",
+    "empty": "ʻAʻohe mea i kākau ʻia ma ia."
+  },
+  "appearance": {
+    "title": "Helehelena",
+    "help": "Nā waihoʻoluʻu, ka ʻokoʻa mālamalama, ka neʻe, a me ka kikokikona, i ʻike a heluhelu maikaʻi ʻoe. Hahai kēlā ʻaoʻao kēia ʻaoʻao o ka hoʻonui i kēia mau koho.",
+    "themeLabel": "Kumuhana",
+    "theme": {
+      "auto": "Hahai i ka ʻōnaehana",
+      "light": "Mālamalama",
+      "dark": "ʻOlu"
+    },
+    "visionLabel": "Ka ʻike waihoʻoluʻu",
+    "vision": {
+      "standard": "Maʻamau",
+      "red-green": "Makapō waihoʻoluʻu ʻulaʻula-ʻōmaʻomaʻo",
+      "blue-yellow": "Makapō waihoʻoluʻu polū-melemele",
+      "monochrome": "Me ka waihoʻoluʻu ʻole"
+    },
+    "contrastLabel": "ʻOkoʻa mālamalama",
+    "contrast": {
+      "auto": "Hahai i ka ʻōnaehana",
+      "standard": "Maʻamau",
+      "high": "Kiʻekiʻe"
+    },
+    "motionLabel": "Neʻe",
+    "motion": {
+      "auto": "Hahai i ka ʻōnaehana",
+      "reduce": "Hoʻēmi ʻia"
+    },
+    "scaleLabel": "Nui o ka kikokikona",
+    "spacingLabel": "Hakahaka kikokikona",
+    "spacing": {
+      "default": "Maʻamau",
+      "wide": "Ākea",
+      "wcag": "Palena haʻahaʻa o WCAG 1.4.12",
+      "widest": "Ākea loa"
+    },
+    "previewTitle": "Nānā mua",
+    "previewHelp": "Penei ka helehelena o nā ʻaoʻao me kāu mau koho. Ikea kēlā loli ma ʻaneʻi me ke kāhāhā.",
+    "previewText": "He paukū hōʻikeʻike kēia, e loiloi ai i ka nui o ka kikokikona a me ka hakahaka ma waena o nā leka, nā huaʻōlelo a me nā laina.",
+    "previewLink": "He loulou",
+    "previewPrimary": "Hana nui",
+    "previewSecondary": "Hana ʻē aʻe",
+    "palette": "Nā waihoʻoluʻu",
+    "primary": "Kumu",
+    "success": "Kūleʻa",
+    "warning": "Ka ʻōlelo ao",
+    "error": "Hewa",
+    "info": "ʻIke",
+    "successText": "Mālama ʻia ka hoʻonohonoho.",
+    "warningText": "E hoʻouka hou ʻia ka hoʻonui.",
+    "errorText": "Aia ka waiwai ma waho o ka laulā.",
+    "infoText": "Pili koke ka loli."
+  },
+  "status": {
+    "available": "Loaʻa",
+    "busy": "Paʻa",
+    "doNotDisturb": "Mai hoʻopilikia",
+    "beRightBack": "E hoʻi koke mai au",
+    "away": "ʻAʻole aia",
+    "offline": "ʻAʻole ma ka pūnaewele"
+  },
+  "schedule": {
+    "title": "Papa hana",
+    "help": "Ke kūlana a ka hoʻonui e hoʻonoho ai ma Teams no kēlā ʻāpana o ka lā. Ma ka Pōʻaono a me ka Lāpule, pili ke kūlana ma waho o nā hola hana i ka lā holoʻokoʻa.",
+    "times": "Nā manawa",
+    "workStart": "Ka hoʻomaka o ka lā",
+    "lunchStart": "Ka hoʻomaka o ka hoʻomaha awakea",
+    "lunchEnd": "Ka pau ʻana o ka hoʻomaha awakea",
+    "workEnd": "Ka pau ʻana o ka lā",
+    "order": "Pono nā manawa ʻehā e hahai i ke kaʻina o ka lā.",
+    "statuses": "Nā kūlana",
+    "duringWork": "I ka wā hana",
+    "duringLunch": "I ka wā hoʻomaha awakea",
+    "afterWork": "Ma waho o nā hola hana a me ka hopena pule",
+    "afterWorkHelp": "Pili ma mua o ka hoʻomaka ʻana o ka lā, ma hope o ka pau ʻana o ka lā, a me ka lā holoʻokoʻa ma ka Pōʻaono a me ka Lāpule.",
+    "save": "Mālama",
+    "reset": "Hoʻihoʻi i nā mea maʻamau",
+    "resetDone": "Ua hoʻi mai nā mea maʻamau.",
+    "errorFill": "Hoʻopiha i nā manawa ʻehā a pau.",
+    "errorOrder": "Pono nā manawa ʻehā e hahai i ke kaʻina o ka lā: hoʻomaka, hoʻomaka awakea, pau awakea, pau."
+  },
+  "popup": {
+    "off": "Pio ka hana ʻakomi. Noho like ʻo Teams e like me kona ʻano.",
+    "accessNeeded": "Pono ka hoʻonui i kou ʻae e hana ai ma Teams (noi ʻo Firefox i ia ma mua o ka hāʻawi ʻana i ka wā hoʻokomo).",
+    "grantAccess": "ʻae i ke komo ʻana i Teams",
+    "accessGranted": "Ua hāʻawi ʻia ke komo: e hoʻouka hou i kāu papa Teams.",
+    "paused": "Hoʻomaha ʻia: ua hana ʻia kekahi loli ma Teams. E lawe hou ka hoʻonui i ka loli aʻe o ka papa hana, a i ʻole koke me ke pihi ma lalo.",
+    "target": "Kūlana o ka papa hana",
+    "lastApplied": "Ke kūlana hope loa i hoʻonoho ʻia",
+    "token": "ʻAhaʻaina Teams",
+    "captured": "hopu ʻia",
+    "notCaptured": "hopu ʻole ʻia",
+    "resume": "Hoʻomau i ka hana ʻakomi",
+    "resumeSent": "Ua hoʻouna ʻia ka hoʻomau.",
+    "noTab": "ʻAʻohe papa Teams i wehe ʻia.",
+    "debug": "Ke ʻano hoʻoponopono hewa",
+    "configure": "Papa hana a me nā hoʻonohonoho"
+  }
+}

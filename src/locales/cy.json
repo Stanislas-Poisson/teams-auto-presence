@@ -1,0 +1,142 @@
+{
+  "ext": {
+    "name": "Teams Auto Presence",
+    "description": "Yn newid eich presenoldeb yn Microsoft Teams yn ôl amserlen: gwaith, egwyl ginio ac y tu allan i oriau gwaith."
+  },
+  "options": {
+    "title": "Gosodiadau",
+    "enabled": "Wedi'i alluogi",
+    "enabledHelp": "Yn diffodd yr awtomeiddio heb dynnu'r estyniad. Mae Teams yn aros fel y mae.",
+    "language": "Iaith",
+    "languageAuto": "Dilyn y porwr",
+    "languageUnreviewed": "Nid yw person sy'n siarad yr iaith wedi gwirio'r cyfieithiad hwn. Gall gynnwys camgymeriadau.",
+    "languageReport": "Adrodd am gamgymeriad",
+    "languageEdit": "Ei gywiro yn y ffeil",
+    "debug": "Log dadfygio",
+    "debugHelp": "Yn cadw log o'r hyn y mae'r estyniad yn ei wneud yn Teams, a ddangosir yn y golwg Log dadfygio, ac yn ysgrifennu mwy o fanylion yn consol tudalen Teams. I ffwrdd yn ddiofyn.",
+    "saved": "Wedi'i gadw.",
+    "navigation": "Adrannau'r gosodiadau",
+    "about": "Ynghylch"
+  },
+  "about": {
+    "text": "Yn newid eich presenoldeb yn Microsoft Teams yn ôl amserlen, fel bod eich statws yn dilyn eich diwrnod. Mae'n darllen tocyn sesiwn Teams yn y cof i alw gwasanaeth presenoldeb Teams, ac nid oes dim yn gadael eich porwr ar wahân i'r alwad honno.",
+    "project": "Prosiect",
+    "source": "Cod ffynhonnell",
+    "issues": "Adrodd am broblem",
+    "privacy": "Polisi preifatrwydd",
+    "licence": "Trwydded MIT",
+    "version": "Fersiwn :version",
+    "website": "Gwefan",
+    "support": "Cefnogi'r ffrwd",
+    "madeBy": "Gwnaed gan Stanislas Poisson (Zairakai)",
+    "profiles": "Dewch o hyd i mi",
+    "footerTitle": "Ynghylch yr awdur",
+    "footerText": "Mae Stanislas Poisson, datblygwr fullstack hŷn, yn adeiladu ecosystem Zairakai yn agored ac yn ei raglennu'n fyw ar Twitch.",
+    "group": "Grŵp Zairakai"
+  },
+  "debug": {
+    "title": "Log dadfygio",
+    "record": "Cofnodi'r log",
+    "on": "Mae'r log ymlaen.",
+    "off": "Mae'r log wedi'i ddiffodd. Ni chaiff dim ei gofnodi.",
+    "clear": "Clirio",
+    "empty": "Dim wedi'i logio eto."
+  },
+  "appearance": {
+    "title": "Golwg",
+    "help": "Lliwiau, cyferbyniad, symudiad a thestun, i weld a darllen orau. Mae pob tudalen o'r estyniad yn dilyn y dewisiadau hyn.",
+    "themeLabel": "Thema",
+    "theme": {
+      "auto": "Dilyn y system",
+      "light": "Golau",
+      "dark": "Tywyll"
+    },
+    "visionLabel": "Golwg lliw",
+    "vision": {
+      "standard": "Safonol",
+      "red-green": "Dallineb lliw coch-gwyrdd",
+      "blue-yellow": "Dallineb lliw glas-melyn",
+      "monochrome": "Dim lliw"
+    },
+    "contrastLabel": "Cyferbyniad",
+    "contrast": {
+      "auto": "Dilyn y system",
+      "standard": "Safonol",
+      "high": "Uchel"
+    },
+    "motionLabel": "Symudiad",
+    "motion": {
+      "auto": "Dilyn y system",
+      "reduce": "Wedi'i leihau"
+    },
+    "scaleLabel": "Maint y testun",
+    "spacingLabel": "Bylchu'r testun",
+    "spacing": {
+      "default": "Arferol",
+      "wide": "Llydan",
+      "wcag": "Isafswm WCAG 1.4.12",
+      "widest": "Y lletaf"
+    },
+    "previewTitle": "Rhagolwg",
+    "previewHelp": "Dyma sut mae'r tudalennau'n edrych gyda'ch dewisiadau. Mae pob newid i'w weld yma ar unwaith.",
+    "previewText": "Dyma baragraff enghreifftiol, i farnu maint y testun a'r bwlch rhwng llythrennau, geiriau a llinellau.",
+    "previewLink": "Dolen",
+    "previewPrimary": "Prif weithred",
+    "previewSecondary": "Gweithred arall",
+    "palette": "Lliwiau",
+    "primary": "Cynradd",
+    "success": "Llwyddiant",
+    "warning": "Rhybudd",
+    "error": "Gwall",
+    "info": "Gwybodaeth",
+    "successText": "Cadwyd y gosodiad.",
+    "warningText": "Bydd yr estyniad yn ail-lwytho.",
+    "errorText": "Mae'r gwerth y tu allan i'r ystod.",
+    "infoText": "Mae'r newid yn berthnasol ar unwaith."
+  },
+  "status": {
+    "available": "Ar gael",
+    "busy": "Prysur",
+    "doNotDisturb": "Peidiwch â tharfu",
+    "beRightBack": "Yn ôl yn fuan",
+    "away": "I ffwrdd",
+    "offline": "All-lein"
+  },
+  "schedule": {
+    "title": "Amserlen",
+    "help": "Y statws y mae'r estyniad yn ei osod yn Teams ar gyfer pob rhan o'r diwrnod. Ar ddydd Sadwrn a dydd Sul, mae'r statws y tu allan i oriau gwaith yn berthnasol drwy'r dydd.",
+    "times": "Amserau",
+    "workStart": "Dechrau'r diwrnod",
+    "lunchStart": "Dechrau'r egwyl ginio",
+    "lunchEnd": "Diwedd yr egwyl ginio",
+    "workEnd": "Diwedd y diwrnod",
+    "order": "Rhaid i'r pedwar amser ddilyn trefn y diwrnod.",
+    "statuses": "Statws",
+    "duringWork": "Yn ystod y gwaith",
+    "duringLunch": "Yn ystod yr egwyl ginio",
+    "afterWork": "Y tu allan i oriau gwaith a'r penwythnos",
+    "afterWorkHelp": "Yn berthnasol cyn dechrau'r diwrnod, ar ôl diwedd y diwrnod, a thrwy'r dydd ar ddydd Sadwrn a dydd Sul.",
+    "save": "Cadw",
+    "reset": "Ailosod i'r rhagosodiadau",
+    "resetDone": "Mae'r rhagosodiadau'n ôl.",
+    "errorFill": "Llenwch y pedwar amser.",
+    "errorOrder": "Rhaid i'r pedwar amser ddilyn trefn y diwrnod: dechrau, dechrau cinio, diwedd cinio, diwedd."
+  },
+  "popup": {
+    "off": "Mae'r awtomeiddio i ffwrdd. Mae Teams yn aros fel y mae.",
+    "accessNeeded": "Mae angen eich caniatâd ar yr estyniad i weithio yn Teams (mae Firefox yn gofyn amdano yn hytrach na'i roi wrth osod).",
+    "grantAccess": "Caniatáu mynediad i Teams",
+    "accessGranted": "Mynediad wedi'i roi: ail-lwythwch eich tab Teams.",
+    "paused": "Wedi'i seibio: gwnaed newid yn Teams. Mae'r estyniad yn cymryd drosodd eto ar newid nesaf yr amserlen, neu ar unwaith gyda'r botwm isod.",
+    "target": "Statws yr amserlen",
+    "lastApplied": "Y statws diwethaf a osodwyd",
+    "token": "Sesiwn Teams",
+    "captured": "wedi'i dal",
+    "notCaptured": "heb ei dal",
+    "resume": "Ailddechrau'r awtomeiddio",
+    "resumeSent": "Anfonwyd ailddechrau.",
+    "noTab": "Nid oes tab Teams ar agor.",
+    "debug": "Modd dadfygio",
+    "configure": "Amserlen a gosodiadau"
+  }
+}

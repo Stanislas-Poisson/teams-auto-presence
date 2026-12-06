@@ -1,0 +1,142 @@
+{
+  "ext": {
+    "name": "Teams Auto Presence",
+    "description": "A be sɔrɔ ye Microsoft Teams kɔnɔ ka kɔnɔ ka cogoya la: baara, tilelafana ni baarada kɔfɛ."
+  },
+  "options": {
+    "title": "Sigidaw",
+    "enabled": "A bɛn",
+    "enabledHelp": "A be automatiki ban k'a sɔrɔ a ma kɛlɛfɛn dɔ bɔ yen. Teams be to i ko a be cogo min na.",
+    "language": "Kan",
+    "languageAuto": "Brawuzɛri sɔrɔ",
+    "languageUnreviewed": "Kan kɔrɔfɔ tɛ ni kunnafoni kan nɔ. A b'a la fɛ.",
+    "languageReport": "Fili fɔ",
+    "languageEdit": "A sɛgɛn fayili la",
+    "debug": "Fili ɲini sɛbɛn",
+    "debugHelp": "A be Teams kɛlɛfɛn kɛtaw tɔgɔ nin dɔ mara, a be yira Jɔnɔ tɔgɔ in jaabi la, ani a be kunnafoni caman sɛbɛn Teams kaye console kan. A banna fɔlɔ.",
+    "saved": "A mara.",
+    "navigation": "Sigida fɛn tɔnɔ",
+    "about": "A kan"
+  },
+  "about": {
+    "text": "A be i ka Microsoft Teams kɔnɔ ka cogoya Teams la cogoya la, walasa i ka cogoya ka i ka don bɔ. A be Teams kɔnɔ ka cogoya token kalan hakili la ka Teams kɔnɔ baara wele, ani foyi tɛ bɔ i ka navigateur la ni o wele tɛ.",
+    "project": "Baara",
+    "source": "Sɔrɔ kɔdi",
+    "issues": "Gɛlɛya fɔ",
+    "privacy": "Dogo sariya",
+    "licence": "MIT sariya",
+    "version": "Sanfɛ :version",
+    "website": "Sɛbɛn-ka-fan",
+    "support": "Stream dɛmɛ",
+    "madeBy": "Stanislas Poisson (Zairakai) ye a dilan",
+    "profiles": "Ne ɲini",
+    "footerTitle": "Sɛbɛnnikɛla ko",
+    "footerText": "Stanislas Poisson, fullstack baarakɛla kuntigi, bɛ Zairakai sigida jɔ kɛnɛ kan, a bɛ kɔdi sɛbɛn ni ɲɛ ye Twitch kan.",
+    "group": "Zairakai kulu"
+  },
+  "debug": {
+    "title": "Fili ɲini sɛbɛn",
+    "record": "Jɔnali sɛbɛn",
+    "on": "Tɔgɔ in bɛ a la.",
+    "off": "Jɔnali bɛ cɛ. Foyi tɛ sɛbɛn.",
+    "clear": "Nɛgɛ",
+    "empty": "Foyi ma sɛbɛn fɔlɔ."
+  },
+  "appearance": {
+    "title": "Dilan",
+    "help": "Ɲɛ, ɲɛfɛ, taa ni sɛbɛn, i ka ye ka kalan ɲuman. Dɔnni fɛn bɛɛ ye ni sugandili in ye.",
+    "themeLabel": "Hakili",
+    "theme": {
+      "auto": "Sisɛmu sɔrɔ",
+      "light": "Yeelen",
+      "dark": "Dibi"
+    },
+    "visionLabel": "Ɲɛ ye",
+    "vision": {
+      "standard": "Dɔrɔn",
+      "red-green": "Ɲɛ cɛmancɛ-binyɛ",
+      "blue-yellow": "Ɲɛ bilen-binyɛ",
+      "monochrome": "Ɲɛ si t'a la"
+    },
+    "contrastLabel": "Ɲɛfɛ",
+    "contrast": {
+      "auto": "Sisɛmu sɔrɔ",
+      "standard": "Dɔrɔn",
+      "high": "Sanga"
+    },
+    "motionLabel": "Taa",
+    "motion": {
+      "auto": "Sisɛmu sɔrɔ",
+      "reduce": "A dɔgɔyara"
+    },
+    "scaleLabel": "Sɛbɛn bonya",
+    "spacingLabel": "Sɛbɛn ntam",
+    "spacing": {
+      "default": "Kɛlɛ",
+      "wide": "Ka bon",
+      "wcag": "WCAG 1.4.12 ka dɔgɔ",
+      "widest": "Ka bon bɛɛ ye"
+    },
+    "previewTitle": "Dɔɔni ye",
+    "previewHelp": "Ni i ka sugandiliw ye, paji bɛ ye nin cogo la. Yɛlɛma o yɛlɛma bɛ ye yan o yɔrɔ kelen.",
+    "previewText": "Nin ye pɔrɔgrafi misali ye, ka sɛbɛn bonya ni sɛbɛnnin cɛ jateminɛ.",
+    "previewLink": "Jɛ-bɔ",
+    "previewPrimary": "Baara kuntigi",
+    "previewSecondary": "Baara wɛrɛ",
+    "palette": "Ɲɛw",
+    "primary": "Fɔlɔ",
+    "success": "Ɲɛtaa",
+    "warning": "Lasɔmini",
+    "error": "Fili",
+    "info": "Kunnafoni",
+    "successText": "Sigida in mara.",
+    "warningText": "Kɛlɛfɛn bɛna kɛ kura ye.",
+    "errorText": "Sɔrɔ ye ka tɛmɛ.",
+    "infoText": "Yɛlɛma be baara kɛ yɔrɔ la."
+  },
+  "status": {
+    "available": "A be yen",
+    "busy": "A be baara la",
+    "doNotDisturb": "I kana n'ɲɛnamaya",
+    "beRightBack": "N na segin sɔrɔ",
+    "away": "A tɛ yen",
+    "offline": "A tɛ internet kan"
+  },
+  "schedule": {
+    "title": "Cogoya",
+    "help": "Cogoya min kɛlɛfɛn be sigi Teams la tile fan o fan. Sibiri ni Kari, baarada kɔfɛ cogoya be baara kɛ tile bɛɛ la.",
+    "times": "Waati",
+    "workStart": "Tile daminɛ",
+    "lunchStart": "Tilelafana daminɛ",
+    "lunchEnd": "Tilelafana ban",
+    "workEnd": "Tile ban",
+    "order": "Waati naani in ka kan ka tile cogoya sira tigɛ.",
+    "statuses": "Cogoya",
+    "duringWork": "Baara waati la",
+    "duringLunch": "Tilelafana waati la",
+    "afterWork": "Baarada kɔfɛ ni dɔgɔkun ban",
+    "afterWorkHelp": "A be baara kɛ tile daminɛ kɔrɔ, tile ban kɔfɛ, ani tile bɛɛ Sibiri ni Kari.",
+    "save": "Mara",
+    "reset": "Segin ka kɛ fɔlɔ cogo la",
+    "resetDone": "Fɔlɔ cogoya segira.",
+    "errorFill": "Waati naani bɛɛ fa.",
+    "errorOrder": "Waati naani in ka kan ka tile cogoya sira tigɛ: daminɛ, tilelafana daminɛ, tilelafana ban, ban."
+  },
+  "popup": {
+    "off": "Automatiki banna. Teams be to i ko a be cogo min na.",
+    "accessNeeded": "Kɛlɛfɛn mago ye i ka sariya ye walasa a ka baara kɛ Teams la (Firefox be a ɲini a ma don a ma di sigili waati).",
+    "grantAccess": "Sɔn ka don Teams la",
+    "accessGranted": "Donni dira: Teams tab segin ka ta.",
+    "paused": "A jɔra: yɛlɛma kɛra Teams la. Kɛlɛfɛn bɛna a segin ta cogoya yɛlɛma nata la, walima yɔrɔ kelen na bɔtɔn na.",
+    "target": "Cogoya cogoya",
+    "lastApplied": "Cogoya laban sigira",
+    "token": "Teams sigi",
+    "captured": "minɛna",
+    "notCaptured": "ma minɛ",
+    "resume": "Automatiki taa fɛ",
+    "resumeSent": "Taa fɛ ci.",
+    "noTab": "Teams tab si ma da.",
+    "debug": "Fili ɲini cogo",
+    "configure": "Cogoya ni sigili"
+  }
+}
