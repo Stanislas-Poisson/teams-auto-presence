@@ -1,0 +1,142 @@
+{
+  "ext": {
+    "name": "Teams Auto Presence",
+    "description": "Hubadilisha uwepo wako kwenye Microsoft Teams kulingana na ratiba: kazi, mapumziko ya chakula cha mchana na nje ya saa za kazi."
+  },
+  "options": {
+    "title": "Mipangilio",
+    "enabled": "Imewashwa",
+    "enabledHelp": "Huzima uendeshaji otomatiki bila kuondoa kiendelezi. Teams hubaki kama ilivyo.",
+    "language": "Lugha",
+    "languageAuto": "Fuata kivinjari",
+    "languageUnreviewed": "Tafsiri hii haijakaguliwa na mtu anayezungumza lugha hii. Inaweza kuwa na makosa.",
+    "languageReport": "Ripoti kosa",
+    "languageEdit": "Irekebishe kwenye faili",
+    "debug": "Kumbukumbu ya utatuzi",
+    "debugHelp": "Hutunza kumbukumbu ya kile kiendelezi kinachofanya kwenye Teams, inayoonyeshwa kwenye mwonekano wa Kumbukumbu ya utatuzi, na huandika maelezo zaidi kwenye kiweko cha ukurasa wa Teams. Imezimwa kwa chaguomsingi.",
+    "saved": "Imehifadhiwa.",
+    "navigation": "Sehemu za mipangilio",
+    "about": "Kuhusu"
+  },
+  "about": {
+    "text": "Hubadilisha uwepo wako kwenye Microsoft Teams kulingana na ratiba, ili hali yako ifuate siku yako. Husoma tokeni ya kipindi cha Teams kwenye kumbukumbu ili kuita huduma ya uwepo ya Teams, na hakuna kinachotoka kwenye kivinjari chako isipokuwa wito huo.",
+    "project": "Mradi",
+    "source": "Msimbo chanzo",
+    "issues": "Ripoti tatizo",
+    "privacy": "Sera ya faragha",
+    "licence": "Leseni ya MIT",
+    "version": "Toleo :version",
+    "website": "Tovuti",
+    "support": "Unga mkono mtiririko",
+    "madeBy": "Imetengenezwa na Stanislas Poisson (Zairakai)",
+    "profiles": "Nipate",
+    "footerTitle": "Kuhusu mwandishi",
+    "footerText": "Stanislas Poisson, msanidi programu mkuu wa fullstack, anajenga mfumo wa Zairakai kwa uwazi na kuuandikia msimbo moja kwa moja kwenye Twitch.",
+    "group": "Kikundi cha Zairakai"
+  },
+  "debug": {
+    "title": "Kumbukumbu ya utatuzi",
+    "record": "Rekodi kumbukumbu",
+    "on": "Kumbukumbu imewashwa.",
+    "off": "Kumbukumbu imezimwa. Hakuna kinachorekodiwa.",
+    "clear": "Futa",
+    "empty": "Hakuna kilichorekodiwa bado."
+  },
+  "appearance": {
+    "title": "Mwonekano",
+    "help": "Rangi, utofautishaji, mwendo na maandishi, ili uone na usome vizuri zaidi. Kila ukurasa wa kiendelezi hufuata chaguo hizi.",
+    "themeLabel": "Mandhari",
+    "theme": {
+      "auto": "Fuata mfumo",
+      "light": "Angavu",
+      "dark": "Giza"
+    },
+    "visionLabel": "Uonaji wa rangi",
+    "vision": {
+      "standard": "Kawaida",
+      "red-green": "Upofu wa rangi nyekundu-kijani",
+      "blue-yellow": "Upofu wa rangi samawati-njano",
+      "monochrome": "Bila rangi"
+    },
+    "contrastLabel": "Utofautishaji",
+    "contrast": {
+      "auto": "Fuata mfumo",
+      "standard": "Kawaida",
+      "high": "Juu"
+    },
+    "motionLabel": "Mwendo",
+    "motion": {
+      "auto": "Fuata mfumo",
+      "reduce": "Umepunguzwa"
+    },
+    "scaleLabel": "Ukubwa wa maandishi",
+    "spacingLabel": "Nafasi ya maandishi",
+    "spacing": {
+      "default": "Kawaida",
+      "wide": "Pana",
+      "wcag": "Kiwango cha chini cha WCAG 1.4.12",
+      "widest": "Pana zaidi"
+    },
+    "previewTitle": "Onyesho la awali",
+    "previewHelp": "Hivi ndivyo kurasa zinavyoonekana kwa chaguo zako. Kila badiliko huonekana hapa mara moja.",
+    "previewText": "Hii ni aya ya mfano, ya kutathmini ukubwa wa maandishi na nafasi kati ya herufi, maneno na mistari.",
+    "previewLink": "Kiungo",
+    "previewPrimary": "Kitendo kikuu",
+    "previewSecondary": "Kitendo kingine",
+    "palette": "Rangi",
+    "primary": "Msingi",
+    "success": "Mafanikio",
+    "warning": "Onyo",
+    "error": "Kosa",
+    "info": "Taarifa",
+    "successText": "Mpangilio umehifadhiwa.",
+    "warningText": "Kiendelezi kitapakiwa upya.",
+    "errorText": "Thamani iko nje ya masafa.",
+    "infoText": "Mabadiliko yanatumika mara moja."
+  },
+  "status": {
+    "available": "Inapatikana",
+    "busy": "Nina shughuli",
+    "doNotDisturb": "Usisumbue",
+    "beRightBack": "Narudi hivi punde",
+    "away": "Mbali",
+    "offline": "Nje ya mtandao"
+  },
+  "schedule": {
+    "title": "Ratiba",
+    "help": "Hali ambayo kiendelezi huweka kwenye Teams kwa kila sehemu ya siku. Jumamosi na Jumapili, hali ya nje ya saa za kazi hutumika siku nzima.",
+    "times": "Saa",
+    "workStart": "Mwanzo wa siku",
+    "lunchStart": "Mwanzo wa mapumziko ya chakula cha mchana",
+    "lunchEnd": "Mwisho wa mapumziko ya chakula cha mchana",
+    "workEnd": "Mwisho wa siku",
+    "order": "Saa nne lazima zifuate mpangilio wa siku.",
+    "statuses": "Hali",
+    "duringWork": "Wakati wa kazi",
+    "duringLunch": "Wakati wa mapumziko ya chakula cha mchana",
+    "afterWork": "Nje ya saa za kazi na wikendi",
+    "afterWorkHelp": "Hutumika kabla ya mwanzo wa siku, baada ya mwisho wa siku, na siku nzima Jumamosi na Jumapili.",
+    "save": "Hifadhi",
+    "reset": "Weka upya kuwa chaguomsingi",
+    "resetDone": "Thamani chaguomsingi zimerudi.",
+    "errorFill": "Jaza saa zote nne.",
+    "errorOrder": "Saa nne lazima zifuate mpangilio wa siku: mwanzo, mwanzo wa chakula, mwisho wa chakula, mwisho."
+  },
+  "popup": {
+    "off": "Uendeshaji otomatiki umezimwa. Teams hubaki kama ilivyo.",
+    "accessNeeded": "Kiendelezi kinahitaji ruhusa yako kufanya kazi kwenye Teams (Firefox huiomba badala ya kuitoa wakati wa usakinishaji).",
+    "grantAccess": "Ruhusu ufikiaji wa Teams",
+    "accessGranted": "Ufikiaji umetolewa: pakia upya kichupo chako cha Teams.",
+    "paused": "Imesitishwa: mabadiliko yalifanywa kwenye Teams. Kiendelezi kinachukua tena kwenye mabadiliko yajayo ya ratiba, au mara moja kwa kitufe kilicho hapa chini.",
+    "target": "Hali ya ratiba",
+    "lastApplied": "Hali ya mwisho iliyowekwa",
+    "token": "Kipindi cha Teams",
+    "captured": "kimenaswa",
+    "notCaptured": "hakijanaswa",
+    "resume": "Endelea na uendeshaji otomatiki",
+    "resumeSent": "Ombi la kuendelea limetumwa.",
+    "noTab": "Hakuna kichupo cha Teams kilicho wazi.",
+    "debug": "Hali ya utatuzi",
+    "configure": "Ratiba na mipangilio"
+  }
+}

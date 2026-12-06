@@ -1,0 +1,142 @@
+{
+  "ext": {
+    "name": "Teams Auto Presence",
+    "description": "Zmienia Twoją obecność w Microsoft Teams według harmonogramu: praca, przerwa obiadowa i poza godzinami pracy."
+  },
+  "options": {
+    "title": "Ustawienia",
+    "enabled": "Włączona",
+    "enabledHelp": "Wyłącza automatyzację bez usuwania rozszerzenia. Teams pozostaje bez zmian.",
+    "language": "Język",
+    "languageAuto": "Zgodnie z przeglądarką",
+    "languageUnreviewed": "To tłumaczenie nie zostało sprawdzone przez osobę, która zna ten język. Może zawierać błędy.",
+    "languageReport": "Zgłoś błąd",
+    "languageEdit": "Popraw w pliku",
+    "debug": "Dziennik debugowania",
+    "debugHelp": "Prowadzi dziennik tego, co rozszerzenie robi w Teams, pokazywany w widoku Dziennik debugowania, i zapisuje więcej szczegółów w konsoli strony Teams. Domyślnie wyłączone.",
+    "saved": "Zapisano.",
+    "navigation": "Sekcje ustawień",
+    "about": "Informacje"
+  },
+  "about": {
+    "text": "Zmienia Twoją obecność w Microsoft Teams według harmonogramu, aby Twój status podążał za Twoim dniem. Odczytuje w pamięci token sesji Teams, aby wywołać usługę obecności Teams, a z przeglądarki nie wychodzi nic poza tym wywołaniem.",
+    "project": "Projekt",
+    "source": "Kod źródłowy",
+    "issues": "Zgłoś problem",
+    "privacy": "Polityka prywatności",
+    "licence": "Licencja MIT",
+    "version": "Wersja :version",
+    "website": "Strona internetowa",
+    "support": "Wesprzyj stream",
+    "madeBy": "Autor: Stanislas Poisson (Zairakai)",
+    "profiles": "Znajdź mnie",
+    "footerTitle": "O autorze",
+    "footerText": "Stanislas Poisson, starszy programista fullstack, buduje ekosystem Zairakai otwarcie i programuje go na żywo na Twitchu.",
+    "group": "Grupa Zairakai"
+  },
+  "debug": {
+    "title": "Dziennik debugowania",
+    "record": "Zapisuj dziennik",
+    "on": "Dziennik jest włączony.",
+    "off": "Dziennik jest wyłączony. Nic nie jest zapisywane.",
+    "clear": "Wyczyść",
+    "empty": "Nic jeszcze nie zapisano."
+  },
+  "appearance": {
+    "title": "Wygląd",
+    "help": "Kolory, kontrast, ruch i tekst, aby widzieć i czytać jak najlepiej. Każda strona rozszerzenia stosuje te wybory.",
+    "themeLabel": "Motyw",
+    "theme": {
+      "auto": "Zgodnie z systemem",
+      "light": "Jasny",
+      "dark": "Ciemny"
+    },
+    "visionLabel": "Widzenie kolorów",
+    "vision": {
+      "standard": "Standardowe",
+      "red-green": "Daltonizm czerwono-zielony",
+      "blue-yellow": "Daltonizm niebiesko-żółty",
+      "monochrome": "Bez koloru"
+    },
+    "contrastLabel": "Kontrast",
+    "contrast": {
+      "auto": "Zgodnie z systemem",
+      "standard": "Standardowy",
+      "high": "Wysoki"
+    },
+    "motionLabel": "Ruch",
+    "motion": {
+      "auto": "Zgodnie z systemem",
+      "reduce": "Ograniczony"
+    },
+    "scaleLabel": "Rozmiar tekstu",
+    "spacingLabel": "Odstępy w tekście",
+    "spacing": {
+      "default": "Zwykłe",
+      "wide": "Szerokie",
+      "wcag": "Minimum z WCAG 1.4.12",
+      "widest": "Najszersze"
+    },
+    "previewTitle": "Podgląd",
+    "previewHelp": "Tak wyglądają strony z Twoimi wyborami. Każda zmiana jest tu widoczna od razu.",
+    "previewText": "To jest przykładowy akapit, który pozwala ocenić rozmiar tekstu oraz odstępy między literami, słowami i wierszami.",
+    "previewLink": "Odnośnik",
+    "previewPrimary": "Działanie główne",
+    "previewSecondary": "Inne działanie",
+    "palette": "Kolory",
+    "primary": "Główny",
+    "success": "Sukces",
+    "warning": "Ostrzeżenie",
+    "error": "Błąd",
+    "info": "Informacja",
+    "successText": "Ustawienie zostało zapisane.",
+    "warningText": "Rozszerzenie zostanie przeładowane.",
+    "errorText": "Wartość jest poza zakresem.",
+    "infoText": "Zmiana działa od razu."
+  },
+  "status": {
+    "available": "Dostępny",
+    "busy": "Zajęty",
+    "doNotDisturb": "Nie przeszkadzać",
+    "beRightBack": "Zaraz wracam",
+    "away": "Z dala od komputera",
+    "offline": "Offline"
+  },
+  "schedule": {
+    "title": "Harmonogram",
+    "help": "Status, który rozszerzenie ustawia w Teams dla każdej części dnia. W sobotę i niedzielę status poza godzinami pracy obowiązuje cały dzień.",
+    "times": "Godziny",
+    "workStart": "Początek dnia",
+    "lunchStart": "Początek przerwy obiadowej",
+    "lunchEnd": "Koniec przerwy obiadowej",
+    "workEnd": "Koniec dnia",
+    "order": "Cztery godziny muszą następować w kolejności dnia.",
+    "statuses": "Statusy",
+    "duringWork": "W czasie pracy",
+    "duringLunch": "W czasie przerwy obiadowej",
+    "afterWork": "Poza godzinami pracy i weekend",
+    "afterWorkHelp": "Obowiązuje przed początkiem dnia, po jego końcu oraz cały dzień w sobotę i niedzielę.",
+    "save": "Zapisz",
+    "reset": "Przywróć ustawienia domyślne",
+    "resetDone": "Ustawienia domyślne wróciły.",
+    "errorFill": "Wypełnij cztery godziny.",
+    "errorOrder": "Cztery godziny muszą następować w kolejności dnia: początek, początek obiadu, koniec obiadu, koniec."
+  },
+  "popup": {
+    "off": "Automatyzacja jest wyłączona. Teams pozostaje bez zmian.",
+    "accessNeeded": "Rozszerzenie potrzebuje Twojej zgody, aby działać w Teams (Firefox o nią prosi zamiast przyznawać ją przy instalacji).",
+    "grantAccess": "Zezwól na dostęp do Teams",
+    "accessGranted": "Dostęp przyznany: odśwież kartę Teams.",
+    "paused": "Wstrzymano: wprowadzono zmianę w Teams. Rozszerzenie przejmie kontrolę przy następnej zmianie harmonogramu lub od razu przyciskiem poniżej.",
+    "target": "Status harmonogramu",
+    "lastApplied": "Ostatnio ustawiony status",
+    "token": "Sesja Teams",
+    "captured": "przechwycona",
+    "notCaptured": "nieprzechwycona",
+    "resume": "Wznów automatyzację",
+    "resumeSent": "Wznowienie wysłane.",
+    "noTab": "Żadna karta Teams nie jest otwarta.",
+    "debug": "Tryb debugowania",
+    "configure": "Harmonogram i ustawienia"
+  }
+}

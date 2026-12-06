@@ -1,0 +1,142 @@
+{
+  "ext": {
+    "name": "Teams Auto Presence",
+    "description": "Maina jūsu klātbūtni Microsoft Teams pēc grafika: darbs, pusdienu pārtraukums un ārpus darba laika."
+  },
+  "options": {
+    "title": "Iestatījumi",
+    "enabled": "Ieslēgts",
+    "enabledHelp": "Izslēdz automatizāciju, nenoņemot paplašinājumu. Teams paliek tāds, kāds ir.",
+    "language": "Valoda",
+    "languageAuto": "Sekot pārlūkam",
+    "languageUnreviewed": "Šo tulkojumu nav pārbaudījis cilvēks, kas runā šajā valodā. Tajā var būt kļūdas.",
+    "languageReport": "Ziņot par kļūdu",
+    "languageEdit": "Labot failā",
+    "debug": "Atkļūdošanas žurnāls",
+    "debugHelp": "Veic žurnālu par to, ko paplašinājums dara Teams, rāda to skatā Atkļūdošanas žurnāls un raksta vairāk informācijas Teams lapas konsolē. Pēc noklusējuma izslēgts.",
+    "saved": "Saglabāts.",
+    "navigation": "Iestatījumu sadaļas",
+    "about": "Par"
+  },
+  "about": {
+    "text": "Maina jūsu klātbūtni Microsoft Teams pēc grafika, lai jūsu statuss sekotu jūsu dienai. Tas atmiņā nolasa Teams sesijas pilnvaru, lai izsauktu Teams klātbūtnes pakalpojumu, un no jūsu pārlūka neiziet nekas, izņemot šo izsaukumu.",
+    "project": "Projekts",
+    "source": "Pirmkods",
+    "issues": "Ziņot par problēmu",
+    "privacy": "Privātuma politika",
+    "licence": "MIT licence",
+    "version": "Versija :version",
+    "website": "Tīmekļa vietne",
+    "support": "Atbalstīt straumi",
+    "madeBy": "Autors: Stanislas Poisson (Zairakai)",
+    "profiles": "Atrodiet mani",
+    "footerTitle": "Par autoru",
+    "footerText": "Stanislas Poisson, vecākais fullstack izstrādātājs, atklāti būvē Zairakai ekosistēmu un programmē to tiešraidē Twitch.",
+    "group": "Zairakai grupa"
+  },
+  "debug": {
+    "title": "Atkļūdošanas žurnāls",
+    "record": "Ierakstīt žurnālu",
+    "on": "Žurnāls ir ieslēgts.",
+    "off": "Žurnāls ir izslēgts. Nekas netiek ierakstīts.",
+    "clear": "Notīrīt",
+    "empty": "Pagaidām nekas nav ierakstīts."
+  },
+  "appearance": {
+    "title": "Izskats",
+    "help": "Krāsas, kontrasts, kustība un teksts, lai jūs redzētu un lasītu pēc iespējas labāk. Katra paplašinājuma lapa ievēro šīs izvēles.",
+    "themeLabel": "Tēma",
+    "theme": {
+      "auto": "Sekot sistēmai",
+      "light": "Gaiša",
+      "dark": "Tumša"
+    },
+    "visionLabel": "Krāsu redze",
+    "vision": {
+      "standard": "Standarta",
+      "red-green": "Sarkani zaļā krāsu aklums",
+      "blue-yellow": "Zili dzeltenā krāsu aklums",
+      "monochrome": "Bez krāsas"
+    },
+    "contrastLabel": "Kontrasts",
+    "contrast": {
+      "auto": "Sekot sistēmai",
+      "standard": "Standarta",
+      "high": "Augsts"
+    },
+    "motionLabel": "Kustība",
+    "motion": {
+      "auto": "Sekot sistēmai",
+      "reduce": "Samazināta"
+    },
+    "scaleLabel": "Teksta izmērs",
+    "spacingLabel": "Teksta atstarpes",
+    "spacing": {
+      "default": "Parastas",
+      "wide": "Platas",
+      "wcag": "WCAG 1.4.12 minimums",
+      "widest": "Visplatākās"
+    },
+    "previewTitle": "Priekšskatījums",
+    "previewHelp": "Tā lapas izskatās ar jūsu izvēlēm. Katra izmaiņa šeit parādās uzreiz.",
+    "previewText": "Šis ir parauga rindkopa, lai novērtētu teksta izmēru un atstarpes starp burtiem, vārdiem un rindām.",
+    "previewLink": "Saite",
+    "previewPrimary": "Galvenā darbība",
+    "previewSecondary": "Cita darbība",
+    "palette": "Krāsas",
+    "primary": "Galvenā",
+    "success": "Veiksmīgi",
+    "warning": "Brīdinājums",
+    "error": "Kļūda",
+    "info": "Informācija",
+    "successText": "Iestatījums tika saglabāts.",
+    "warningText": "Paplašinājums tiks pārlādēts.",
+    "errorText": "Vērtība ir ārpus diapazona.",
+    "infoText": "Izmaiņas stājas spēkā uzreiz."
+  },
+  "status": {
+    "available": "Pieejams",
+    "busy": "Aizņemts",
+    "doNotDisturb": "Netraucēt",
+    "beRightBack": "Drīz būšu atpakaļ",
+    "away": "Prombūtnē",
+    "offline": "Bezsaistē"
+  },
+  "schedule": {
+    "title": "Grafiks",
+    "help": "Statuss, ko paplašinājums iestata Teams katrai dienas daļai. Sestdienā un svētdienā statuss ārpus darba laika darbojas visu dienu.",
+    "times": "Laiki",
+    "workStart": "Dienas sākums",
+    "lunchStart": "Pusdienu pārtraukuma sākums",
+    "lunchEnd": "Pusdienu pārtraukuma beigas",
+    "workEnd": "Dienas beigas",
+    "order": "Četriem laikiem jāseko dienas secībai.",
+    "statuses": "Statusi",
+    "duringWork": "Darba laikā",
+    "duringLunch": "Pusdienu pārtraukuma laikā",
+    "afterWork": "Ārpus darba laika un nedēļas nogalē",
+    "afterWorkHelp": "Darbojas pirms dienas sākuma, pēc dienas beigām un visu dienu sestdienā un svētdienā.",
+    "save": "Saglabāt",
+    "reset": "Atiestatīt uz noklusējumu",
+    "resetDone": "Noklusējuma vērtības ir atgriezušās.",
+    "errorFill": "Aizpildiet visus četrus laikus.",
+    "errorOrder": "Četriem laikiem jāseko dienas secībai: sākums, pusdienu sākums, pusdienu beigas, beigas."
+  },
+  "popup": {
+    "off": "Automatizācija ir izslēgta. Teams paliek tāds, kāds ir.",
+    "accessNeeded": "Paplašinājumam ir nepieciešama jūsu atļauja darbam Teams (Firefox to pieprasa, nevis piešķir instalēšanas laikā).",
+    "grantAccess": "Atļaut piekļuvi Teams",
+    "accessGranted": "Piekļuve piešķirta: pārlādējiet Teams cilni.",
+    "paused": "Apturēts: Teams tika veiktas izmaiņas. Paplašinājums atkal pārņems kontroli nākamajā grafika maiņā vai uzreiz ar pogu zemāk.",
+    "target": "Grafika statuss",
+    "lastApplied": "Pēdējais iestatītais statuss",
+    "token": "Teams sesija",
+    "captured": "uztverta",
+    "notCaptured": "neuztverta",
+    "resume": "Atsākt automatizāciju",
+    "resumeSent": "Atsākšana nosūtīta.",
+    "noTab": "Nav atvērta neviena Teams cilne.",
+    "debug": "Atkļūdošanas režīms",
+    "configure": "Grafiks un iestatījumi"
+  }
+}

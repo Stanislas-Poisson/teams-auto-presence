@@ -1,0 +1,142 @@
+{
+  "ext": {
+    "name": "Teams Auto Presence",
+    "description": "Schimbă prezența ta în Microsoft Teams după un program: muncă, pauza de masă și în afara orelor de program."
+  },
+  "options": {
+    "title": "Setări",
+    "enabled": "Activată",
+    "enabledHelp": "Dezactivează automatizarea fără a elimina extensia. Teams rămâne așa cum este.",
+    "language": "Limbă",
+    "languageAuto": "Urmărește browserul",
+    "languageUnreviewed": "Această traducere nu a fost verificată de o persoană care vorbește limba. Poate conține greșeli.",
+    "languageReport": "Raportează o greșeală",
+    "languageEdit": "Corectează în fișier",
+    "debug": "Jurnal de depanare",
+    "debugHelp": "Păstrează un jurnal al ceea ce face extensia în Teams, afișat în vizualizarea Jurnal de depanare, și scrie mai multe detalii în consola paginii Teams. Dezactivat implicit.",
+    "saved": "Salvat.",
+    "navigation": "Secțiunile setărilor",
+    "about": "Despre"
+  },
+  "about": {
+    "text": "Schimbă prezența ta în Microsoft Teams după un program, astfel încât starea ta să urmeze ziua ta. Citește în memorie tokenul de sesiune Teams pentru a apela serviciul de prezență Teams, iar nimic nu părăsește browserul tău în afară de acest apel.",
+    "project": "Proiect",
+    "source": "Cod sursă",
+    "issues": "Raportează o problemă",
+    "privacy": "Politica de confidențialitate",
+    "licence": "Licență MIT",
+    "version": "Versiunea :version",
+    "website": "Site web",
+    "support": "Susține stream-ul",
+    "madeBy": "Realizat de Stanislas Poisson (Zairakai)",
+    "profiles": "Găsește-mă",
+    "footerTitle": "Despre autor",
+    "footerText": "Stanislas Poisson, dezvoltator fullstack senior, construiește ecosistemul Zairakai în mod deschis și îl programează live pe Twitch.",
+    "group": "Grupul Zairakai"
+  },
+  "debug": {
+    "title": "Jurnal de depanare",
+    "record": "Înregistrează jurnalul",
+    "on": "Jurnalul este activat.",
+    "off": "Jurnalul este oprit. Nimic nu este înregistrat.",
+    "clear": "Șterge",
+    "empty": "Nimic înregistrat încă."
+  },
+  "appearance": {
+    "title": "Aspect",
+    "help": "Culori, contrast, mișcare și text, ca să vezi și să citești cât mai bine. Fiecare pagină a extensiei urmează aceste alegeri.",
+    "themeLabel": "Temă",
+    "theme": {
+      "auto": "Urmărește sistemul",
+      "light": "Luminoasă",
+      "dark": "Întunecată"
+    },
+    "visionLabel": "Vederea culorilor",
+    "vision": {
+      "standard": "Standard",
+      "red-green": "Daltonism roșu-verde",
+      "blue-yellow": "Daltonism albastru-galben",
+      "monochrome": "Fără culoare"
+    },
+    "contrastLabel": "Contrast",
+    "contrast": {
+      "auto": "Urmărește sistemul",
+      "standard": "Standard",
+      "high": "Ridicat"
+    },
+    "motionLabel": "Mișcare",
+    "motion": {
+      "auto": "Urmărește sistemul",
+      "reduce": "Redusă"
+    },
+    "scaleLabel": "Mărimea textului",
+    "spacingLabel": "Spațierea textului",
+    "spacing": {
+      "default": "Obișnuită",
+      "wide": "Largă",
+      "wcag": "Minimul din WCAG 1.4.12",
+      "widest": "Cea mai largă"
+    },
+    "previewTitle": "Previzualizare",
+    "previewHelp": "Așa arată paginile cu alegerile tale. Fiecare modificare apare aici imediat.",
+    "previewText": "Acesta este un paragraf de exemplu, pentru a judeca mărimea textului și spațiul dintre litere, cuvinte și rânduri.",
+    "previewLink": "Un link",
+    "previewPrimary": "Acțiune principală",
+    "previewSecondary": "Altă acțiune",
+    "palette": "Culori",
+    "primary": "Principal",
+    "success": "Succes",
+    "warning": "Avertisment",
+    "error": "Eroare",
+    "info": "Informație",
+    "successText": "Setarea a fost salvată.",
+    "warningText": "Extensia va fi reîncărcată.",
+    "errorText": "Valoarea este în afara intervalului.",
+    "infoText": "Modificarea se aplică imediat."
+  },
+  "status": {
+    "available": "Disponibil",
+    "busy": "Ocupat",
+    "doNotDisturb": "Nu deranja",
+    "beRightBack": "Revin imediat",
+    "away": "Plecat",
+    "offline": "Offline"
+  },
+  "schedule": {
+    "title": "Program",
+    "help": "Starea pe care extensia o setează în Teams pentru fiecare parte a zilei. Sâmbăta și duminica, starea din afara programului se aplică toată ziua.",
+    "times": "Ore",
+    "workStart": "Începutul zilei",
+    "lunchStart": "Începutul pauzei de masă",
+    "lunchEnd": "Sfârșitul pauzei de masă",
+    "workEnd": "Sfârșitul zilei",
+    "order": "Cele patru ore trebuie să urmeze ordinea zilei.",
+    "statuses": "Stări",
+    "duringWork": "În timpul lucrului",
+    "duringLunch": "În timpul pauzei de masă",
+    "afterWork": "În afara programului și în weekend",
+    "afterWorkHelp": "Se aplică înainte de începutul zilei, după sfârșitul zilei și toată ziua sâmbăta și duminica.",
+    "save": "Salvează",
+    "reset": "Resetează la valorile implicite",
+    "resetDone": "Valorile implicite au revenit.",
+    "errorFill": "Completează toate cele patru ore.",
+    "errorOrder": "Cele patru ore trebuie să urmeze ordinea zilei: început, începutul mesei, sfârșitul mesei, sfârșit."
+  },
+  "popup": {
+    "off": "Automatizarea este dezactivată. Teams rămâne așa cum este.",
+    "accessNeeded": "Extensia are nevoie de permisiunea ta pentru a funcționa în Teams (Firefox o cere în loc să o acorde la instalare).",
+    "grantAccess": "Permite accesul la Teams",
+    "accessGranted": "Acces acordat: reîncarcă fila Teams.",
+    "paused": "În pauză: s-a făcut o modificare în Teams. Extensia preia din nou controlul la următoarea schimbare a programului sau imediat cu butonul de mai jos.",
+    "target": "Starea programului",
+    "lastApplied": "Ultima stare setată",
+    "token": "Sesiune Teams",
+    "captured": "capturată",
+    "notCaptured": "necapturată",
+    "resume": "Reia automatizarea",
+    "resumeSent": "Reluare trimisă.",
+    "noTab": "Nicio filă Teams nu este deschisă.",
+    "debug": "Mod de depanare",
+    "configure": "Program și setări"
+  }
+}

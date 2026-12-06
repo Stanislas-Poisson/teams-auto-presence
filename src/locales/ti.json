@@ -1,0 +1,142 @@
+{
+  "ext": {
+    "name": "Teams: ኣውቶማቲካዊ ህላዌ",
+    "description": "ህላዌኹም ኣብ Microsoft Teams ከም ሰሌዳ ይቕይር: ስራሕ፡ ናይ ቀትሪ ዕረፍቲ ከምኡውን ካብ ሰዓታት ስራሕ ወጻኢ።"
+  },
+  "options": {
+    "title": "ቅጥዕታት",
+    "enabled": "ንጡፍ",
+    "enabledHelp": "ማሕበር ከይተወግደ ኣውቶማሽን ይዕጽዎ። Teams ከምቲ ዘሎ ይተርፍ።",
+    "language": "ቋንቋ",
+    "languageAuto": "ነቲ ብራውዘር ስዓብ",
+    "languageUnreviewed": "እዚ ትርጉም እዚ ብዝዛረብ ሰብ ኣይተረጋገጸን። ጌጋታት ክህልዎ ይኽእል።",
+    "languageReport": "ጌጋ ሸመት",
+    "languageEdit": "ኣብ ፋይል ኣስተኻኽል",
+    "debug": "ምዝገባ ምርመራ ጌጋታት",
+    "debugHelp": "እቲ ማሕበር ኣብ Teams ዝገብሮ መዝገብ የቐምጥ፡ ኣብ ርእይቶ መዝገብ ናይ ጌጋ ምዕራይ የርእዮ፡ ብዝያዳ ዝርዝር ድማ ኣብ ኮንሶል ገጽ Teams ይጽሕፍ። ብነባሪ ዕጹው እዩ።",
+    "saved": "ተዓቂቡ።",
+    "navigation": "ክፍልታት ቅጥዕታት",
+    "about": "ብዛዕባ"
+  },
+  "about": {
+    "text": "ህላዌኹም ኣብ Microsoft Teams ከም ሰሌዳ ይቕይር፡ ኩነታትኩም ንመዓልትኹም ክስዕብ። ንኣገልግሎት ህላዌ Teams ንምጽዋዕ ኣብ ዝክረ-ኣእምሮ ናይ Teams ናይ ኣኼባ ቶከን የንብብ፡ ካብ እቲ ጻውዒት ወጻኢ ድማ ካብ ብራውዘርኩም ዝወጽእ ነገር የልቦን።",
+    "project": "ፕሮጀክት",
+    "source": "ምንጪ ኮድ",
+    "issues": "ጸገም ሸመት",
+    "privacy": "ፖሊሲ ብሕትውና",
+    "licence": "ፍቓድ MIT",
+    "version": "ስሪት :version",
+    "website": "መርበብ ሓበሬታ",
+    "support": "ነቲ ዥረት ደግፍ",
+    "madeBy": "ብ Stanislas Poisson (Zairakai) ዝተሰርሐ",
+    "profiles": "ርኸቡኒ",
+    "footerTitle": "ብዛዕባ ደራሲ",
+    "footerText": "Stanislas Poisson፣ ልዑል fullstack ገንቢ፣ ነቲ ኢኮሲስተም Zairakai ብቕንዕና የሐንጽ ከኣ ኮዱ ብቀጥታ ኣብ Twitch ይጽሕፍ።",
+    "group": "ጉጅለ Zairakai"
+  },
+  "debug": {
+    "title": "ምዝገባ ምርመራ ጌጋታት",
+    "record": "ሎግ መዝግብ",
+    "on": "መዝገብ ተኸፊቱ ኣሎ።",
+    "off": "ሎግ ጠፊኡ እዩ። ዝኾነ ነገር ኣይምዝገብን።",
+    "clear": "ኣጽሪ",
+    "empty": "ክሳብ ሕጂ ዝተመዝገበ የለን።"
+  },
+  "appearance": {
+    "title": "ቅርጺ",
+    "help": "ሕብርታት፣ ንጽጽር፣ ምንቅስቓስን ጽሑፍን፣ ብዝበለጸ ክትርእይን ክትንብብን። ነፍሲ ወከፍ ገጽ ናይ ቅጥዒ እዞም ምርጫታት ይስዕብ።",
+    "themeLabel": "ዓይነት ምስሊ",
+    "theme": {
+      "auto": "ነቲ ስርዓት ስዓብ",
+      "light": "ብሩህ",
+      "dark": "ጸሊም"
+    },
+    "visionLabel": "ርእይቶ ሕብርታት",
+    "vision": {
+      "standard": "መደበኛ",
+      "red-green": "ቀይሕ-ሰማያዊ ዕውር ሕብሪ",
+      "blue-yellow": "ሰማያዊ-ቢጫ ዕውር ሕብሪ",
+      "monochrome": "ብዘይ ሕብሪ"
+    },
+    "contrastLabel": "ንጽጽር",
+    "contrast": {
+      "auto": "ነቲ ስርዓት ስዓብ",
+      "standard": "መደበኛ",
+      "high": "ልዑል"
+    },
+    "motionLabel": "ምንቅስቓስ",
+    "motion": {
+      "auto": "ነቲ ስርዓት ስዓብ",
+      "reduce": "ዝተኣኽለ"
+    },
+    "scaleLabel": "መጠን ጽሑፍ",
+    "spacingLabel": "ርሕቀት ጽሑፍ",
+    "spacing": {
+      "default": "ልሙድ",
+      "wide": "ሰፊሕ",
+      "wcag": "ዝተሓተ WCAG 1.4.12",
+      "widest": "ዝሰፍሐ"
+    },
+    "previewTitle": "ቅድመ-ርእይቶ",
+    "previewHelp": "ምስ ምርጫታትካ ገጻት ከምዚ ይመስሉ። ነፍሲ ወከፍ ለውጢ ኣብዚ ብቀጥታ ይረአ።",
+    "previewText": "እዚ መጠን ጽሑፍን ርሕቀት ኣብ መንጎ ቊጽርታት፣ ቃላትን መስመራትን ንምዕቃን ዝኸውን ኣብነት ኣንቀጽ እዩ።",
+    "previewLink": "መላግቦ",
+    "previewPrimary": "ቀዳማይ ተግባር",
+    "previewSecondary": "ካልእ ተግባር",
+    "palette": "ሕብርታት",
+    "primary": "ቀዳማይ",
+    "success": "ዓወት",
+    "warning": "መጠንቀቕታ",
+    "error": "ጌጋ",
+    "info": "ሓበሬታ",
+    "successText": "ቅጥዒ ተዓቂቡ።",
+    "warningText": "እቲ ማሕበር ዳግም ክጽዓን እዩ።",
+    "errorText": "ዋጋ ካብ ወሰን ወጻኢ እዩ።",
+    "infoText": "እቲ ለውጢ ብቕልጽፍ ይትግበር።"
+  },
+  "status": {
+    "available": "ኣሎ",
+    "busy": "ሞሊኡ",
+    "doNotDisturb": "ኣይትዓናቕፉኒ",
+    "beRightBack": "ቀልጢፈ ክምለስ እየ",
+    "away": "ርሑቕ",
+    "offline": "ካብ መስመር ወጻኢ"
+  },
+  "schedule": {
+    "title": "ሰሌዳ",
+    "help": "እቲ ማሕበር ኣብ Teams ንነፍሲ ወከፍ ክፋል መዓልቲ ዝሰርዖ ኩነታት። ቀዳም ከምኡውን ሰንበት፡ ካብ ሰዓታት ስራሕ ወጻኢ ዘሎ ኩነታት ብምሉኡ መዓልቲ ይትግበር።",
+    "times": "ሰዓታት",
+    "workStart": "መባእታ መዓልቲ",
+    "lunchStart": "መባእታ ናይ ቀትሪ ዕረፍቲ",
+    "lunchEnd": "መወዳእታ ናይ ቀትሪ ዕረፍቲ",
+    "workEnd": "መወዳእታ መዓልቲ",
+    "order": "እተን ኣርባዕተ ሰዓታት ሰዓብ መዓልቲ ክስዕባ ኣለወን።",
+    "statuses": "ኩነታት",
+    "duringWork": "ኣብ እዋን ስራሕ",
+    "duringLunch": "ኣብ እዋን ናይ ቀትሪ ዕረፍቲ",
+    "afterWork": "ካብ ሰዓታት ስራሕ ወጻኢ ከምኡውን መወዳእታ ሰሙን",
+    "afterWorkHelp": "ቅድሚ መባእታ መዓልቲ፡ ድሕሪ መወዳእታ መዓልቲ፡ ከምኡውን ቀዳምን ሰንበትን ብምሉኡ መዓልቲ ይትግበር።",
+    "save": "ዕቅብ",
+    "reset": "ናብ ነባሪ ምምላስ",
+    "resetDone": "ነባሪ ዋጋታት ተመሊሶም።",
+    "errorFill": "ኩለን ኣርባዕተ ሰዓታት ምላእ።",
+    "errorOrder": "እተን ኣርባዕተ ሰዓታት ሰዓብ መዓልቲ ክስዕባ ኣለወን: መባእታ፡ መባእታ ምሳሕ፡ መወዳእታ ምሳሕ፡ መወዳእታ።"
+  },
+  "popup": {
+    "off": "ኣውቶማሽን ዕጹው እዩ። Teams ከምቲ ዘሎ ይተርፍ።",
+    "accessNeeded": "እቲ ማሕበር ኣብ Teams ንምስራሕ ፍቓድኩም የድልዮ (Firefox ኣብ እዋን ምትካል ብምሃብ ክፋንታ ይሓትቶ)።",
+    "grantAccess": "ናብ Teams ምእታው ፍቐድ",
+    "accessGranted": "ምእታው ተዋሂቡ: ታብ Teams ዳግም ጽዓኑ።",
+    "paused": "ደው ተባሂሉ: ኣብ Teams ለውጢ ተገይሩ። እቲ ማሕበር ኣብ ዝቕጽል ለውጢ ሰሌዳ፡ ወይ ብቐልጢፉ ብዘሎ ቁልፊ ኣብ ታሕቲ ዳግም ይተሓሓዝ።",
+    "target": "ኩነታት ሰሌዳ",
+    "lastApplied": "ናይ መወዳእታ ዝተሰርዐ ኩነታት",
+    "token": "ኣኼባ Teams",
+    "captured": "ተታሒዙ",
+    "notCaptured": "ኣይተታሕዘን",
+    "resume": "ኣውቶማሽን ቀጽል",
+    "resumeSent": "ምቕጻል ተላኢኹ።",
+    "noTab": "ዝተኸፈተ ታብ Teams የለን።",
+    "debug": "ኩነታት ምዕራይ ጌጋ",
+    "configure": "ሰሌዳን ቅጥዕታትን"
+  }
+}

@@ -1,0 +1,81 @@
+{
+  "name": "teams-auto-presence",
+  "version": "2.0.0",
+  "private": true,
+  "description": "Switches your Microsoft Teams presence on a schedule: work, lunch break and outside hours.",
+  "keywords": [
+    "browser-extension",
+    "zairakai"
+  ],
+  "homepage": "https://github.com/Stanislas-Poisson/teams-auto-presence",
+  "bugs": {
+    "url": "https://github.com/Stanislas-Poisson/teams-auto-presence/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Stanislas-Poisson/teams-auto-presence.git"
+  },
+  "funding": [
+    {
+      "type": "patreon",
+      "url": "https://www.patreon.com/c/zairakai"
+    },
+    {
+      "type": "twitch",
+      "url": "https://www.twitch.tv/zairakai"
+    }
+  ],
+  "license": "MIT",
+  "author": "Stanislas Poisson <stanislas.p@the-white-rabbits.fr> (https://the-white-rabbits.fr)",
+  "contributors": [
+    {
+      "name": "Stanislas Poisson",
+      "email": "stanislas.p@the-white-rabbits.fr",
+      "url": "https://the-white-rabbits.fr",
+      "role": "Maintainer"
+    },
+    {
+      "name": "Stanislas Poisson",
+      "url": "https://gitlab.com/zairakai",
+      "role": "Contributor"
+    }
+  ],
+  "type": "module",
+  "engines": {
+    "node": ">=24.0.0"
+  },
+  "scripts": {
+    "dev": "BROWSER=${BROWSER:-chromium} vite build --watch",
+    "build": "node tools/build.mjs",
+    "package": "node tools/package.mjs",
+    "e2e": "node --test --test-concurrency=1 --test-timeout=240000 tests/e2e/*.e2e.mjs",
+    "postinstall": "bash node_modules/@zairakai/js-dev-tools/scripts/setup-project.sh --silent || true",
+    "browsers": "node tools/browsers.mjs",
+    "typecheck": "vue-tsc --noEmit",
+    "test": "vitest run --config config/dev-tools/vitest.config.js"
+  },
+  "dependencies": {
+    "@zairakai/js-i18n": "^2.1.2",
+    "@zairakai/mithril-scss": "^2.1.3",
+    "@zairakai/vue-components": "^2.1.3",
+    "pinia": "^4.1.0",
+    "vue": "^3.5.47",
+    "vue-router": "^5.6.1"
+  },
+  "devDependencies": {
+    "@types/chrome": "^0.3.10",
+    "@types/node": "^26.6.11",
+    "@vitejs/plugin-vue": "^6.1.1",
+    "fflate": "^0.8.3",
+    "@vitest/coverage-v8": "^5.1.2",
+    "@zairakai/js-dev-tools": "^4.11.1",
+    "axe-core": "^4.14.1",
+    "knip": "^6.52.0",
+    "sass": "^1.108.2",
+    "selenium-webdriver": "^4.54.0",
+    "typescript": "^6.0.3",
+    "vite": "^8.4.1",
+    "vitest": "^5.1.2",
+    "vue-tsc": "^3.4.0"
+  }
+}

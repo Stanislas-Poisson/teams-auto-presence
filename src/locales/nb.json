@@ -1,0 +1,142 @@
+{
+  "ext": {
+    "name": "Teams Auto Presence",
+    "description": "Endrer tilstedeværelsen din i Microsoft Teams etter en timeplan: arbeid, lunsjpause og utenfor arbeidstid."
+  },
+  "options": {
+    "title": "Innstillinger",
+    "enabled": "Aktivert",
+    "enabledHelp": "Slår av automatiseringen uten å fjerne utvidelsen. Teams blir som det er.",
+    "language": "Språk",
+    "languageAuto": "Følg nettleseren",
+    "languageUnreviewed": "Denne oversettelsen er ikke kontrollert av en person som snakker språket. Den kan inneholde feil.",
+    "languageReport": "Rapporter en feil",
+    "languageEdit": "Rett i filen",
+    "debug": "Feilsøkingslogg",
+    "debugHelp": "Fører en logg over hva utvidelsen gjør i Teams, vist i visningen Feilsøkingslogg, og skriver flere detaljer til konsollen på Teams-siden. Av som standard.",
+    "saved": "Lagret.",
+    "navigation": "Deler av innstillingene",
+    "about": "Om"
+  },
+  "about": {
+    "text": "Endrer tilstedeværelsen din i Microsoft Teams etter en timeplan, slik at statusen din følger dagen din. Den leser sesjonstokenet til Teams i minnet for å kalle tilstedeværelsestjenesten til Teams, og ingenting forlater nettleseren din bortsett fra det kallet.",
+    "project": "Prosjekt",
+    "source": "Kildekode",
+    "issues": "Rapporter et problem",
+    "privacy": "Personvernerklæring",
+    "licence": "MIT-lisens",
+    "version": "Versjon :version",
+    "website": "Nettsted",
+    "support": "Støtt streamen",
+    "madeBy": "Laget av Stanislas Poisson (Zairakai)",
+    "profiles": "Finn meg",
+    "footerTitle": "Om skaperen",
+    "footerText": "Stanislas Poisson, senior fullstack-utvikler, bygger Zairakai-økosystemet åpent og koder det live på Twitch.",
+    "group": "Zairakai-gruppen"
+  },
+  "debug": {
+    "title": "Feilsøkingslogg",
+    "record": "Ta opp loggen",
+    "on": "Loggen er på.",
+    "off": "Loggen er slått av. Ingenting blir tatt opp.",
+    "clear": "Tøm",
+    "empty": "Ingenting logget ennå."
+  },
+  "appearance": {
+    "title": "Utseende",
+    "help": "Farger, kontrast, bevegelse og tekst, slik at du ser og leser best mulig. Hver side i utvidelsen følger disse valgene.",
+    "themeLabel": "Tema",
+    "theme": {
+      "auto": "Følg systemet",
+      "light": "Lyst",
+      "dark": "Mørkt"
+    },
+    "visionLabel": "Fargesyn",
+    "vision": {
+      "standard": "Standard",
+      "red-green": "Rød-grønn fargeblindhet",
+      "blue-yellow": "Blå-gul fargeblindhet",
+      "monochrome": "Ingen farge"
+    },
+    "contrastLabel": "Kontrast",
+    "contrast": {
+      "auto": "Følg systemet",
+      "standard": "Standard",
+      "high": "Høy"
+    },
+    "motionLabel": "Bevegelse",
+    "motion": {
+      "auto": "Følg systemet",
+      "reduce": "Redusert"
+    },
+    "scaleLabel": "Tekststørrelse",
+    "spacingLabel": "Tekstavstand",
+    "spacing": {
+      "default": "Vanlig",
+      "wide": "Bred",
+      "wcag": "Minimum etter WCAG 1.4.12",
+      "widest": "Bredest"
+    },
+    "previewTitle": "Forhåndsvisning",
+    "previewHelp": "Slik ser sidene ut med valgene dine. Hver endring vises her med en gang.",
+    "previewText": "Dette er et eksempelavsnitt, slik at du kan vurdere tekststørrelsen og avstanden mellom bokstaver, ord og linjer.",
+    "previewLink": "En lenke",
+    "previewPrimary": "Hovedhandling",
+    "previewSecondary": "Annen handling",
+    "palette": "Farger",
+    "primary": "Primær",
+    "success": "Vellykket",
+    "warning": "Advarsel",
+    "error": "Feil",
+    "info": "Informasjon",
+    "successText": "Innstillingen ble lagret.",
+    "warningText": "Utvidelsen lastes inn på nytt.",
+    "errorText": "Verdien er utenfor området.",
+    "infoText": "Endringen gjelder med en gang."
+  },
+  "status": {
+    "available": "Tilgjengelig",
+    "busy": "Opptatt",
+    "doNotDisturb": "Ikke forstyrr",
+    "beRightBack": "Straks tilbake",
+    "away": "Borte",
+    "offline": "Frakoblet"
+  },
+  "schedule": {
+    "title": "Timeplan",
+    "help": "Statusen utvidelsen setter i Teams for hver del av dagen. På lørdag og søndag gjelder statusen utenfor arbeidstid hele dagen.",
+    "times": "Tider",
+    "workStart": "Start på dagen",
+    "lunchStart": "Start på lunsjpausen",
+    "lunchEnd": "Slutt på lunsjpausen",
+    "workEnd": "Slutt på dagen",
+    "order": "De fire tidene må følge rekkefølgen i dagen.",
+    "statuses": "Statuser",
+    "duringWork": "Under arbeid",
+    "duringLunch": "Under lunsjpausen",
+    "afterWork": "Utenfor arbeidstid og helg",
+    "afterWorkHelp": "Gjelder før dagen starter, etter at den er slutt, og hele dagen på lørdag og søndag.",
+    "save": "Lagre",
+    "reset": "Tilbakestill til standardverdier",
+    "resetDone": "Standardverdiene er tilbake.",
+    "errorFill": "Fyll ut alle fire tidene.",
+    "errorOrder": "De fire tidene må følge rekkefølgen i dagen: start, lunsjstart, lunsjslutt, slutt."
+  },
+  "popup": {
+    "off": "Automatiseringen er av. Teams blir som det er.",
+    "accessNeeded": "Utvidelsen trenger tillatelsen din for å fungere i Teams (Firefox ber om den i stedet for å gi den ved installasjon).",
+    "grantAccess": "Tillat tilgang til Teams",
+    "accessGranted": "Tilgang gitt: last inn Teams-fanen på nytt.",
+    "paused": "Satt på pause: en endring ble gjort i Teams. Utvidelsen tar over igjen ved neste endring av timeplanen, eller med en gang med knappen under.",
+    "target": "Status for timeplanen",
+    "lastApplied": "Sist satte status",
+    "token": "Teams-sesjon",
+    "captured": "fanget",
+    "notCaptured": "ikke fanget",
+    "resume": "Gjenoppta automatiseringen",
+    "resumeSent": "Gjenopptak sendt.",
+    "noTab": "Ingen Teams-fane er åpen.",
+    "debug": "Feilsøkingsmodus",
+    "configure": "Timeplan og innstillinger"
+  }
+}

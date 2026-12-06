@@ -1,0 +1,142 @@
+{
+  "ext": {
+    "name": "Teams Auto Presence",
+    "description": "Ŝanĝas vian ĉeeston en Microsoft Teams laŭ horaro: laboro, tagmanĝa paŭzo kaj ekster labortempo."
+  },
+  "options": {
+    "title": "Agordoj",
+    "enabled": "Ŝaltita",
+    "enabledHelp": "Malŝaltas la aŭtomatigon sen forigi la etendaĵon. Teams restas kiel ĝi estas.",
+    "language": "Lingvo",
+    "languageAuto": "Sekvi la retumilon",
+    "languageUnreviewed": "Ĉi tiun tradukon ne kontrolis homo, kiu parolas la lingvon. Ĝi povas enhavi erarojn.",
+    "languageReport": "Raporti eraron",
+    "languageEdit": "Korekti en la dosiero",
+    "debug": "Sencimiga protokolo",
+    "debugHelp": "Tenas protokolon pri tio, kion la etendaĵo faras en Teams, montratan en la vido Sencimiga protokolo, kaj skribas pliajn detalojn en la konzolo de la paĝo de Teams. Malŝaltita implicite.",
+    "saved": "Konservita.",
+    "navigation": "Sekcioj de la agordoj",
+    "about": "Pri"
+  },
+  "about": {
+    "text": "Ŝanĝas vian ĉeeston en Microsoft Teams laŭ horaro, por ke via stato sekvu vian tagon. Ĝi legas en la memoro la seancan ĵetonon de Teams por voki la ĉeestan servon de Teams, kaj nenio forlasas vian foliumilon krom tiu voko.",
+    "project": "Projekto",
+    "source": "Fontkodo",
+    "issues": "Raporti problemon",
+    "privacy": "Privateca politiko",
+    "licence": "MIT-licenco",
+    "version": "Versio :version",
+    "website": "Retejo",
+    "support": "Subteni la elsendon",
+    "madeBy": "Farita de Stanislas Poisson (Zairakai)",
+    "profiles": "Trovu min",
+    "footerTitle": "Pri la aŭtoro",
+    "footerText": "Stanislas Poisson, altranga fullstack-programisto, konstruas la ekosistemon Zairakai malkaŝe kaj programas ĝin rekte en Twitch.",
+    "group": "La grupo Zairakai"
+  },
+  "debug": {
+    "title": "Sencimiga protokolo",
+    "record": "Registri la protokolon",
+    "on": "La protokolo estas ŝaltita.",
+    "off": "La protokolo estas malŝaltita. Nenio estas registrata.",
+    "clear": "Vakigi",
+    "empty": "Ankoraŭ nenio protokolita."
+  },
+  "appearance": {
+    "title": "Aspekto",
+    "help": "Koloroj, kontrasto, movo kaj teksto, por vidi kaj legi kiel eble plej bone. Ĉiu paĝo de la etendaĵo sekvas ĉi tiujn elektojn.",
+    "themeLabel": "Etoso",
+    "theme": {
+      "auto": "Sekvi la sistemon",
+      "light": "Hela",
+      "dark": "Malhela"
+    },
+    "visionLabel": "Kolorvido",
+    "vision": {
+      "standard": "Norma",
+      "red-green": "Ruĝ-verda daltonismo",
+      "blue-yellow": "Blu-flava daltonismo",
+      "monochrome": "Sen koloro"
+    },
+    "contrastLabel": "Kontrasto",
+    "contrast": {
+      "auto": "Sekvi la sistemon",
+      "standard": "Norma",
+      "high": "Alta"
+    },
+    "motionLabel": "Movo",
+    "motion": {
+      "auto": "Sekvi la sistemon",
+      "reduce": "Reduktita"
+    },
+    "scaleLabel": "Grandeco de la teksto",
+    "spacingLabel": "Interspaco de la teksto",
+    "spacing": {
+      "default": "Kutima",
+      "wide": "Larĝa",
+      "wcag": "Minimumo de WCAG 1.4.12",
+      "widest": "Plej larĝa"
+    },
+    "previewTitle": "Antaŭrigardo",
+    "previewHelp": "Tiel aspektas la paĝoj kun viaj elektoj. Ĉiu ŝanĝo aperas ĉi tie tuj.",
+    "previewText": "Ĉi tio estas ekzempla alineo, por juĝi la grandecon de la teksto kaj la spacon inter literoj, vortoj kaj linioj.",
+    "previewLink": "Ligilo",
+    "previewPrimary": "Ĉefa ago",
+    "previewSecondary": "Alia ago",
+    "palette": "Koloroj",
+    "primary": "Ĉefa",
+    "success": "Sukceso",
+    "warning": "Averto",
+    "error": "Eraro",
+    "info": "Informo",
+    "successText": "La agordo estis konservita.",
+    "warningText": "La etendaĵo estos reŝargita.",
+    "errorText": "La valoro estas ekster la amplekso.",
+    "infoText": "La ŝanĝo efikas tuj."
+  },
+  "status": {
+    "available": "Disponebla",
+    "busy": "Okupita",
+    "doNotDisturb": "Ne ĝenu",
+    "beRightBack": "Tuj revenos",
+    "away": "For",
+    "offline": "Senrete"
+  },
+  "schedule": {
+    "title": "Horaro",
+    "help": "La stato, kiun la etendaĵo starigas en Teams por ĉiu parto de la tago. Sabate kaj dimanĉe, la stato ekster labortempo validas la tutan tagon.",
+    "times": "Horoj",
+    "workStart": "Komenco de la tago",
+    "lunchStart": "Komenco de la tagmanĝa paŭzo",
+    "lunchEnd": "Fino de la tagmanĝa paŭzo",
+    "workEnd": "Fino de la tago",
+    "order": "La kvar horoj devas sekvi la ordon de la tago.",
+    "statuses": "Statoj",
+    "duringWork": "Dum la laboro",
+    "duringLunch": "Dum la tagmanĝa paŭzo",
+    "afterWork": "Ekster labortempo kaj semajnfino",
+    "afterWorkHelp": "Validas antaŭ la komenco de la tago, post la fino de la tago, kaj la tutan tagon sabate kaj dimanĉe.",
+    "save": "Konservi",
+    "reset": "Restarigi la implicitajn valorojn",
+    "resetDone": "La implicitaj valoroj revenis.",
+    "errorFill": "Plenigu la kvar horojn.",
+    "errorOrder": "La kvar horoj devas sekvi la ordon de la tago: komenco, komenco de tagmanĝo, fino de tagmanĝo, fino."
+  },
+  "popup": {
+    "off": "La aŭtomatigo estas malŝaltita. Teams restas kiel ĝi estas.",
+    "accessNeeded": "La etendaĵo bezonas vian permeson por funkcii en Teams (Firefox petas ĝin anstataŭ doni ĝin dum instalado).",
+    "grantAccess": "Permesi aliron al Teams",
+    "accessGranted": "Aliro donita: reŝargu vian langeton de Teams.",
+    "paused": "Paŭzigita: ŝanĝo estis farita en Teams. La etendaĵo reprenas ĉe la sekva ŝanĝo de la horaro, aŭ tuj per la butono sube.",
+    "target": "Stato de la horaro",
+    "lastApplied": "Laste agordita stato",
+    "token": "Seanco de Teams",
+    "captured": "kaptita",
+    "notCaptured": "nekaptita",
+    "resume": "Daŭrigi la aŭtomatigon",
+    "resumeSent": "Daŭrigo sendita.",
+    "noTab": "Neniu langeto de Teams estas malfermita.",
+    "debug": "Sencimiga reĝimo",
+    "configure": "Horaro kaj agordoj"
+  }
+}

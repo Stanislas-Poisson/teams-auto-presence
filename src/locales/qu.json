@@ -1,0 +1,142 @@
+{
+  "ext": {
+    "name": "Teams Auto Presence",
+    "description": "Teams Microsoft nisqapi kasqaykita tikrachin hatun ruwaypa hina: llank'ay, chawpi p'unchaypi samay, hinaspa llank'ana pachamanta hawa."
+  },
+  "options": {
+    "title": "Ajustekuna",
+    "enabled": "Rikurichisqa",
+    "enabledHelp": "Kikinmanta ruwayta wañuchin yapasqata mana horqospa. Teams imayna kasqanmanta hinalla qhipan.",
+    "language": "Simi",
+    "languageAuto": "Wamaq kamachiq qatiy",
+    "languageUnreviewed": "Kay t'ikrayta mana runa chay simita rimaq qhawarqachu. Pantasqakuna kanman.",
+    "languageReport": "Pantayta willay",
+    "languageEdit": "Willakuypi allichay",
+    "debug": "Pantay maskay willakuna",
+    "debugHelp": "Yapasqa Teams nisqapi ima ruwasqanmanta qillqasqata waqaychan, Pantasqakuna allichay qillqasqa rikuypi qawachisqa, hinaspa astawan willakuykunata Teams p'anqa console nisqapi qillqan. Kikillanmanta wañuchisqa.",
+    "saved": "Waqaychasqa.",
+    "navigation": "Ajustekunaq t'aqankuna",
+    "about": "Kaymanta"
+  },
+  "about": {
+    "text": "Teams Microsoft nisqapi kasqaykita tikrachin hatun ruwaypa hina, imayna kasqayki p'unchayniykita qatinanpaq. Teams tiyay chaskisqa token nisqata yuyaypi ñawinchan Teams kasqay ruwayman waqyanapaq, hinaspa mana imapas lluqsinchu rikuchiykimanta chay waqyasqallamanta.",
+    "project": "Ruway",
+    "source": "Pukyu kamachi",
+    "issues": "Sasachakuyta willay",
+    "privacy": "Sasi willaypa kamachinin",
+    "licence": "MIT lisencia",
+    "version": "Tikra :version",
+    "website": "Web p'anqa",
+    "support": "Stream yanapay",
+    "madeBy": "Stanislas Poisson (Zairakai) rurasqan",
+    "profiles": "Maskhawayway",
+    "footerTitle": "Qillqaqmanta",
+    "footerText": "Stanislas Poisson, fullstack paqarichiq hatun, Zairakai ruwayta kichasqa ruwan, Twitchpitaq kamachinta hinalla qillqan.",
+    "group": "Zairakai huñu"
+  },
+  "debug": {
+    "title": "Pantay maskay willakuna",
+    "record": "Willakuy qillqayta waqaychay",
+    "on": "Qillqasqa kicharisqa.",
+    "off": "Willakuy wañusqa kachkan. Mana imapas qillqasqachu.",
+    "clear": "Pichay",
+    "empty": "Manaraq imapas qillqasqachu."
+  },
+  "appearance": {
+    "title": "Rikch'ay",
+    "help": "Llimp'ikuna, chiqapchay, kuyuy, qillqa ima, allin rikunaykipaq, allin ñawinchanaykipaq. Mayqen p'anqa extensionmanta kay akllaykunata qatin.",
+    "themeLabel": "Tema",
+    "theme": {
+      "auto": "Sistemata qatiy",
+      "light": "Q'ala",
+      "dark": "Yana"
+    },
+    "visionLabel": "Llimp'i rikuy",
+    "vision": {
+      "standard": "Kawsay",
+      "red-green": "Puka-q'omer awqa rikuy",
+      "blue-yellow": "Anqas-q'ello awqa rikuy",
+      "monochrome": "Mana llimp'iyuq"
+    },
+    "contrastLabel": "Chiqapchay",
+    "contrast": {
+      "auto": "Sistemata qatiy",
+      "standard": "Kawsay",
+      "high": "Hatun"
+    },
+    "motionLabel": "Kuyuy",
+    "motion": {
+      "auto": "Sistemata qatiy",
+      "reduce": "Pisiyachisqa"
+    },
+    "scaleLabel": "Qillqa sayay",
+    "spacingLabel": "Qillqa chawpin",
+    "spacing": {
+      "default": "Kawsay",
+      "wide": "Mast'arisqa",
+      "wcag": "WCAG 1.4.12 aswan pisi",
+      "widest": "Aswan mast'arisqa"
+    },
+    "previewTitle": "Ñawpaqta qhaway",
+    "previewHelp": "Kaynata p'anqakuna rikukun akllasqaykiwan. Sapa t'ikray kaypi hinallan rikukun.",
+    "previewText": "Kayqa willakuy ejemplo, qillqa sayayta tupunapaq, hinallataq simi, rimay, siq'i ima chawpinta.",
+    "previewLink": "Hap'ina",
+    "previewPrimary": "Ñawpaq ruway",
+    "previewSecondary": "Huk ruway",
+    "palette": "Llimp'ikuna",
+    "primary": "Ñawpaq",
+    "success": "Atipay",
+    "warning": "Willakuy",
+    "error": "Pantay",
+    "info": "Yachay",
+    "successText": "Ajuste waqaychasqa.",
+    "warningText": "Yapasqa musuqmanta churasqa kanqa.",
+    "errorText": "Chaninqa chiqanmanta lluqsisqa.",
+    "infoText": "Tikray utqayllapi ruwan."
+  },
+  "status": {
+    "available": "Kachkan",
+    "busy": "Llank'asqa",
+    "doNotDisturb": "Ama sasachaychu",
+    "beRightBack": "Utqayllata kutimusaq",
+    "away": "Mana kachkan",
+    "offline": "Mana internetpi"
+  },
+  "schedule": {
+    "title": "Hatun ruway",
+    "help": "Imayna kasqa yapasqa Teams nisqapi churan p'unchaypa sapa t'aqanpaq. Sawatu hinaspa Tuminku p'unchaykunapi, llank'ana pachamanta hawa kasqa tukuy p'unchay ruwan.",
+    "times": "Pachakuna",
+    "workStart": "P'unchaypa qallariynin",
+    "lunchStart": "Chawpi p'unchay samay qallariynin",
+    "lunchEnd": "Chawpi p'unchay samay tukukuynin",
+    "workEnd": "P'unchaypa tukukuynin",
+    "order": "Tawa pachakuna p'unchaypa kamachiyninta qatipanan.",
+    "statuses": "Kasqakuna",
+    "duringWork": "Llank'ay pachapi",
+    "duringLunch": "Chawpi p'unchay samay pachapi",
+    "afterWork": "Llank'ana pachamanta hawa hinaspa semana tukukuy",
+    "afterWorkHelp": "P'unchay qallariyninmanta ñawpaqta, p'unchay tukukuyninmanta qhipata, hinaspa tukuy p'unchay Sawatu hinaspa Tuminku p'unchaykunapi ruwan.",
+    "save": "Waqaychay",
+    "reset": "Ñawpaq chanikunaman kutichiy",
+    "resetDone": "Ñawpaq chanikuna kutimunku.",
+    "errorFill": "Tawa pachakunata tukuy hunt'ay.",
+    "errorOrder": "Tawa pachakuna p'unchaypa kamachiyninta qatipanan: qallariy, chawpi p'unchay qallariy, chawpi p'unchay tukukuy, tukukuy."
+  },
+  "popup": {
+    "off": "Kikinmanta ruway wañuchisqa. Teams imayna kasqanmanta hinalla qhipan.",
+    "accessNeeded": "Yapasqa munasqaykita necesitan Teams nisqapi llank'anapaq (Firefox mañan chayta churanapi qunmanta).",
+    "grantAccess": "Teams ukhuman haykuyta saqiy",
+    "accessGranted": "Haykuy qusqa: Teams pestañaykita musuqmanta apamuy.",
+    "paused": "Samachisqa: Teams nisqapi huk tikray ruwasqa karqan. Yapasqa hatun ruwaypa hamuq tikraynimpi utaq utqayllata uran botón nisqawan musuqmanta hap'inqa.",
+    "target": "Hatun ruwaypa kasqan",
+    "lastApplied": "Qhipaq churasqa kasqa",
+    "token": "Teams tiyay",
+    "captured": "hap'isqa",
+    "notCaptured": "mana hap'isqa",
+    "resume": "Kikinmanta ruwayta puririchiy",
+    "resumeSent": "Puririy kachasqa.",
+    "noTab": "Mana Teams pestaña kicharisqachu.",
+    "debug": "Pantasqakuna allichay kay",
+    "configure": "Hatun ruway hinaspa churaykuna"
+  }
+}

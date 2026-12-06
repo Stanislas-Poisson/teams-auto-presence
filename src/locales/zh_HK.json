@@ -1,0 +1,142 @@
+{
+  "ext": {
+    "name": "Teams: 自動狀態",
+    "description": "依行程切換你的 Microsoft Teams 狀態：工作、午休和非工作時間。"
+  },
+  "options": {
+    "title": "設定",
+    "enabled": "已啟用",
+    "enabledHelp": "關閉自動化但不移除擴充功能。Teams 保持原樣。",
+    "language": "語言",
+    "languageAuto": "跟隨瀏覽器",
+    "languageUnreviewed": "此翻譯尚未經過母語人士審閱，可能存在錯誤。",
+    "languageReport": "回報錯誤",
+    "languageEdit": "在檔案中修正",
+    "debug": "偵錯記錄",
+    "debugHelp": "保留擴充功能在 Teams 中所做操作的記錄，顯示在偵錯記錄檢視中，並在 Teams 頁面的主控台寫入更多詳細資訊。預設為關閉。",
+    "saved": "已儲存。",
+    "navigation": "設定區段",
+    "about": "關於"
+  },
+  "about": {
+    "text": "依行程切換你的 Microsoft Teams 狀態，讓狀態跟隨你的一天。它在記憶體中讀取 Teams 工作階段權杖來呼叫 Teams 的狀態服務，除這次呼叫外，沒有任何內容離開你的瀏覽器。",
+    "project": "專案",
+    "source": "原始碼",
+    "issues": "回報問題",
+    "privacy": "隱私權政策",
+    "licence": "MIT 授權",
+    "version": "版本 :version",
+    "website": "網站",
+    "support": "支持直播",
+    "madeBy": "作者：Stanislas Poisson (Zairakai)",
+    "profiles": "找到我",
+    "footerTitle": "關於作者",
+    "footerText": "資深 fullstack 開發者 Stanislas Poisson 公開建構 Zairakai 生態系統，並在 Twitch 上直播撰寫其程式碼。",
+    "group": "Zairakai 小組"
+  },
+  "debug": {
+    "title": "偵錯記錄",
+    "record": "記錄日誌",
+    "on": "記錄已開啟。",
+    "off": "日誌已關閉。不會記錄任何內容。",
+    "clear": "清除",
+    "empty": "尚未記錄任何內容。"
+  },
+  "appearance": {
+    "title": "外觀",
+    "help": "顏色、對比、動態效果與文字，讓你看得更清楚、讀得更舒適。擴充功能的每個頁面都遵循這些選擇。",
+    "themeLabel": "主題",
+    "theme": {
+      "auto": "跟隨系統",
+      "light": "淺色",
+      "dark": "深色"
+    },
+    "visionLabel": "色彩感知",
+    "vision": {
+      "standard": "標準",
+      "red-green": "紅綠色盲",
+      "blue-yellow": "藍黃色盲",
+      "monochrome": "無色彩"
+    },
+    "contrastLabel": "對比",
+    "contrast": {
+      "auto": "跟隨系統",
+      "standard": "標準",
+      "high": "高"
+    },
+    "motionLabel": "動態效果",
+    "motion": {
+      "auto": "跟隨系統",
+      "reduce": "減弱"
+    },
+    "scaleLabel": "文字大小",
+    "spacingLabel": "文字間距",
+    "spacing": {
+      "default": "預設",
+      "wide": "寬鬆",
+      "wcag": "WCAG 1.4.12 最低值",
+      "widest": "最寬"
+    },
+    "previewTitle": "預覽",
+    "previewHelp": "頁面在你的選擇下就是這樣。每次變更都會立即顯示在這裡。",
+    "previewText": "這是一段範例文字，用來評估文字大小以及字、詞、行之間的間距。",
+    "previewLink": "連結",
+    "previewPrimary": "主要操作",
+    "previewSecondary": "其他操作",
+    "palette": "顏色",
+    "primary": "主色",
+    "success": "成功",
+    "warning": "警告",
+    "error": "錯誤",
+    "info": "資訊",
+    "successText": "設定已儲存。",
+    "warningText": "擴充功能將重新載入。",
+    "errorText": "數值超出範圍。",
+    "infoText": "變更會立即生效。"
+  },
+  "status": {
+    "available": "有空",
+    "busy": "忙碌",
+    "doNotDisturb": "請勿打擾",
+    "beRightBack": "馬上回來",
+    "away": "離開",
+    "offline": "離線"
+  },
+  "schedule": {
+    "title": "行程",
+    "help": "擴充功能在 Teams 中為一天的每個時段設定的狀態。週六和週日，非工作時間狀態全天適用。",
+    "times": "時間",
+    "workStart": "一天開始",
+    "lunchStart": "午休開始",
+    "lunchEnd": "午休結束",
+    "workEnd": "一天結束",
+    "order": "四個時間必須遵循一天的順序。",
+    "statuses": "狀態",
+    "duringWork": "工作期間",
+    "duringLunch": "午休期間",
+    "afterWork": "非工作時間和週末",
+    "afterWorkHelp": "在一天開始前、一天結束後適用，週六和週日全天適用。",
+    "save": "儲存",
+    "reset": "重設為預設值",
+    "resetDone": "已還原預設值。",
+    "errorFill": "請填寫全部四個時間。",
+    "errorOrder": "四個時間必須遵循一天的順序：開始、午休開始、午休結束、結束。"
+  },
+  "popup": {
+    "off": "自動化已關閉。Teams 保持原樣。",
+    "accessNeeded": "擴充功能需要你的許可才能在 Teams 中運作（Firefox 會詢問，而不是在安裝時授予）。",
+    "grantAccess": "允許存取 Teams",
+    "accessGranted": "已授予存取權：請重新載入你的 Teams 分頁。",
+    "paused": "已暫停：在 Teams 中進行了變更。擴充功能將在行程下次變更時，或透過下方按鈕立即重新接管。",
+    "target": "行程狀態",
+    "lastApplied": "上次設定的狀態",
+    "token": "Teams 工作階段",
+    "captured": "已擷取",
+    "notCaptured": "未擷取",
+    "resume": "恢復自動化",
+    "resumeSent": "已傳送恢復。",
+    "noTab": "沒有開啟的 Teams 分頁。",
+    "debug": "偵錯模式",
+    "configure": "行程和設定"
+  }
+}

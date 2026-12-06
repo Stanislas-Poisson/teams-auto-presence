@@ -1,0 +1,142 @@
+{
+  "ext": {
+    "name": "Teams Auto Presence",
+    "description": "Ka whakarerekē i tō noho ki Microsoft Teams i runga i te hōtaka: mahi, okiokinga tina me waho i ngā hāora mahi."
+  },
+  "options": {
+    "title": "Ngā tautuhinga",
+    "enabled": "Kua whakahohea",
+    "enabledHelp": "Ka whakawetohia te mahi aunoa me te kore e tango i te toronga. Ka noho tonu a Teams pērā i tōna āhua.",
+    "language": "Reo",
+    "languageAuto": "Whai i te pūtirotiro",
+    "languageUnreviewed": "Kāore tēnei whakamāoritanga i arotakea e tētahi tangata e kōrero ana i te reo. Tērā pea he hapa kei roto.",
+    "languageReport": "Pūrongo hapa",
+    "languageEdit": "Whakatikaina i te kōnae",
+    "debug": "Pūkete whakatika hapa",
+    "debugHelp": "Ka pupuri i tētahi rekoata o ngā mahi a te toronga i Teams, e whakaaturia ana i te tirohanga Rekoata whakatika hapa, ā, ka tuhi i ētahi atu taipitopito ki te papatohu o te whārangi Teams. Kua whakawetohia i te taunoa.",
+    "saved": "Kua tiakina.",
+    "navigation": "Ngā wāhanga o ngā tautuhinga",
+    "about": "Mō"
+  },
+  "about": {
+    "text": "Ka whakarerekē i tō noho ki Microsoft Teams i runga i te hōtaka, kia whai tō tūnga i tō rā. Ka pānuihia te tohu wātū o Teams i te mahara hei karanga i te ratonga noho a Teams, ā, kāore he mea e wehe i tō kaitirotiro atu i tērā karanga.",
+    "project": "Kaupapa",
+    "source": "Waehere pūtake",
+    "issues": "Pūrongo raru",
+    "privacy": "Kaupapahere matatapu",
+    "licence": "Raihana MIT",
+    "version": "Putanga :version",
+    "website": "Pae tukutuku",
+    "support": "Tautoko i te rere",
+    "madeBy": "Nā Stanislas Poisson (Zairakai) i hanga",
+    "profiles": "Kimihia au",
+    "footerTitle": "Mō te kaituhi",
+    "footerText": "Ko Stanislas Poisson, he kaiwhakawhanake fullstack matua, e hanga ana i te pūnaha Zairakai i te tuwhera, ā, e tuhi waehere ana i a ia i te ora i Twitch.",
+    "group": "Te rōpū Zairakai"
+  },
+  "debug": {
+    "title": "Pūkete whakatika hapa",
+    "record": "Hopukia te rangitaki",
+    "on": "Kua whakaaetia te rekoata.",
+    "off": "Kua whakaweto te rangitaki. Kāore he mea e hopukina.",
+    "clear": "Whakakorea",
+    "empty": "Kāore anō kia tuhia he mea."
+  },
+  "appearance": {
+    "title": "Te āhua",
+    "help": "Ngā tae, te rerekētanga mārama, te neke me ngā kupu, kia kite, kia pānui pai koe. Ka whai ia whārangi o te toronga i ēnei kōwhiringa.",
+    "themeLabel": "Kaupapa",
+    "theme": {
+      "auto": "Whai i te pūnaha",
+      "light": "Marama",
+      "dark": "Pouri"
+    },
+    "visionLabel": "Te kitenga tae",
+    "vision": {
+      "standard": "Pūmau",
+      "red-green": "Matapō tae whero-kākāriki",
+      "blue-yellow": "Matapō tae kikorangi-kōwhai",
+      "monochrome": "Kāore he tae"
+    },
+    "contrastLabel": "Te rerekētanga mārama",
+    "contrast": {
+      "auto": "Whai i te pūnaha",
+      "standard": "Pūmau",
+      "high": "Teitei"
+    },
+    "motionLabel": "Te neke",
+    "motion": {
+      "auto": "Whai i te pūnaha",
+      "reduce": "Kua whakaitihia"
+    },
+    "scaleLabel": "Te rahi o ngā kupu",
+    "spacingLabel": "Te māroke o ngā kupu",
+    "spacing": {
+      "default": "Whaitikanga",
+      "wide": "Whānui",
+      "wcag": "Te iti rawa o WCAG 1.4.12",
+      "widest": "Te whānui rawa"
+    },
+    "previewTitle": "Arokite",
+    "previewHelp": "Koinei te āhua o ngā whārangi ki ō kōwhiringa. Ka puta ia panoni ki konei i taua wā tonu.",
+    "previewText": "He tauira wāhanga tēnei hei ine i te rahi o ngā kupu me te māroke i waenga i ngā reta, ngā kupu me ngā rārangi.",
+    "previewLink": "He hono",
+    "previewPrimary": "Mahi matua",
+    "previewSecondary": "Mahi atu",
+    "palette": "Ngā tae",
+    "primary": "Tuatahi",
+    "success": "Angitu",
+    "warning": "Whakatūpato",
+    "error": "Hapa",
+    "info": "Mōhiohio",
+    "successText": "Kua tiakina te tautuhinga.",
+    "warningText": "Ka uta anō te toronga.",
+    "errorText": "Kei waho te uara i te whānuitanga.",
+    "infoText": "Ka whai mana te panoni i taua wā tonu."
+  },
+  "status": {
+    "available": "E wātea ana",
+    "busy": "E pukumahi ana",
+    "doNotDisturb": "Kaua e whakararuraru",
+    "beRightBack": "Ka hoki mai au aro nui",
+    "away": "Kāore i konei",
+    "offline": "Ahatiko"
+  },
+  "schedule": {
+    "title": "Hōtaka",
+    "help": "Te tūnga ka tautuhia e te toronga ki Teams mō ia wāhanga o te rā. I te Hātarei me te Rātapu, ka whai mana te tūnga o waho i ngā hāora mahi i te rā katoa.",
+    "times": "Ngā wā",
+    "workStart": "Te timatanga o te rā",
+    "lunchStart": "Te timatanga o te okiokinga tina",
+    "lunchEnd": "Te mutunga o te okiokinga tina",
+    "workEnd": "Te mutunga o te rā",
+    "order": "Me whai ngā wā e whā i te raupapa o te rā.",
+    "statuses": "Ngā tūnga",
+    "duringWork": "I te wā mahi",
+    "duringLunch": "I te wā okiokinga tina",
+    "afterWork": "Waho i ngā hāora mahi me te mutunga wiki",
+    "afterWorkHelp": "Ka whai mana i mua i te timatanga o te rā, i muri i te mutunga o te rā, me te rā katoa i te Hātarei me te Rātapu.",
+    "save": "Tiaki",
+    "reset": "Tautuhi anō ki ngā taunoa",
+    "resetDone": "Kua hoki mai ngā taunoa.",
+    "errorFill": "Whakakī i ngā wā e whā katoa.",
+    "errorOrder": "Me whai ngā wā e whā i te raupapa o te rā: timatanga, timatanga tina, mutunga tina, mutunga."
+  },
+  "popup": {
+    "off": "Kua whakawetohia te mahi aunoa. Ka noho tonu a Teams pērā i tōna āhua.",
+    "accessNeeded": "Me whai whakaaetanga koe mō te toronga kia mahi ai i Teams (ka tonoa e Firefox, kaua e hoatu i te wā tāutanga).",
+    "grantAccess": "Whakaaetia te whakauru ki Teams",
+    "accessGranted": "Kua hoatu te whakauru: uta anō i tō ripa Teams.",
+    "paused": "Kua whakatārewahia: i whakarerekētia tētahi mea i Teams. Ka tango anō te toronga i te panoni e whai ake nei o te hōtaka, i taua wā tonu rānei mā te pātene i raro.",
+    "target": "Te tūnga o te hōtaka",
+    "lastApplied": "Te tūnga whakamutunga i tautuhia",
+    "token": "Wātū Teams",
+    "captured": "kua mau",
+    "notCaptured": "kāore i mau",
+    "resume": "Haere tonu te mahi aunoa",
+    "resumeSent": "Kua tukua te haere tonu.",
+    "noTab": "Kāore he ripa Teams e tuwhera ana.",
+    "debug": "Aratau whakatika hapa",
+    "configure": "Hōtaka me ngā tautuhinga"
+  }
+}

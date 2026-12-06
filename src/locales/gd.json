@@ -1,0 +1,142 @@
+{
+  "ext": {
+    "name": "Teams: làthaireachd fèin-obrachail",
+    "description": "Atharraichidh e do làthaireachd ann am Microsoft Teams a rèir clàr-ama: obair, sgaoileadh na dinneir agus taobh a-muigh uairean obrach."
+  },
+  "options": {
+    "title": "Roghainnean",
+    "enabled": "Air a chur an gnìomh",
+    "enabledHelp": "Cuiridh e fèin-obrachadh dheth gun an leudachan a thoirt air falbh. Fanaidh Teams mar a tha e.",
+    "language": "Cànan",
+    "languageAuto": "Lean am brabhsair",
+    "languageUnreviewed": "Cha do rinn neach a bhruidhneas a' chànan sgrùdadh air an eadar-theangachadh seo. Dh'fhaodadh mearachdan a bhith ann.",
+    "languageReport": "Dèan aithris air mearachd",
+    "languageEdit": "Ceartaich sa chraoladh e",
+    "debug": "Loga dì-bhugachaidh",
+    "debugHelp": "Cùlaidh e loga dhen a bhios an leudachan a' dèanamh ann an Teams, air a shealltainn san t-sealladh Loga dì-bhugachaidh, agus sgrìobhaidh e barrachd mion-fhiosrachaidh ann an consoil duilleag Teams. Dheth a ghnàth.",
+    "saved": "Air a shàbhaladh.",
+    "navigation": "Earrannan nan roghainnean",
+    "about": "Mu dheidhinn"
+  },
+  "about": {
+    "text": "Atharraichidh e do làthaireachd ann am Microsoft Teams a rèir clàr-ama, gus am bi do chor a' leantainn do latha. Leughaidh e tòcan seisean Teams sa chuimhne gus seirbheis làthaireachd Teams a ghairm, agus chan fhàg dad am brabhsair agad ach an gairm sin.",
+    "project": "Pròiseact",
+    "source": "Còd tùis",
+    "issues": "Dèan aithris air duilgheadas",
+    "privacy": "Poileasaidh prìobhaideachd",
+    "licence": "Cead-cleachdaidh MIT",
+    "version": "Tionndadh :version",
+    "website": "Làrach-lìn",
+    "support": "Cuir taic ris an t-sruth",
+    "madeBy": "Air a dhèanamh le Stanislas Poisson (Zairakai)",
+    "profiles": "Lorg mi",
+    "footerTitle": "Mun ùghdar",
+    "footerText": "Tha Stanislas Poisson, leasaiche fullstack àrd-ìre, a' togail eag-shiostam Zairakai gu fosgailte agus a' sgrìobhadh a chòd beò air Twitch.",
+    "group": "Buidheann Zairakai"
+  },
+  "debug": {
+    "title": "Loga dì-bhugachaidh",
+    "record": "Clàraich an loga",
+    "on": "Tha an loga air.",
+    "off": "Tha an loga dheth. Cha tèid dad a chlàradh.",
+    "clear": "Falamhaich",
+    "empty": "Chan eil dad air a chlàradh fhathast."
+  },
+  "appearance": {
+    "title": "Coltas",
+    "help": "Dathan, iomsgaradh, gluasad agus teacsa, airson 's gum faic is leugh thu as fheàrr. Bidh gach duilleag den leudachan a' leantainn nan roghainnean seo.",
+    "themeLabel": "Ùrlar",
+    "theme": {
+      "auto": "Lean an siostam",
+      "light": "Aotrom",
+      "dark": "Dorcha"
+    },
+    "visionLabel": "Lèirsinn dhathan",
+    "vision": {
+      "standard": "Àbhaisteach",
+      "red-green": "Dall-dhathan dearg-uaine",
+      "blue-yellow": "Dall-dhathan gorm-buidhe",
+      "monochrome": "Gun dath"
+    },
+    "contrastLabel": "Iomsgaradh",
+    "contrast": {
+      "auto": "Lean an siostam",
+      "standard": "Àbhaisteach",
+      "high": "Àrd"
+    },
+    "motionLabel": "Gluasad",
+    "motion": {
+      "auto": "Lean an siostam",
+      "reduce": "Lùghdaichte"
+    },
+    "scaleLabel": "Meud an teacsa",
+    "spacingLabel": "Beàrn teacsa",
+    "spacing": {
+      "default": "Àbhaisteach",
+      "wide": "Farsaing",
+      "wcag": "As ìsle WCAG 1.4.12",
+      "widest": "As farsainge"
+    },
+    "previewTitle": "Ro-shealladh",
+    "previewHelp": "Seo mar a tha na duilleagan a' coimhead leis na roghainnean agad. Chithear gach atharrachadh an seo sa bhad.",
+    "previewText": "Seo paragraf eisimpleir, airson meud an teacsa agus am beàrn eadar litrichean, faclan agus loidhnichean a mheasadh.",
+    "previewLink": "Ceangal",
+    "previewPrimary": "Prìomh ghnìomh",
+    "previewSecondary": "Gnìomh eile",
+    "palette": "Dathan",
+    "primary": "Prìomh",
+    "success": "Soirbheachadh",
+    "warning": "Rabhadh",
+    "error": "Mearachd",
+    "info": "Fiosrachadh",
+    "successText": "Chaidh an roghainn a shàbhaladh.",
+    "warningText": "Thèid an leudachan ath-luchdadh.",
+    "errorText": "Tha an luach taobh a-muigh na raon.",
+    "infoText": "Bidh an t-atharrachadh an sàs sa bhad."
+  },
+  "status": {
+    "available": "Ri làimh",
+    "busy": "Trang",
+    "doNotDisturb": "Na cuir dragh orm",
+    "beRightBack": "Bidh mi air ais a dh'aithghearr",
+    "away": "Air falbh",
+    "offline": "As loidhne"
+  },
+  "schedule": {
+    "title": "Clàr-ama",
+    "help": "An cor a shuidhicheas an leudachan ann an Teams airson gach pàirt dhen latha. Disathairne is Didòmhnaich, bidh an cor taobh a-muigh uairean obrach an sàs fad an latha.",
+    "times": "Amannan",
+    "workStart": "Toiseach an latha",
+    "lunchStart": "Toiseach sgaoileadh na dinneir",
+    "lunchEnd": "Deireadh sgaoileadh na dinneir",
+    "workEnd": "Deireadh an latha",
+    "order": "Feumaidh na ceithir amannan òrdugh an latha a leantainn.",
+    "statuses": "Cor",
+    "duringWork": "Rè na h-obrach",
+    "duringLunch": "Rè sgaoileadh na dinneir",
+    "afterWork": "Taobh a-muigh uairean obrach agus deireadh-seachdain",
+    "afterWorkHelp": "Bidh e an sàs ro thoiseach an latha, às dèidh deireadh an latha, agus fad an latha Disathairne is Didòmhnaich.",
+    "save": "Sàbhail",
+    "reset": "Ath-shuidhich dha na bun-roghainnean",
+    "resetDone": "Tha na bun-luachan air tilleadh.",
+    "errorFill": "Lìon na ceithir amannan uile.",
+    "errorOrder": "Feumaidh na ceithir amannan òrdugh an latha a leantainn: toiseach, toiseach na dinneir, deireadh na dinneir, deireadh."
+  },
+  "popup": {
+    "off": "Tha am fèin-obrachadh dheth. Fanaidh Teams mar a tha e.",
+    "accessNeeded": "Feumaidh an leudachan do chead gus obrachadh ann an Teams (bidh Firefox ga iarraidh an àite a thoirt seachad aig àm an stàlaidh).",
+    "grantAccess": "Leig inntrigeadh gu Teams",
+    "accessGranted": "Chaidh inntrigeadh a thoirt seachad: ath-luchdaich an taba Teams agad.",
+    "paused": "Air a chuir ann an stad: chaidh atharrachadh a dhèanamh ann an Teams. Gabhaidh an leudachan thairis a-rithist aig an ath atharrachadh dhen chlàr-ama, no sa bhad leis a' phutan gu h-ìosal.",
+    "target": "Cor a' chlàir-ama",
+    "lastApplied": "An cor mu dheireadh a chaidh a shuidheachadh",
+    "token": "Seisean Teams",
+    "captured": "air a ghlacadh",
+    "notCaptured": "gun a ghlacadh",
+    "resume": "Lean air adhart leis an fhèin-obrachadh",
+    "resumeSent": "Chaidh an leantainn air adhart a chur.",
+    "noTab": "Chan eil taba Teams fosgailte.",
+    "debug": "Modh dì-bhugachaidh",
+    "configure": "Clàr-ama agus roghainnean"
+  }
+}

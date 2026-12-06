@@ -1,0 +1,142 @@
+{
+  "ext": {
+    "name": "Teams Auto Presence",
+    "description": "Ɛsesa wo ahɔhoɔ wɔ Microsoft Teams so sɛnea nhyehyɛe no te: adwuma, awia ahome ne adwuma bere akyi."
+  },
+  "options": {
+    "title": "Nhyehyɛe",
+    "enabled": "Wɔasɔ so",
+    "enabledHelp": "Ɛtotɔ automatik no mu a ɛnyi mfoniniyɛ no. Teams da so te sɛnea ɛte.",
+    "language": "Kasa",
+    "languageAuto": "Di brɔfo-nhwehwɛfoɔ no akyi",
+    "languageUnreviewed": "Obi a ɔka kasa no nhwehwɛɛ nkyerɛase yi. Ebia ɛwɔ mfomso.",
+    "languageReport": "Bɔ mfomso ho amanneɛ",
+    "languageEdit": "Yɛ no pɛ wɔ fael no mu",
+    "debug": "Mfomso nhwehwɛmu nkrataa",
+    "debugHelp": "Ɛkora nea mfoniniyɛ no yɛ wɔ Teams mu no ho nkrataa, a wɔkyerɛ wɔ Nsɛm a wɔhwehwɛ mfomso mu no nhwɛ mu, na ɛkyerɛw nsɛm pii wɔ Teams kratafa no console so. Wɔato mu wɔ ntease mu.",
+    "saved": "Wɔakora so.",
+    "navigation": "Nhyehyɛe no mu nkyekyɛmu",
+    "about": "Ɛfa ho"
+  },
+  "about": {
+    "text": "Ɛsesa wo ahɔhoɔ wɔ Microsoft Teams so sɛnea nhyehyɛe no te, na wo tebea di wo da no akyi. Ɛkenkan Teams nhyiam token wɔ nkae mu de frɛ Teams ahɔhoɔ adwuma, na biribiara mfi wo browser no mu gye saa frɛ no.",
+    "project": "Adwuma",
+    "source": "Sɔhwɛ kodie",
+    "issues": "Bɔ ɔhaw ho amanneɛ",
+    "privacy": "Kokoamsɛm nhyehyɛe",
+    "licence": "MIT kwan",
+    "version": "Nsɛmfua :version",
+    "website": "Ɔbosome",
+    "support": "Boa stream no",
+    "madeBy": "Stanislas Poisson (Zairakai) na ɔyɛeɛ",
+    "profiles": "Hwehwɛ me",
+    "footerTitle": "Ɛfa kyerɛwfoɔ no ho",
+    "footerText": "Stanislas Poisson, fullstack dwumadifoɔ panin, si Zairakai nhyehyɛe no wɔ akyi na ɔkyerɛw ne kodie no tẽẽ wɔ Twitch so.",
+    "group": "Zairakai kuw"
+  },
+  "debug": {
+    "title": "Mfomso nhwehwɛmu nkrataa",
+    "record": "Kyerɛw nsɛm no wɔ nwoma mu",
+    "on": "Nkrataa no wɔ so.",
+    "off": "Nwoma no mu nni biribi. Wɔnkyerɛw hwee.",
+    "clear": "Pepa",
+    "empty": "Ɛnyɛ biribiara na wɔakyerɛw so."
+  },
+  "appearance": {
+    "title": "Anim",
+    "help": "Ahosu, nsonsonoeɛ, nsɛso ne nsɛm, sɛ wobɛhunu na woakenkan yiye. Ɔfa biara a ɛwɔ ɔkɔmɔhyɛ no mu di nsɔano yi akyi.",
+    "themeLabel": "Nsɛm",
+    "theme": {
+      "auto": "Di nhyehyɛeɛ no akyi",
+      "light": "Hann",
+      "dark": "Esum"
+    },
+    "visionLabel": "Ahosu hunu",
+    "vision": {
+      "standard": "Pa",
+      "red-green": "Ahosu kɔkɔɔ-ahabammono ɛho tumi",
+      "blue-yellow": "Ahosu bruu-akokɔsradeɛ ɛho tumi",
+      "monochrome": "Ahosu biara nni hɔ"
+    },
+    "contrastLabel": "Nsonsonoeɛ",
+    "contrast": {
+      "auto": "Di nhyehyɛeɛ no akyi",
+      "standard": "Pa",
+      "high": "Soro"
+    },
+    "motionLabel": "Nsɛso",
+    "motion": {
+      "auto": "Di nhyehyɛeɛ no akyi",
+      "reduce": "Wɔatew so"
+    },
+    "scaleLabel": "Nsɛm no kɛseɛ",
+    "spacingLabel": "Nsɛm no mu ntam",
+    "spacing": {
+      "default": "Daa",
+      "wide": "Trɛw",
+      "wcag": "WCAG 1.4.12 ɛ ketewa paa",
+      "widest": "Tɔtrɔtɔ paa"
+    },
+    "previewTitle": "Hwɛ kane",
+    "previewHelp": "Saa na nkrataa no te wɔ wo nhyɛsoɔ ho. Nsakraeɛ biara fi ha ntɛm ara.",
+    "previewText": "Eyi yɛ nkyekyɛmu nhwɛsoɔ, sɛ wobɛtumi atwe nsɛm no kɛseɛ ne mmeranteɛ a ɛda nkyerɛwee, nsɛmfua ne nsensanee ntam.",
+    "previewLink": "Nkitahodie",
+    "previewPrimary": "Dwumadie titiriw",
+    "previewSecondary": "Dwumadie foforɔ",
+    "palette": "Ahosu",
+    "primary": "Titiriw",
+    "success": "Nkonimdie",
+    "warning": "Kɔkɔbɔ",
+    "error": "Mfomso",
+    "info": "Nsɛm",
+    "successText": "Wɔakora nhyehyɛe no so.",
+    "warningText": "Wɔbɛsan de mfoniniyɛ no aba.",
+    "errorText": "Boɔ no wɔ nsɛnkyerɛ no akyi.",
+    "infoText": "Nsakrae no yɛ adwuma ntɛm."
+  },
+  "status": {
+    "available": "Ɛwɔ hɔ",
+    "busy": "Ɔbusy",
+    "doNotDisturb": "Mmɔ me ho",
+    "beRightBack": "Merebɛsan abɛba nkyɛe",
+    "away": "Ɔwɔ akyiri",
+    "offline": "Ɛnni intanɛt so"
+  },
+  "schedule": {
+    "title": "Nhyehyɛe",
+    "help": "Tebea a mfoniniyɛ no si wɔ Teams so ma da no fã biara. Memeneda ne Kwasida, tebea a ɛwɔ adwuma bere akyi no yɛ adwuma da mũ.",
+    "times": "Bere",
+    "workStart": "Da no ahyɛaseɛ",
+    "lunchStart": "Awia ahome ahyɛaseɛ",
+    "lunchEnd": "Awia ahome awiei",
+    "workEnd": "Da no awiei",
+    "order": "Bere anan no ɛsɛ sɛ wodi da no nhyehyɛe akyi.",
+    "statuses": "Tebea",
+    "duringWork": "Wɔ adwuma mu",
+    "duringLunch": "Wɔ awia ahome mu",
+    "afterWork": "Adwuma bere akyi ne nnawɔtwe awiei",
+    "afterWorkHelp": "Ɛyɛ adwuma ansa na da no ahyɛ ase, bere a da no awie akyi, ne da mũ Memeneda ne Kwasida.",
+    "save": "Kora",
+    "reset": "San fa nea wɔaka ho",
+    "resetDone": "Nea wɔaka ho no asan aba.",
+    "errorFill": "Hyɛ bere anan no nyinaa.",
+    "errorOrder": "Bere anan no ɛsɛ sɛ wodi da no nhyehyɛe akyi: ahyɛaseɛ, awia ahyɛaseɛ, awia awiei, awiei."
+  },
+  "popup": {
+    "off": "Automatik no wɔato mu. Teams da so te sɛnea ɛte.",
+    "accessNeeded": "Mfoniniyɛ no hia wo ho ho kwan na ayɛ adwuma wɔ Teams (Firefox bisa no sen sɛ ɛde bɛma bere a wɔrehyehyɛ).",
+    "grantAccess": "Ma kwan ma wɔnkɔ Teams mu",
+    "accessGranted": "Wɔde kwan ama: san ma wo Teams tab no mmra.",
+    "paused": "Wɔagyae no: wɔasakra biribi wɔ Teams mu. Mfoniniyɛ no bɛsan akɔfa no wɔ nhyehyɛe no nsakrae a ɛdi hɔ no mu, anaa ntɛm ara denam ɔbotan a ɛwɔ ase no so.",
+    "target": "Nhyehyɛe no tebea",
+    "lastApplied": "Tebea a wɔde sii nea etwa to",
+    "token": "Teams nhyiam",
+    "captured": "wɔakye",
+    "notCaptured": "wɔankye",
+    "resume": "Kɔ so ma automatik no",
+    "resumeSent": "Wɔde kɔ so no ahyɛ.",
+    "noTab": "Teams tab biara nni hɔ a wɔabue.",
+    "debug": "Mfomso hwehwɛ kwan",
+    "configure": "Nhyehyɛe ne nhyehyɛe"
+  }
+}

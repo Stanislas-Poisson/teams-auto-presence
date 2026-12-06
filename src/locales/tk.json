@@ -1,0 +1,142 @@
+{
+  "ext": {
+    "name": "Teams Auto Presence",
+    "description": "Microsoft Teams-daky barlygyňyzy tertip boýunça üýtgedýär: iş, günortanlyk arakesmesi we iş wagtyndan daşary."
+  },
+  "options": {
+    "title": "Sazlamalar",
+    "enabled": "Işjeň",
+    "enabledHelp": "Giňeltmäni aýyrman awtomatlaşdyrmany öçürýär. Teams öňküsi ýaly galýar.",
+    "language": "Dil",
+    "languageAuto": "Brauzeri yzarla",
+    "languageUnreviewed": "Bu terjimäni şol dilde gürleýän adam barlamady. Ýalňyşlyklar bolup biler.",
+    "languageReport": "Ýalňyşlyk barada habar ber",
+    "languageEdit": "Faýlda düzet",
+    "debug": "Ýalňyşlyk düzediş žurnaly",
+    "debugHelp": "Giňeltmäniň Teams-de edýän zatlarynyň žurnalyny saklaýar, Näsazlyk žurnaly görnüşinde görkezýär we Teams sahypasynyň konsolyna has köp jikme-jiklik ýazýar. Adaty ýagdaýda öçürilen.",
+    "saved": "Ýazdyryldy.",
+    "navigation": "Sazlamalaryň bölümleri",
+    "about": "Barada"
+  },
+  "about": {
+    "text": "Microsoft Teams-daky barlygyňyzy tertip boýunça üýtgedýär, şeýdip ýagdaýyňyz gününizi yzarlaýar. Teams-iň sessiýa belgisini ýadyňda okap, Teams-iň barlyk hyzmatyny çagyrýar we şol çagyryşdan başga zat brauzeriňizden çykmaýar.",
+    "project": "Taslama",
+    "source": "Çeşme kody",
+    "issues": "Mesele barada habar ber",
+    "privacy": "Gizlinlik syýasaty",
+    "licence": "MIT ygtyýarnamasy",
+    "version": "Wersiýa :version",
+    "website": "Web sahypa",
+    "support": "Ýaýlymy goldaň",
+    "madeBy": "Awtory: Stanislas Poisson (Zairakai)",
+    "profiles": "Meni tapyň",
+    "footerTitle": "Awtor barada",
+    "footerText": "Uly fullstack işläp düzüji Stanislas Poisson Zairakai ekulgamyny açyk gurýar we Twitch-de göni kodlaýar.",
+    "group": "Zairakai topary"
+  },
+  "debug": {
+    "title": "Ýalňyşlyk düzediş žurnaly",
+    "record": "Žurnaly ýazga al",
+    "on": "Žurnal açyk.",
+    "off": "Žurnal öçürilen. Hiç zat ýazylmaýar.",
+    "clear": "Arassala",
+    "empty": "Heniz hiç zat ýazylmady."
+  },
+  "appearance": {
+    "title": "Görnüş",
+    "help": "Reňkler, kontrast, hereket we tekst, iň gowy görmek we okamak üçin. Giňeltmäniň her sahypasy bu saýlawlara eýerýär.",
+    "themeLabel": "Tema",
+    "theme": {
+      "auto": "Ulgamy yzarla",
+      "light": "Açyk",
+      "dark": "Gara"
+    },
+    "visionLabel": "Reňk görüşi",
+    "vision": {
+      "standard": "Standart",
+      "red-green": "Gyzyl-ýaşyl reňk körlügi",
+      "blue-yellow": "Gök-sary reňk körlügi",
+      "monochrome": "Reňksiz"
+    },
+    "contrastLabel": "Kontrast",
+    "contrast": {
+      "auto": "Ulgamy yzarla",
+      "standard": "Standart",
+      "high": "Ýokary"
+    },
+    "motionLabel": "Hereket",
+    "motion": {
+      "auto": "Ulgamy yzarla",
+      "reduce": "Azaldylan"
+    },
+    "scaleLabel": "Tekstiň ölçegi",
+    "spacingLabel": "Tekst aralygy",
+    "spacing": {
+      "default": "Adaty",
+      "wide": "Giň",
+      "wcag": "WCAG 1.4.12 iň pes derejesi",
+      "widest": "Iň giň"
+    },
+    "previewTitle": "Öňünden görmek",
+    "previewHelp": "Sahypalar saýlawlaryňyz bilen şeýle görünýär. Her üýtgeşme şu ýerde derrew görünýär.",
+    "previewText": "Bu tekstiň ölçegini we harplaryň, sözleriň hem-de setirleriň arasyndaky aralygy bahalandyrmak üçin mysal abzas.",
+    "previewLink": "Salgy",
+    "previewPrimary": "Esasy amal",
+    "previewSecondary": "Başga amal",
+    "palette": "Reňkler",
+    "primary": "Esasy",
+    "success": "Üstünlik",
+    "warning": "Duýduryş",
+    "error": "Ýalňyşlyk",
+    "info": "Maglumat",
+    "successText": "Sazlama ýazdyryldy.",
+    "warningText": "Giňeltme täzeden ýüklener.",
+    "errorText": "Baha aralykdan daşarda.",
+    "infoText": "Üýtgeşme derrew ulanylýar."
+  },
+  "status": {
+    "available": "Elýeterli",
+    "busy": "Meşgul",
+    "doNotDisturb": "Biynjalyk etme",
+    "beRightBack": "Basym gaýdyp geljek",
+    "away": "Daşda",
+    "offline": "Awtonom"
+  },
+  "schedule": {
+    "title": "Tertip",
+    "help": "Giňeltmäniň Teams-de günüň her bölegi üçin goýýan ýagdaýy. Şenbe we ýekşenbe günleri iş wagtyndan daşary ýagdaý bütin gün güýçde bolýar.",
+    "times": "Wagtlar",
+    "workStart": "Günüň başy",
+    "lunchStart": "Günortanlyk arakesmesiniň başy",
+    "lunchEnd": "Günortanlyk arakesmesiniň ahyry",
+    "workEnd": "Günüň ahyry",
+    "order": "Dört wagt günüň yzygiderliligine eýermeli.",
+    "statuses": "Ýagdaýlar",
+    "duringWork": "Iş wagtynda",
+    "duringLunch": "Günortanlyk arakesmesinde",
+    "afterWork": "Iş wagtyndan daşary we dynç güni",
+    "afterWorkHelp": "Günüň başyndan öň, günüň ahyryndan soň we şenbe-ýekşenbe günleri bütin gün ulanylýar.",
+    "save": "Ýatda sakla",
+    "reset": "Adaty bahalara gaýtar",
+    "resetDone": "Adaty bahalar gaýdyp geldi.",
+    "errorFill": "Dört wagtyň hemmesini dolduryň.",
+    "errorOrder": "Dört wagt günüň yzygiderliligine eýermeli: baş, günortanlygyň başy, günortanlygyň ahyry, ahyr."
+  },
+  "popup": {
+    "off": "Awtomatlaşdyrma öçürilen. Teams öňküsi ýaly galýar.",
+    "accessNeeded": "Giňeltmäniň Teams-de işlemegi üçin ygtyýaryňyz gerek (Firefox ony gurnama wagtynda bermegiň ýerine soraýar).",
+    "grantAccess": "Teams-e girmäge rugsat ber",
+    "accessGranted": "Girmäge rugsat berildi: Teams goýmaňyzy täzeden ýükläň.",
+    "paused": "Duruzyldy: Teams-de üýtgeşme edildi. Giňeltme tertibiň indiki üýtgemeginde ýa-da aşakdaky düwme bilen derrew ýene eýeleýär.",
+    "target": "Tertibiň ýagdaýy",
+    "lastApplied": "Soňky goýlan ýagdaý",
+    "token": "Teams sessiýasy",
+    "captured": "tutuldy",
+    "notCaptured": "tutulmady",
+    "resume": "Awtomatlaşdyrmany dowam et",
+    "resumeSent": "Dowam etmek iberildi.",
+    "noTab": "Hiç bir Teams goýmasy açyk däl.",
+    "debug": "Näsazlyk tertibi",
+    "configure": "Tertip we sazlamalar"
+  }
+}

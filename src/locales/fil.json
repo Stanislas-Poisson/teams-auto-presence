@@ -1,0 +1,142 @@
+{
+  "ext": {
+    "name": "Teams Auto Presence",
+    "description": "Binabago ang iyong presensya sa Microsoft Teams ayon sa iskedyul: trabaho, lunch break, at labas ng oras ng trabaho."
+  },
+  "options": {
+    "title": "Mga setting",
+    "enabled": "Naka-on",
+    "enabledHelp": "Pinapatay ang automation nang hindi inaalis ang extension. Mananatili ang Teams kung ano ito.",
+    "language": "Wika",
+    "languageAuto": "Sundin ang browser",
+    "languageUnreviewed": "Hindi pa nasusuri ng taong nagsasalita ng wika ang pagsasaling ito. Maaaring may mga pagkakamali.",
+    "languageReport": "Mag-ulat ng pagkakamali",
+    "languageEdit": "Itama sa file",
+    "debug": "Log ng debug",
+    "debugHelp": "Nagtatago ng log ng ginagawa ng extension sa Teams, ipinapakita sa view na Debug log, at nagsusulat ng mas maraming detalye sa console ng pahina ng Teams. Naka-off bilang default.",
+    "saved": "Na-save.",
+    "navigation": "Mga seksyon ng mga setting",
+    "about": "Tungkol"
+  },
+  "about": {
+    "text": "Binabago ang iyong presensya sa Microsoft Teams ayon sa iskedyul, para sundan ng iyong status ang iyong araw. Binabasa nito sa memorya ang session token ng Teams para tawagin ang presence service ng Teams, at walang lumalabas sa iyong browser maliban sa tawag na iyon.",
+    "project": "Proyekto",
+    "source": "Source code",
+    "issues": "Mag-ulat ng problema",
+    "privacy": "Patakaran sa privacy",
+    "licence": "Lisensya ng MIT",
+    "version": "Bersyon :version",
+    "website": "Website",
+    "support": "Suportahan ang stream",
+    "madeBy": "Ginawa ni Stanislas Poisson (Zairakai)",
+    "profiles": "Hanapin ako",
+    "footerTitle": "Tungkol sa may-akda",
+    "footerText": "Si Stanislas Poisson, senior fullstack developer, ay hayagang binubuo ang ecosystem ng Zairakai at live niya itong ini-code sa Twitch.",
+    "group": "Ang grupong Zairakai"
+  },
+  "debug": {
+    "title": "Log ng debug",
+    "record": "I-record ang log",
+    "on": "Naka-on ang log.",
+    "off": "Naka-off ang log. Walang nire-record.",
+    "clear": "Burahin",
+    "empty": "Wala pang nai-log."
+  },
+  "appearance": {
+    "title": "Hitsura",
+    "help": "Mga kulay, contrast, galaw, at teksto, para makakita at makabasa nang pinakamahusay. Sinusunod ng bawat pahina ng extension ang mga pagpiling ito.",
+    "themeLabel": "Tema",
+    "theme": {
+      "auto": "Sundin ang system",
+      "light": "Maliwanag",
+      "dark": "Madilim"
+    },
+    "visionLabel": "Paningin ng kulay",
+    "vision": {
+      "standard": "Karaniwan",
+      "red-green": "Pula-berdeng pagkabulag sa kulay",
+      "blue-yellow": "Asul-dilaw na pagkabulag sa kulay",
+      "monochrome": "Walang kulay"
+    },
+    "contrastLabel": "Contrast",
+    "contrast": {
+      "auto": "Sundin ang system",
+      "standard": "Karaniwan",
+      "high": "Mataas"
+    },
+    "motionLabel": "Galaw",
+    "motion": {
+      "auto": "Sundin ang system",
+      "reduce": "Binawasan"
+    },
+    "scaleLabel": "Laki ng teksto",
+    "spacingLabel": "Espasyo ng teksto",
+    "spacing": {
+      "default": "Karaniwan",
+      "wide": "Malapad",
+      "wcag": "Minimum ng WCAG 1.4.12",
+      "widest": "Pinakamalapad"
+    },
+    "previewTitle": "Preview",
+    "previewHelp": "Ganito ang hitsura ng mga pahina sa mga pinili mo. Lumalabas dito agad ang bawat pagbabago.",
+    "previewText": "Ito ay halimbawang talata para masukat ang laki ng teksto at ang espasyo sa pagitan ng mga titik, salita, at linya.",
+    "previewLink": "Isang link",
+    "previewPrimary": "Pangunahing aksyon",
+    "previewSecondary": "Ibang aksyon",
+    "palette": "Mga kulay",
+    "primary": "Pangunahin",
+    "success": "Tagumpay",
+    "warning": "Babala",
+    "error": "Error",
+    "info": "Impormasyon",
+    "successText": "Na-save ang setting.",
+    "warningText": "Ire-reload ang extension.",
+    "errorText": "Wala sa saklaw ang halaga.",
+    "infoText": "Agad na ipinapatupad ang pagbabago."
+  },
+  "status": {
+    "available": "Available",
+    "busy": "Abala",
+    "doNotDisturb": "Huwag istorbohin",
+    "beRightBack": "Babalik agad",
+    "away": "Wala",
+    "offline": "Offline"
+  },
+  "schedule": {
+    "title": "Iskedyul",
+    "help": "Ang status na itinatakda ng extension sa Teams para sa bawat bahagi ng araw. Tuwing Sabado at Linggo, ang status na labas ng oras ng trabaho ay umiiral buong araw.",
+    "times": "Mga oras",
+    "workStart": "Simula ng araw",
+    "lunchStart": "Simula ng lunch break",
+    "lunchEnd": "Katapusan ng lunch break",
+    "workEnd": "Katapusan ng araw",
+    "order": "Dapat sundin ng apat na oras ang pagkakasunod-sunod ng araw.",
+    "statuses": "Mga status",
+    "duringWork": "Habang nagtatrabaho",
+    "duringLunch": "Habang lunch break",
+    "afterWork": "Labas ng oras ng trabaho at weekend",
+    "afterWorkHelp": "Ipinapatupad bago magsimula ang araw, pagkatapos ng katapusan ng araw, at buong araw tuwing Sabado at Linggo.",
+    "save": "I-save",
+    "reset": "I-reset sa mga default",
+    "resetDone": "Bumalik na ang mga default.",
+    "errorFill": "Punan ang apat na oras.",
+    "errorOrder": "Dapat sundin ng apat na oras ang pagkakasunod-sunod ng araw: simula, simula ng lunch, katapusan ng lunch, katapusan."
+  },
+  "popup": {
+    "off": "Naka-off ang automation. Mananatili ang Teams kung ano ito.",
+    "accessNeeded": "Kailangan ng extension ang iyong pahintulot para gumana sa Teams (hinihingi ito ng Firefox sa halip na ibigay sa pag-install).",
+    "grantAccess": "Payagan ang access sa Teams",
+    "accessGranted": "Naibigay ang access: i-reload ang iyong tab ng Teams.",
+    "paused": "Naka-pause: may pagbabagong ginawa sa Teams. Babalik ang extension sa susunod na pagbabago ng iskedyul, o agad gamit ang button sa ibaba.",
+    "target": "Status ng iskedyul",
+    "lastApplied": "Huling status na itinakda",
+    "token": "Session ng Teams",
+    "captured": "nakuha",
+    "notCaptured": "hindi nakuha",
+    "resume": "Ituloy ang automation",
+    "resumeSent": "Naipadala ang pagpapatuloy.",
+    "noTab": "Walang bukas na tab ng Teams.",
+    "debug": "Debug mode",
+    "configure": "Iskedyul at mga setting"
+  }
+}

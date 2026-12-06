@@ -1,0 +1,142 @@
+{
+  "ext": {
+    "name": "Teams Auto Presence",
+    "description": "Thay đổi trạng thái hiện diện Microsoft Teams của bạn theo lịch: làm việc, nghỉ trưa và ngoài giờ."
+  },
+  "options": {
+    "title": "Cài đặt",
+    "enabled": "Đã bật",
+    "enabledHelp": "Tắt tự động hóa mà không gỡ tiện ích. Teams giữ nguyên như hiện có.",
+    "language": "Ngôn ngữ",
+    "languageAuto": "Theo trình duyệt",
+    "languageUnreviewed": "Bản dịch này chưa được người nói ngôn ngữ này kiểm tra. Có thể có lỗi.",
+    "languageReport": "Báo lỗi",
+    "languageEdit": "Sửa trong tệp",
+    "debug": "Nhật ký gỡ lỗi",
+    "debugHelp": "Lưu nhật ký những gì tiện ích làm trên Teams, hiển thị trong chế độ xem Nhật ký gỡ lỗi, và ghi thêm chi tiết vào bảng điều khiển của trang Teams. Mặc định tắt.",
+    "saved": "Đã lưu.",
+    "navigation": "Các mục cài đặt",
+    "about": "Giới thiệu"
+  },
+  "about": {
+    "text": "Thay đổi trạng thái hiện diện Microsoft Teams của bạn theo lịch, để trạng thái của bạn theo sát ngày làm việc. Tiện ích đọc mã thông báo phiên của Teams trong bộ nhớ để gọi dịch vụ hiện diện của Teams, và không có gì rời khỏi trình duyệt của bạn ngoài lệnh gọi đó.",
+    "project": "Dự án",
+    "source": "Mã nguồn",
+    "issues": "Báo vấn đề",
+    "privacy": "Chính sách quyền riêng tư",
+    "licence": "Giấy phép MIT",
+    "version": "Phiên bản :version",
+    "website": "Trang web",
+    "support": "Ủng hộ buổi phát trực tiếp",
+    "madeBy": "Do Stanislas Poisson (Zairakai) thực hiện",
+    "profiles": "Tìm tôi",
+    "footerTitle": "Về tác giả",
+    "footerText": "Stanislas Poisson, lập trình viên fullstack cấp cao, xây dựng hệ sinh thái Zairakai công khai và lập trình trực tiếp trên Twitch.",
+    "group": "Nhóm Zairakai"
+  },
+  "debug": {
+    "title": "Nhật ký gỡ lỗi",
+    "record": "Ghi nhật ký",
+    "on": "Nhật ký đang bật.",
+    "off": "Nhật ký đang tắt. Không có gì được ghi lại.",
+    "clear": "Xóa",
+    "empty": "Chưa ghi gì."
+  },
+  "appearance": {
+    "title": "Giao diện",
+    "help": "Màu sắc, độ tương phản, chuyển động và văn bản, để bạn nhìn và đọc tốt nhất. Mọi trang của tiện ích đều theo các lựa chọn này.",
+    "themeLabel": "Chủ đề",
+    "theme": {
+      "auto": "Theo hệ thống",
+      "light": "Sáng",
+      "dark": "Tối"
+    },
+    "visionLabel": "Thị lực màu",
+    "vision": {
+      "standard": "Tiêu chuẩn",
+      "red-green": "Mù màu đỏ-lục",
+      "blue-yellow": "Mù màu lam-vàng",
+      "monochrome": "Không màu"
+    },
+    "contrastLabel": "Độ tương phản",
+    "contrast": {
+      "auto": "Theo hệ thống",
+      "standard": "Tiêu chuẩn",
+      "high": "Cao"
+    },
+    "motionLabel": "Chuyển động",
+    "motion": {
+      "auto": "Theo hệ thống",
+      "reduce": "Giảm"
+    },
+    "scaleLabel": "Cỡ chữ",
+    "spacingLabel": "Khoảng cách chữ",
+    "spacing": {
+      "default": "Thông thường",
+      "wide": "Rộng",
+      "wcag": "Mức tối thiểu của WCAG 1.4.12",
+      "widest": "Rộng nhất"
+    },
+    "previewTitle": "Xem trước",
+    "previewHelp": "Đây là giao diện các trang với lựa chọn của bạn. Mọi thay đổi hiện ra ở đây ngay lập tức.",
+    "previewText": "Đây là đoạn văn mẫu để đánh giá cỡ chữ và khoảng cách giữa các chữ cái, từ và dòng.",
+    "previewLink": "Một liên kết",
+    "previewPrimary": "Hành động chính",
+    "previewSecondary": "Hành động khác",
+    "palette": "Màu sắc",
+    "primary": "Chính",
+    "success": "Thành công",
+    "warning": "Cảnh báo",
+    "error": "Lỗi",
+    "info": "Thông tin",
+    "successText": "Cài đặt đã được lưu.",
+    "warningText": "Tiện ích sẽ được tải lại.",
+    "errorText": "Giá trị nằm ngoài phạm vi.",
+    "infoText": "Thay đổi có hiệu lực ngay."
+  },
+  "status": {
+    "available": "Sẵn sàng",
+    "busy": "Bận",
+    "doNotDisturb": "Không làm phiền",
+    "beRightBack": "Sẽ quay lại ngay",
+    "away": "Vắng mặt",
+    "offline": "Ngoại tuyến"
+  },
+  "schedule": {
+    "title": "Lịch",
+    "help": "Trạng thái mà tiện ích đặt trên Teams cho từng phần của ngày. Vào thứ Bảy và Chủ nhật, trạng thái ngoài giờ áp dụng cả ngày.",
+    "times": "Giờ",
+    "workStart": "Bắt đầu ngày",
+    "lunchStart": "Bắt đầu giờ nghỉ trưa",
+    "lunchEnd": "Kết thúc giờ nghỉ trưa",
+    "workEnd": "Kết thúc ngày",
+    "order": "Bốn mốc giờ phải theo đúng thứ tự trong ngày.",
+    "statuses": "Trạng thái",
+    "duringWork": "Trong giờ làm việc",
+    "duringLunch": "Trong giờ nghỉ trưa",
+    "afterWork": "Ngoài giờ và cuối tuần",
+    "afterWorkHelp": "Áp dụng trước khi bắt đầu ngày, sau khi kết thúc ngày, và cả ngày vào thứ Bảy và Chủ nhật.",
+    "save": "Lưu",
+    "reset": "Đặt lại về mặc định",
+    "resetDone": "Các giá trị mặc định đã trở lại.",
+    "errorFill": "Hãy điền cả bốn mốc giờ.",
+    "errorOrder": "Bốn mốc giờ phải theo đúng thứ tự trong ngày: bắt đầu, bắt đầu nghỉ trưa, kết thúc nghỉ trưa, kết thúc."
+  },
+  "popup": {
+    "off": "Tự động hóa đang tắt. Teams giữ nguyên như hiện có.",
+    "accessNeeded": "Tiện ích cần sự cho phép của bạn để hoạt động trên Teams (Firefox yêu cầu thay vì cấp khi cài đặt).",
+    "grantAccess": "Cho phép truy cập Teams",
+    "accessGranted": "Đã cấp quyền truy cập: hãy tải lại thẻ Teams của bạn.",
+    "paused": "Tạm dừng: đã có thay đổi được thực hiện trong Teams. Tiện ích sẽ tiếp quản lại ở lần đổi lịch tiếp theo, hoặc ngay lập tức bằng nút bên dưới.",
+    "target": "Trạng thái của lịch",
+    "lastApplied": "Trạng thái được đặt gần nhất",
+    "token": "Phiên Teams",
+    "captured": "đã thu được",
+    "notCaptured": "chưa thu được",
+    "resume": "Tiếp tục tự động hóa",
+    "resumeSent": "Đã gửi yêu cầu tiếp tục.",
+    "noTab": "Không có thẻ Teams nào đang mở.",
+    "debug": "Chế độ gỡ lỗi",
+    "configure": "Lịch và cài đặt"
+  }
+}

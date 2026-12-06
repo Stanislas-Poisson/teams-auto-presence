@@ -1,0 +1,142 @@
+{
+  "ext": {
+    "name": "Teams Auto Presence",
+    "description": "Cambia la tua presenza su Microsoft Teams secondo un orario: lavoro, pausa pranzo e fuori orario."
+  },
+  "options": {
+    "title": "Impostazioni",
+    "enabled": "Attivata",
+    "enabledHelp": "Disattiva l'automazione senza rimuovere l'estensione. Teams resta com'è.",
+    "language": "Lingua",
+    "languageAuto": "Segui il browser",
+    "languageUnreviewed": "Questa traduzione non è stata controllata da una persona che parla la lingua. Può contenere errori.",
+    "languageReport": "Segnala un errore",
+    "languageEdit": "Correggi nel file",
+    "debug": "Registro di debug",
+    "debugHelp": "Tiene un registro di ciò che l'estensione fa su Teams, mostrato nella vista Registro di debug, e scrive più dettagli nella console della pagina di Teams. Disattivato per impostazione predefinita.",
+    "saved": "Salvato.",
+    "navigation": "Sezioni delle impostazioni",
+    "about": "Informazioni"
+  },
+  "about": {
+    "text": "Cambia la tua presenza su Microsoft Teams secondo un orario, così il tuo stato segue la tua giornata. Legge in memoria il token di sessione di Teams per chiamare il servizio di presenza di Teams, e nulla lascia il tuo browser tranne quella chiamata.",
+    "project": "Progetto",
+    "source": "Codice sorgente",
+    "issues": "Segnala un problema",
+    "privacy": "Informativa sulla privacy",
+    "licence": "Licenza MIT",
+    "version": "Versione :version",
+    "website": "Sito web",
+    "support": "Sostieni lo stream",
+    "madeBy": "Realizzato da Stanislas Poisson (Zairakai)",
+    "profiles": "Trovami",
+    "footerTitle": "Sull'autore",
+    "footerText": "Stanislas Poisson, sviluppatore fullstack senior, costruisce l'ecosistema Zairakai in pubblico e lo programma in diretta su Twitch.",
+    "group": "Il gruppo Zairakai"
+  },
+  "debug": {
+    "title": "Registro di debug",
+    "record": "Registra il log",
+    "on": "Il registro è attivo.",
+    "off": "Il log è disattivato. Non viene registrato nulla.",
+    "clear": "Svuota",
+    "empty": "Ancora nulla di registrato."
+  },
+  "appearance": {
+    "title": "Aspetto",
+    "help": "Colori, contrasto, movimento e testo, per vedere e leggere al meglio. Ogni pagina dell'estensione segue queste scelte.",
+    "themeLabel": "Tema",
+    "theme": {
+      "auto": "Segui il sistema",
+      "light": "Chiaro",
+      "dark": "Scuro"
+    },
+    "visionLabel": "Visione dei colori",
+    "vision": {
+      "standard": "Standard",
+      "red-green": "Daltonismo rosso-verde",
+      "blue-yellow": "Daltonismo blu-giallo",
+      "monochrome": "Senza colore"
+    },
+    "contrastLabel": "Contrasto",
+    "contrast": {
+      "auto": "Segui il sistema",
+      "standard": "Standard",
+      "high": "Alto"
+    },
+    "motionLabel": "Movimento",
+    "motion": {
+      "auto": "Segui il sistema",
+      "reduce": "Ridotto"
+    },
+    "scaleLabel": "Dimensione del testo",
+    "spacingLabel": "Spaziatura del testo",
+    "spacing": {
+      "default": "Abituale",
+      "wide": "Ampia",
+      "wcag": "Minimo di WCAG 1.4.12",
+      "widest": "La più ampia"
+    },
+    "previewTitle": "Anteprima",
+    "previewHelp": "Come appaiono le pagine con le tue scelte. Ogni modifica si vede qui subito.",
+    "previewText": "Questo è un paragrafo di esempio, per valutare la dimensione del testo e lo spazio tra lettere, parole e righe.",
+    "previewLink": "Un link",
+    "previewPrimary": "Azione principale",
+    "previewSecondary": "Altra azione",
+    "palette": "Colori",
+    "primary": "Primario",
+    "success": "Successo",
+    "warning": "Avviso",
+    "error": "Errore",
+    "info": "Informazione",
+    "successText": "L'impostazione è stata salvata.",
+    "warningText": "L'estensione verrà ricaricata.",
+    "errorText": "Il valore è fuori intervallo.",
+    "infoText": "La modifica si applica subito."
+  },
+  "status": {
+    "available": "Disponibile",
+    "busy": "Occupato",
+    "doNotDisturb": "Non disturbare",
+    "beRightBack": "Torno subito",
+    "away": "Assente",
+    "offline": "Offline"
+  },
+  "schedule": {
+    "title": "Orario",
+    "help": "Lo stato che l'estensione imposta su Teams per ogni parte della giornata. Il sabato e la domenica, lo stato fuori orario vale tutto il giorno.",
+    "times": "Orari",
+    "workStart": "Inizio della giornata",
+    "lunchStart": "Inizio della pausa pranzo",
+    "lunchEnd": "Fine della pausa pranzo",
+    "workEnd": "Fine della giornata",
+    "order": "I quattro orari devono seguire l'ordine della giornata.",
+    "statuses": "Stati",
+    "duringWork": "Durante il lavoro",
+    "duringLunch": "Durante la pausa pranzo",
+    "afterWork": "Fuori orario e fine settimana",
+    "afterWorkHelp": "Si applica prima dell'inizio della giornata, dopo la sua fine, e tutto il giorno il sabato e la domenica.",
+    "save": "Salva",
+    "reset": "Ripristina i valori predefiniti",
+    "resetDone": "I valori predefiniti sono tornati.",
+    "errorFill": "Compila i quattro orari.",
+    "errorOrder": "I quattro orari devono seguire l'ordine della giornata: inizio, inizio pausa pranzo, fine pausa pranzo, fine."
+  },
+  "popup": {
+    "off": "L'automazione è disattivata. Teams resta com'è.",
+    "accessNeeded": "L'estensione ha bisogno del tuo permesso per funzionare su Teams (Firefox lo chiede invece di concederlo all'installazione).",
+    "grantAccess": "Consenti l'accesso a Teams",
+    "accessGranted": "Accesso concesso: ricarica la scheda di Teams.",
+    "paused": "In pausa: è stata fatta una modifica in Teams. L'estensione riprende al prossimo cambio dell'orario, o subito con il pulsante qui sotto.",
+    "target": "Stato dell'orario",
+    "lastApplied": "Ultimo stato impostato",
+    "token": "Sessione di Teams",
+    "captured": "acquisita",
+    "notCaptured": "non acquisita",
+    "resume": "Riprendi l'automazione",
+    "resumeSent": "Ripresa inviata.",
+    "noTab": "Nessuna scheda di Teams è aperta.",
+    "debug": "Modalità debug",
+    "configure": "Orario e impostazioni"
+  }
+}

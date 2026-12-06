@@ -1,0 +1,142 @@
+{
+  "ext": {
+    "name": "Teams Auto Presence",
+    "description": "Hebûna te ya Microsoft Teams li gorî bernameyekê diguherîne: kar, navbera nîvro û li derveyî demên kar."
+  },
+  "options": {
+    "title": "Mîheng",
+    "enabled": "Çalak e",
+    "enabledHelp": "Otomasyonê vedihewîne bêyî ku pêvekê rake. Teams wekî heye dimîne.",
+    "language": "Ziman",
+    "languageAuto": "Şopa geroka bike",
+    "languageUnreviewed": "Ev wergera ji aliyê kesek ku bi zimên diaxive nehatiye kontrolkirin. Dibe ku şaşî tê de hebin.",
+    "languageReport": "Şaşiyekê rapor bike",
+    "languageEdit": "Di dosyayê de rast bike",
+    "debug": "Rojnivîsa çewtiyan",
+    "debugHelp": "Tomarekê ji tiştên ku pêvek di Teams de dike digire, di dîmena Tomara xeletiyê de nîşan dide û hûrgiliyên zêdetir li konsola rûpela Teams dinivîse. Bi pêşferzî girtî ye.",
+    "saved": "Tomar bû.",
+    "navigation": "Beşên mîhengan",
+    "about": "Derbarê"
+  },
+  "about": {
+    "text": "Hebûna te ya Microsoft Teams li gorî bernameyekê diguherîne, da ku rewşa te rojê te bişopîne. Tokena danişîna Teams di bîrê de dixwîne da ku karûbarê hebûnê yê Teams bangî bike, û ji bilî wê bangê tiştek ji geroka te dernakeve.",
+    "project": "Proje",
+    "source": "Koda çavkaniyê",
+    "issues": "Pirsgirêkekê rapor bike",
+    "privacy": "Siyaseta nepenîtiyê",
+    "licence": "Lîsansa MIT",
+    "version": "Guhertoya :version",
+    "website": "Malper",
+    "support": "Weşanê piştgirî bike",
+    "madeBy": "Ji aliyê Stanislas Poisson (Zairakai) ve hatiye çêkirin",
+    "profiles": "Min bibînin",
+    "footerTitle": "Derbarê nivîskar de",
+    "footerText": "Stanislas Poisson, pêşdebirê fullstack yê payebilind, ekosîstema Zairakai bi vekirî ava dike û rasterast li Twitchê kod dike.",
+    "group": "Koma Zairakai"
+  },
+  "debug": {
+    "title": "Rojnivîsa çewtiyan",
+    "record": "Rojnivîkê tomar bike",
+    "on": "Tomar vekirî ye.",
+    "off": "Rojnivîk girtî ye. Tiştek nayê tomarkirin.",
+    "clear": "Paqij bike",
+    "empty": "Hê tiştek nehatiye tomarkirin."
+  },
+  "appearance": {
+    "title": "Xuyang",
+    "help": "Reng, berevajîbûn, tevger û nivîs, da ku hûn çêtirîn bibînin û bixwînin. Her rûpelek dirêjkirinê van hilbijartinan dişopîne.",
+    "themeLabel": "Tema",
+    "theme": {
+      "auto": "Pergalê bişopîne",
+      "light": "Ronî",
+      "dark": "Tarî"
+    },
+    "visionLabel": "Dîtina rengan",
+    "vision": {
+      "standard": "Standard",
+      "red-green": "Koravîtiya rengan sor-kesk",
+      "blue-yellow": "Koravîtiya rengan şîn-zer",
+      "monochrome": "Bê reng"
+    },
+    "contrastLabel": "Berevajîbûn",
+    "contrast": {
+      "auto": "Pergalê bişopîne",
+      "standard": "Standard",
+      "high": "Bilind"
+    },
+    "motionLabel": "Tevger",
+    "motion": {
+      "auto": "Pergalê bişopîne",
+      "reduce": "Kêmkirî"
+    },
+    "scaleLabel": "Mezinahiya nivîsê",
+    "spacingLabel": "Valahiya nivîsê",
+    "spacing": {
+      "default": "Asayî",
+      "wide": "Fireh",
+      "wcag": "Kêmtirîna WCAG 1.4.12",
+      "widest": "Ya herî fireh"
+    },
+    "previewTitle": "Pêşdîtin",
+    "previewHelp": "Rûpel bi hilbijartinên we wiha xuya dikin. Her guhertin li vir tavilê xuya dibe.",
+    "previewText": "Ev beşek nimûne ye, ji bo nirxandina mezinahiya nivîsê û valahiya di navbera tîp, peyv û rêzan de.",
+    "previewLink": "Girêdan",
+    "previewPrimary": "Çalakiya sereke",
+    "previewSecondary": "Çalakiyek din",
+    "palette": "Reng",
+    "primary": "Sereke",
+    "success": "Serkeftin",
+    "warning": "Hişyarî",
+    "error": "Çewtî",
+    "info": "Agahî",
+    "successText": "Mîheng hate tomarkirin.",
+    "warningText": "Pêvek dê dîsa were barkirin.",
+    "errorText": "Nirx ji rêzê derveyî ye.",
+    "infoText": "Guhertin yekser tê sepandin."
+  },
+  "status": {
+    "available": "Berdest",
+    "busy": "Mijûl",
+    "doNotDisturb": "Aciz neke",
+    "beRightBack": "Zû vedigerim",
+    "away": "Dûr",
+    "offline": "Derveyî xetê"
+  },
+  "schedule": {
+    "title": "Name",
+    "help": "Rewşa ku pêvek di Teams de ji bo her beşekî rojê datîne. Şemî û yekşemê, rewşa derveyî demên kar tevahiya rojê derbasdar e.",
+    "times": "Dem",
+    "workStart": "Destpêka rojê",
+    "lunchStart": "Destpêka navbera nîvro",
+    "lunchEnd": "Dawiya navbera nîvro",
+    "workEnd": "Dawiya rojê",
+    "order": "Divê çar dem rêza rojê bişopînin.",
+    "statuses": "Rewş",
+    "duringWork": "Dema kar",
+    "duringLunch": "Dema navbera nîvro",
+    "afterWork": "Derveyî demên kar û dawiya hefteyê",
+    "afterWorkHelp": "Berî destpêka rojê, piştî dawiya rojê û şemî û yekşemê tevahiya rojê derbasdar e.",
+    "save": "Tomar bike",
+    "reset": "Vegerîne nirxên bixwerû",
+    "resetDone": "Nirxên bixwerû vegeriyan.",
+    "errorFill": "Her çar demê tijî bike.",
+    "errorOrder": "Divê çar dem rêza rojê bişopînin: destpêk, destpêka nîvro, dawiya nîvro, dawî."
+  },
+  "popup": {
+    "off": "Otomasyon girtî ye. Teams wekî heye dimîne.",
+    "accessNeeded": "Pêvek ji bo xebitîna li Teams destûra te dixwaze (Firefox wê dipirse li şûna ku di sazkirinê de bide).",
+    "grantAccess": "Destûrê bide gihîştina Teams",
+    "accessGranted": "Gihîştin hat dayîn: tabloya Teams dîsa bar bike.",
+    "paused": "Hatiye sekinandin: di Teams de guhertinek hat kirin. Pêvek di guhertina din a bernameyê de an yekser bi bişkoja li jêr dîsa dest pê dike.",
+    "target": "Rewşa bernameyê",
+    "lastApplied": "Rewşa herî dawî ya hatî danîn",
+    "token": "Danişîna Teams",
+    "captured": "hat girtin",
+    "notCaptured": "nehat girtin",
+    "resume": "Otomasyonê bidomîne",
+    "resumeSent": "Domandin hat şandin.",
+    "noTab": "Tu tabloya Teams ne vekirî ye.",
+    "debug": "Awayê rakirina xeletiyan",
+    "configure": "Name û mîheng"
+  }
+}

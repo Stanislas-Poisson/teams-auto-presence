@@ -1,0 +1,142 @@
+{
+  "ext": {
+    "name": "Teams: 自動プレゼンス",
+    "description": "Microsoft Teams のプレゼンスをスケジュールに従って切り替えます: 勤務中、昼休み、勤務時間外。"
+  },
+  "options": {
+    "title": "設定",
+    "enabled": "有効",
+    "enabledHelp": "拡張機能を削除せずに自動化をオフにします。Teams はそのままです。",
+    "language": "言語",
+    "languageAuto": "ブラウザに合わせる",
+    "languageUnreviewed": "この翻訳は、その言語を話す人による確認を受けていません。誤りが含まれている可能性があります。",
+    "languageReport": "誤りを報告",
+    "languageEdit": "ファイルで修正",
+    "debug": "デバッグログ",
+    "debugHelp": "拡張機能が Teams で行ったことのログを保持し、デバッグログ画面に表示し、Teams ページのコンソールにより詳しい情報を書き込みます。初期設定ではオフです。",
+    "saved": "保存しました。",
+    "navigation": "設定のセクション",
+    "about": "概要"
+  },
+  "about": {
+    "text": "Microsoft Teams のプレゼンスをスケジュールに従って切り替え、ステータスが一日に沿うようにします。Teams のセッショントークンをメモリ上で読み取って Teams のプレゼンスサービスを呼び出し、その呼び出し以外にブラウザーから出るものはありません。",
+    "project": "プロジェクト",
+    "source": "ソースコード",
+    "issues": "問題を報告",
+    "privacy": "プライバシーポリシー",
+    "licence": "MIT ライセンス",
+    "version": "バージョン :version",
+    "website": "ウェブサイト",
+    "support": "配信を応援する",
+    "madeBy": "制作: Stanislas Poisson (Zairakai)",
+    "profiles": "見つける",
+    "footerTitle": "作者について",
+    "footerText": "シニア fullstack 開発者の Stanislas Poisson は、Zairakai のエコシステムをオープンに構築し、そのコードを Twitch でライブ配信しながら書いています。",
+    "group": "Zairakai グループ"
+  },
+  "debug": {
+    "title": "デバッグログ",
+    "record": "ログを記録する",
+    "on": "ログはオンです。",
+    "off": "ログはオフです。何も記録されません。",
+    "clear": "クリア",
+    "empty": "まだ何も記録されていません。"
+  },
+  "appearance": {
+    "title": "外観",
+    "help": "色、コントラスト、動き、文字を調整して、見やすく読みやすくします。拡張機能のすべてのページがこの選択に従います。",
+    "themeLabel": "テーマ",
+    "theme": {
+      "auto": "システムに合わせる",
+      "light": "ライト",
+      "dark": "ダーク"
+    },
+    "visionLabel": "色の見え方",
+    "vision": {
+      "standard": "標準",
+      "red-green": "赤緑色覚異常",
+      "blue-yellow": "青黄色覚異常",
+      "monochrome": "色なし"
+    },
+    "contrastLabel": "コントラスト",
+    "contrast": {
+      "auto": "システムに合わせる",
+      "standard": "標準",
+      "high": "高"
+    },
+    "motionLabel": "動き",
+    "motion": {
+      "auto": "システムに合わせる",
+      "reduce": "軽減"
+    },
+    "scaleLabel": "文字サイズ",
+    "spacingLabel": "文字の間隔",
+    "spacing": {
+      "default": "標準",
+      "wide": "広め",
+      "wcag": "WCAG 1.4.12 の最小値",
+      "widest": "最も広い"
+    },
+    "previewTitle": "プレビュー",
+    "previewHelp": "選択した設定でのページの見え方です。変更はすぐにここへ反映されます。",
+    "previewText": "これは見本の段落です。文字の大きさと、文字・単語・行の間隔を確かめるためのものです。",
+    "previewLink": "リンク",
+    "previewPrimary": "主な操作",
+    "previewSecondary": "その他の操作",
+    "palette": "色",
+    "primary": "プライマリ",
+    "success": "成功",
+    "warning": "警告",
+    "error": "エラー",
+    "info": "情報",
+    "successText": "設定を保存しました。",
+    "warningText": "拡張機能が再読み込みされます。",
+    "errorText": "値が範囲外です。",
+    "infoText": "変更はすぐに適用されます。"
+  },
+  "status": {
+    "available": "連絡可能",
+    "busy": "取り込み中",
+    "doNotDisturb": "応答不可",
+    "beRightBack": "すぐに戻ります",
+    "away": "退席中",
+    "offline": "オフライン"
+  },
+  "schedule": {
+    "title": "スケジュール",
+    "help": "拡張機能が Teams に一日の各時間帯で設定するステータスです。土曜日と日曜日は、勤務時間外のステータスが終日適用されます。",
+    "times": "時刻",
+    "workStart": "始業",
+    "lunchStart": "昼休みの開始",
+    "lunchEnd": "昼休みの終了",
+    "workEnd": "終業",
+    "order": "4 つの時刻は一日の順序に従う必要があります。",
+    "statuses": "ステータス",
+    "duringWork": "勤務中",
+    "duringLunch": "昼休み中",
+    "afterWork": "勤務時間外と週末",
+    "afterWorkHelp": "始業前、終業後、そして土曜日と日曜日の終日に適用されます。",
+    "save": "保存",
+    "reset": "初期設定に戻す",
+    "resetDone": "初期設定に戻りました。",
+    "errorFill": "4 つの時刻をすべて入力してください。",
+    "errorOrder": "4 つの時刻は一日の順序に従う必要があります: 始業、昼休みの開始、昼休みの終了、終業。"
+  },
+  "popup": {
+    "off": "自動化はオフです。Teams はそのままです。",
+    "accessNeeded": "拡張機能が Teams で動作するには許可が必要です (Firefox はインストール時に付与せず、確認します)。",
+    "grantAccess": "Teams へのアクセスを許可",
+    "accessGranted": "アクセスを許可しました: Teams のタブを再読み込みしてください。",
+    "paused": "一時停止中: Teams で変更が行われました。拡張機能は次のスケジュール変更時、または下のボタンですぐに再開します。",
+    "target": "スケジュールのステータス",
+    "lastApplied": "最後に設定したステータス",
+    "token": "Teams セッション",
+    "captured": "取得済み",
+    "notCaptured": "未取得",
+    "resume": "自動化を再開",
+    "resumeSent": "再開を送信しました。",
+    "noTab": "開いている Teams のタブがありません。",
+    "debug": "デバッグモード",
+    "configure": "スケジュールと設定"
+  }
+}

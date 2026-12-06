@@ -1,0 +1,142 @@
+{
+  "ext": {
+    "name": "Teams Auto Presence",
+    "description": "Ọ na-agbanwe ọnụnọ gị na Microsoft Teams dị ka usoro oge si dị: ọrụ, ezumike nri ehihie na ná mpụga oge ọrụ."
+  },
+  "options": {
+    "title": "Ntọala",
+    "enabled": "Emepere",
+    "enabledHelp": "Ọ na-ekpochapụ otomeshọn n'ekwesịghị iwepụ mgbakwunye ahụ. Teams na-anọgide dị ka ọ dị.",
+    "language": "Asụsụ",
+    "languageAuto": "Soro ihe nchọgharị",
+    "languageUnreviewed": "Onye na-asụ asụsụ ahụ enyochabeghị ntụgharị a. O nwere ike inwe njehie.",
+    "languageReport": "Kọọ njehie",
+    "languageEdit": "Mezie ya na faịlụ ahụ",
+    "debug": "Ndekọ debug",
+    "debugHelp": "Ọ na-edebe ndekọ banyere ihe mgbakwunye ahụ na-eme na Teams, e gosiri ya na nlele Ndekọ nrụpụta, ma na-ede ọtụtụ nkọwa na kọnsol nke ibe Teams. Emechiri ya site na ndabara.",
+    "saved": "Echekwara.",
+    "navigation": "Akụkụ ntọala",
+    "about": "Maka"
+  },
+  "about": {
+    "text": "Ọ na-agbanwe ọnụnọ gị na Microsoft Teams dị ka usoro oge si dị, ka ọnọdụ gị soro ụbọchị gị. Ọ na-agụ token oge nke Teams n'ebe nchekwa iji kpọọ ọrụ ọnụnọ nke Teams, ma ọ dịghị ihe na-ahapụ ihe nchọgharị gị belụsọ oku ahụ.",
+    "project": "Ọrụ",
+    "source": "Koodu isi mmalite",
+    "issues": "Kọọ nsogbu",
+    "privacy": "Iwu nzuzo",
+    "licence": "Ikikere MIT",
+    "version": "Ụdị :version",
+    "website": "Webụsaịtị",
+    "support": "Kwado stream ahụ",
+    "madeBy": "Stanislas Poisson (Zairakai) mere ya",
+    "profiles": "Chọta m",
+    "footerTitle": "Banyere onye dere",
+    "footerText": "Stanislas Poisson, onye mmepe fullstack nwere ọgụgụ isi, na-ewu usoro Zairakai n'ihu ọha ma na-ede koodu ya ozugbo na Twitch.",
+    "group": "Òtù Zairakai"
+  },
+  "debug": {
+    "title": "Ndekọ debug",
+    "record": "Dekọọ ndekọ ahụ",
+    "on": "Ndekọ ahụ ka a mepere.",
+    "off": "Ndekọ ahụ ada. A naghị edekọ ihe ọ bụla.",
+    "clear": "Hichapụ",
+    "empty": "Enwebeghị ihe edekọrọ."
+  },
+  "appearance": {
+    "title": "Ọdịdị",
+    "help": "Agba, ọdịiche ìhè, mmegharị na ederede, ka ị nwee ike ịhụ ma gụọ nke ọma. Peeji ọ bụla nke mgbakwunye na-agbaso nhọrọ ndị a.",
+    "themeLabel": "Isiokwu",
+    "theme": {
+      "auto": "Soro sistemụ",
+      "light": "Nke dị ìhè",
+      "dark": "Nke gbara ọchịchịrị"
+    },
+    "visionLabel": "Ọhụụ agba",
+    "vision": {
+      "standard": "Ọkọlọtọ",
+      "red-green": "Ịkpa agba uhie-akwụkwọ ndụ",
+      "blue-yellow": "Ịkpa agba nchara anụnụ-edo edo",
+      "monochrome": "Enweghị agba"
+    },
+    "contrastLabel": "Ọdịiche ìhè",
+    "contrast": {
+      "auto": "Soro sistemụ",
+      "standard": "Ọkọlọtọ",
+      "high": "Elu"
+    },
+    "motionLabel": "Mmegharị",
+    "motion": {
+      "auto": "Soro sistemụ",
+      "reduce": "Ebelatara"
+    },
+    "scaleLabel": "Nha ederede",
+    "spacingLabel": "Oghere ederede",
+    "spacing": {
+      "default": "Nke a na-ahụkarị",
+      "wide": "Sara mbara",
+      "wcag": "Obere WCAG 1.4.12",
+      "widest": "Kasị sara mbara"
+    },
+    "previewTitle": "Nlele tupu oge",
+    "previewHelp": "Otu a ka peeji ndị si adị na nhọrọ gị. Mgbanwe ọ bụla na-apụta ebe a ozugbo.",
+    "previewText": "Nke a bụ paragraf ọmụmaatụ iji tụọ nha ederede na oghere dị n'etiti mkpụrụedemede, okwu na ahịrị.",
+    "previewLink": "Njikọ",
+    "previewPrimary": "Isi ọrụ",
+    "previewSecondary": "Ọrụ ọzọ",
+    "palette": "Agba",
+    "primary": "Nke mbụ",
+    "success": "Ihe gara nke ọma",
+    "warning": "Ịdọ aka ná ntị",
+    "error": "Njehie",
+    "info": "Ozi",
+    "successText": "Echekwara ntọala ahụ.",
+    "warningText": "A ga-ebugharị mgbakwunye ahụ ọzọ.",
+    "errorText": "Uru ahụ dị n'èzí oke.",
+    "infoText": "Mgbanwe ahụ na-arụ ọrụ ozugbo."
+  },
+  "status": {
+    "available": "Dị",
+    "busy": "Na-arụsi ọrụ",
+    "doNotDisturb": "Ejila m aka",
+    "beRightBack": "Aga m alọghachi ngwa ngwa",
+    "away": "Anọghị",
+    "offline": "Anọghị n'ịntanetị"
+  },
+  "schedule": {
+    "title": "Usoro oge",
+    "help": "Ọnọdụ mgbakwunye ahụ na-edozi na Teams maka akụkụ ọ bụla nke ụbọchị. Na Satọde na Sọnde, ọnọdụ ná mpụga oge ọrụ na-arụ ọrụ ụbọchị niile.",
+    "times": "Oge",
+    "workStart": "Mmalite ụbọchị",
+    "lunchStart": "Mmalite ezumike nri ehihie",
+    "lunchEnd": "Ọgwụgwụ ezumike nri ehihie",
+    "workEnd": "Ọgwụgwụ ụbọchị",
+    "order": "Oge anọ ahụ ga-eso usoro ụbọchị.",
+    "statuses": "Ọnọdụ",
+    "duringWork": "N'oge ọrụ",
+    "duringLunch": "N'oge ezumike nri ehihie",
+    "afterWork": "Ná mpụga oge ọrụ na ngwụsị izu",
+    "afterWorkHelp": "Ọ na-arụ ọrụ tupu mmalite ụbọchị, mgbe ọgwụgwụ ụbọchị gasịrị, na ụbọchị niile na Satọde na Sọnde.",
+    "save": "Chekwaa",
+    "reset": "Tọgharịa na ndabara",
+    "resetDone": "Ụkpụrụ ndabara alọghachila.",
+    "errorFill": "Mejupụta oge anọ niile.",
+    "errorOrder": "Oge anọ ahụ ga-eso usoro ụbọchị: mmalite, mmalite nri ehihie, ọgwụgwụ nri ehihie, ọgwụgwụ."
+  },
+  "popup": {
+    "off": "Otomeshọn emechiri. Teams na-anọgide dị ka ọ dị.",
+    "accessNeeded": "Mgbakwunye ahụ chọrọ ikike gị iji rụọ ọrụ na Teams (Firefox na-arịọ ya kama inye ya n'oge nrụnye).",
+    "grantAccess": "Kwe ka ịbanye Teams",
+    "accessGranted": "Enyela ikike ịbanye: bugharịa taabụ Teams gị ọzọ.",
+    "paused": "Kwụsịtụrụ: emeela mgbanwe na Teams. Mgbakwunye ahụ ga-ewere ya ọzọ na mgbanwe ọzọ nke usoro oge, ma ọ bụ ozugbo site na bọtịnụ dị n'okpuru.",
+    "target": "Ọnọdụ usoro oge",
+    "lastApplied": "Ọnọdụ ikpeazụ edoziri",
+    "token": "Oge Teams",
+    "captured": "ejidere",
+    "notCaptured": "ejibeghị",
+    "resume": "Gaa n'ihu na otomeshọn",
+    "resumeSent": "Ezigara ịga n'ihu.",
+    "noTab": "Enweghị taabụ Teams meghere.",
+    "debug": "Ọnọdụ idozi nsogbu",
+    "configure": "Usoro oge na ntọala"
+  }
+}

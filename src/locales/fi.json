@@ -1,0 +1,142 @@
+{
+  "ext": {
+    "name": "Teams Auto Presence",
+    "description": "Vaihtaa Microsoft Teams -läsnäolosi aikataulun mukaan: työ, lounastauko ja työajan ulkopuoli."
+  },
+  "options": {
+    "title": "Asetukset",
+    "enabled": "Käytössä",
+    "enabledHelp": "Poistaa automaation käytöstä poistamatta laajennusta. Teams pysyy ennallaan.",
+    "language": "Kieli",
+    "languageAuto": "Seuraa selainta",
+    "languageUnreviewed": "Tätä käännöstä ei ole tarkistanut kieltä puhuva henkilö. Se voi sisältää virheitä.",
+    "languageReport": "Ilmoita virheestä",
+    "languageEdit": "Korjaa tiedostossa",
+    "debug": "Vianmääritysloki",
+    "debugHelp": "Pitää lokia siitä, mitä laajennus tekee Teamsissa, näyttää sen Virheenkorjausloki-näkymässä ja kirjoittaa lisätietoja Teams-sivun konsoliin. Oletuksena pois päältä.",
+    "saved": "Tallennettu.",
+    "navigation": "Asetusten osiot",
+    "about": "Tietoja"
+  },
+  "about": {
+    "text": "Vaihtaa Microsoft Teams -läsnäolosi aikataulun mukaan, jotta tilasi seuraa päivääsi. Se lukee Teamsin istuntotunnisteen muistissa kutsuakseen Teamsin läsnäolopalvelua, eikä selaimestasi poistu mitään tämän kutsun lisäksi.",
+    "project": "Projekti",
+    "source": "Lähdekoodi",
+    "issues": "Ilmoita ongelmasta",
+    "privacy": "Tietosuojakäytäntö",
+    "licence": "MIT-lisenssi",
+    "version": "Versio :version",
+    "website": "Verkkosivusto",
+    "support": "Tue striimiä",
+    "madeBy": "Tekijä: Stanislas Poisson (Zairakai)",
+    "profiles": "Löydä minut",
+    "footerTitle": "Tekijästä",
+    "footerText": "Stanislas Poisson, senior fullstack-kehittäjä, rakentaa Zairakai-ekosysteemiä avoimesti ja koodaa sitä livenä Twitchissä.",
+    "group": "Zairakai-ryhmä"
+  },
+  "debug": {
+    "title": "Vianmääritysloki",
+    "record": "Tallenna loki",
+    "on": "Loki on päällä.",
+    "off": "Loki on pois päältä. Mitään ei tallenneta.",
+    "clear": "Tyhjennä",
+    "empty": "Ei vielä mitään kirjattuna."
+  },
+  "appearance": {
+    "title": "Ulkoasu",
+    "help": "Värit, kontrasti, liike ja teksti, jotta näet ja luet mahdollisimman hyvin. Laajennuksen jokainen sivu noudattaa näitä valintoja.",
+    "themeLabel": "Teema",
+    "theme": {
+      "auto": "Seuraa järjestelmää",
+      "light": "Vaalea",
+      "dark": "Tumma"
+    },
+    "visionLabel": "Värinäkö",
+    "vision": {
+      "standard": "Vakio",
+      "red-green": "Punavihersokeus",
+      "blue-yellow": "Sinikeltasokeus",
+      "monochrome": "Ei väriä"
+    },
+    "contrastLabel": "Kontrasti",
+    "contrast": {
+      "auto": "Seuraa järjestelmää",
+      "standard": "Vakio",
+      "high": "Korkea"
+    },
+    "motionLabel": "Liike",
+    "motion": {
+      "auto": "Seuraa järjestelmää",
+      "reduce": "Vähennetty"
+    },
+    "scaleLabel": "Tekstin koko",
+    "spacingLabel": "Tekstin välit",
+    "spacing": {
+      "default": "Tavallinen",
+      "wide": "Leveä",
+      "wcag": "WCAG 1.4.12:n vähimmäisarvo",
+      "widest": "Leveimmät"
+    },
+    "previewTitle": "Esikatselu",
+    "previewHelp": "Tältä sivut näyttävät valinnoillasi. Jokainen muutos näkyy tässä heti.",
+    "previewText": "Tämä on esimerkkikappale, jonka avulla voit arvioida tekstin kokoa sekä kirjainten, sanojen ja rivien välejä.",
+    "previewLink": "Linkki",
+    "previewPrimary": "Pääasiallinen toiminto",
+    "previewSecondary": "Toinen toiminto",
+    "palette": "Värit",
+    "primary": "Ensisijainen",
+    "success": "Onnistui",
+    "warning": "Varoitus",
+    "error": "Virhe",
+    "info": "Tieto",
+    "successText": "Asetus tallennettiin.",
+    "warningText": "Laajennus ladataan uudelleen.",
+    "errorText": "Arvo on sallitun alueen ulkopuolella.",
+    "infoText": "Muutos tulee voimaan heti."
+  },
+  "status": {
+    "available": "Saatavilla",
+    "busy": "Varattu",
+    "doNotDisturb": "Älä häiritse",
+    "beRightBack": "Palaan pian",
+    "away": "Poissa",
+    "offline": "Offline-tilassa"
+  },
+  "schedule": {
+    "title": "Aikataulu",
+    "help": "Tila, jonka laajennus asettaa Teamsissa päivän jokaiselle osalle. Lauantaisin ja sunnuntaisin työajan ulkopuolinen tila on voimassa koko päivän.",
+    "times": "Ajat",
+    "workStart": "Päivän alku",
+    "lunchStart": "Lounastauon alku",
+    "lunchEnd": "Lounastauon loppu",
+    "workEnd": "Päivän loppu",
+    "order": "Neljän ajan on noudatettava päivän järjestystä.",
+    "statuses": "Tilat",
+    "duringWork": "Työn aikana",
+    "duringLunch": "Lounastauon aikana",
+    "afterWork": "Työajan ulkopuolella ja viikonloppuna",
+    "afterWorkHelp": "Käytössä ennen päivän alkua, päivän päätyttyä sekä koko päivän lauantaisin ja sunnuntaisin.",
+    "save": "Tallenna",
+    "reset": "Palauta oletusarvot",
+    "resetDone": "Oletusarvot ovat takaisin.",
+    "errorFill": "Täytä kaikki neljä aikaa.",
+    "errorOrder": "Neljän ajan on noudatettava päivän järjestystä: alku, lounaan alku, lounaan loppu, loppu."
+  },
+  "popup": {
+    "off": "Automaatio on pois päältä. Teams pysyy ennallaan.",
+    "accessNeeded": "Laajennus tarvitsee lupasi toimiakseen Teamsissa (Firefox pyytää sitä sen sijaan, että antaisi sen asennuksessa).",
+    "grantAccess": "Salli pääsy Teamsiin",
+    "accessGranted": "Pääsy myönnetty: lataa Teams-välilehti uudelleen.",
+    "paused": "Tauolla: Teamsissa tehtiin muutos. Laajennus ottaa ohjat takaisin aikataulun seuraavassa muutoksessa tai heti alla olevalla painikkeella.",
+    "target": "Aikataulun tila",
+    "lastApplied": "Viimeksi asetettu tila",
+    "token": "Teams-istunto",
+    "captured": "tallennettu",
+    "notCaptured": "ei tallennettu",
+    "resume": "Jatka automaatiota",
+    "resumeSent": "Jatkaminen lähetetty.",
+    "noTab": "Teams-välilehteä ei ole auki.",
+    "debug": "Virheenkorjaustila",
+    "configure": "Aikataulu ja asetukset"
+  }
+}

@@ -1,0 +1,142 @@
+{
+  "ext": {
+    "name": "Teams Auto Presence",
+    "description": "Itshintsha ubukho bakho kwi-Microsoft Teams ngokweshedyuli: umsebenzi, ikhefu lasemini nangaphandle kwamaxesha omsebenzi."
+  },
+  "options": {
+    "title": "Imimiselo",
+    "enabled": "Kuvuliwe",
+    "enabledHelp": "Iyayicima inkqubo ezenzekelayo ngaphandle kokususa isandiso. I-Teams ihlala injalo.",
+    "language": "Ulwimi",
+    "languageAuto": "Landela isikhangeli",
+    "languageUnreviewed": "Olu guqulelo aluzange lujongwe ngumntu othetha ulwimi. Lunokuba nezihlandlo zempazamo.",
+    "languageReport": "Xela impazamo",
+    "languageEdit": "Yilungise kwifayile",
+    "debug": "Irekhodi lokulungisa iimpazamo",
+    "debugHelp": "Igcina irekhodi yento eyenziwa sisandiso kwi-Teams, ekhonjiswe kwimbonakalo ye-Irekhodi yokulungisa iimpazamo, kwaye ibhala iinkcukacha ezingakumbi kwikhonsoli yeli phepha le-Teams. Icinyiwe ngokungagqibekanga.",
+    "saved": "Igcinwe.",
+    "navigation": "Iinxalenye zemimiselo",
+    "about": "Malunga"
+  },
+  "about": {
+    "text": "Itshintsha ubukho bakho kwi-Microsoft Teams ngokweshedyuli, ukuze imeko yakho ilandele imini yakho. Ifunda uphawu lweseshoni ye-Teams kwimemori ukubiza inkonzo yobukho ye-Teams, kwaye akukho nto ishiya ibrawuza yakho ngaphandle kolo biza.",
+    "project": "Iprojekthi",
+    "source": "Ikhowudi yomthombo",
+    "issues": "Xela ingxaki",
+    "privacy": "Umgaqo-nkqubo wobumfihlo",
+    "licence": "Ilayisenisi ye-MIT",
+    "version": "Uguqulelo :version",
+    "website": "Iwebhusayithi",
+    "support": "Xhasa ukusasazwa",
+    "madeBy": "Kwenziwe nguStanislas Poisson (Zairakai)",
+    "profiles": "Ndifumane",
+    "footerTitle": "Malunga nombhali",
+    "footerText": "UStanislas Poisson, umphuhlisi we-fullstack ophezulu, wakha indawo yeZairakai ngokuvulekileyo kwaye uyikhowuda ngqo kwi-Twitch.",
+    "group": "Iqela leZairakai"
+  },
+  "debug": {
+    "title": "Irekhodi lokulungisa iimpazamo",
+    "record": "Rekhoda ilogi",
+    "on": "Irekhodi ivuliwe.",
+    "off": "Ilogi icinyiwe. Akukho nto irekhodwayo.",
+    "clear": "Cima",
+    "empty": "Akukabikho nto irekhodiweyo okwangoku."
+  },
+  "appearance": {
+    "title": "Ukubonakala",
+    "help": "Imibala, umahluko wokukhanya, intshukumo kunye nombhalo, ukuze ubone kwaye ufunde kakuhle. Iphepha ngalinye lesandiso lilandela ezi zikhetho.",
+    "themeLabel": "Umxholo",
+    "theme": {
+      "auto": "Landela inkqubo",
+      "light": "Kukhanya",
+      "dark": "Kumnyama"
+    },
+    "visionLabel": "Ukubona imibala",
+    "vision": {
+      "standard": "Okuqhelekileyo",
+      "red-green": "Ubumfama bemibala obubomvu-oluhlaza",
+      "blue-yellow": "Ubumfama bemibala obuluhlaza okwesibhakabhaka-mthubi",
+      "monochrome": "Akukho mbala"
+    },
+    "contrastLabel": "Umahluko wokukhanya",
+    "contrast": {
+      "auto": "Landela inkqubo",
+      "standard": "Okuqhelekileyo",
+      "high": "Phezulu"
+    },
+    "motionLabel": "Intshukumo",
+    "motion": {
+      "auto": "Landela inkqubo",
+      "reduce": "Incitshisiwe"
+    },
+    "scaleLabel": "Ubungakanani bombhalo",
+    "spacingLabel": "Isithuba sombhalo",
+    "spacing": {
+      "default": "Esiqhelekileyo",
+      "wide": "Banzi",
+      "wcag": "Ubuncinane be-WCAG 1.4.12",
+      "widest": "Banzi kakhulu"
+    },
+    "previewTitle": "Ukujonga kuqala",
+    "previewHelp": "Ngoku amaphepha abonakala ngezikhetho zakho. Utshintsho ngalunye luvela apha kwangoko.",
+    "previewText": "Esi sisiqendu somzekelo, sokuvavanya ubungakanani bombhalo kunye nesithuba phakathi kwezonka, amagama kunye nemigca.",
+    "previewLink": "Ikhonkco",
+    "previewPrimary": "Isenzo esiphambili",
+    "previewSecondary": "Esinye isenzo",
+    "palette": "Imibala",
+    "primary": "Eyintloko",
+    "success": "Impumelelo",
+    "warning": "Isilumkiso",
+    "error": "Impazamo",
+    "info": "Ulwazi",
+    "successText": "Umiselo lugcinwe.",
+    "warningText": "Isandiso siza kuvuliswa kwakhona.",
+    "errorText": "Ixabiso lingaphandle kobubanzi.",
+    "infoText": "Utshintsho lusebenza ngoko nangoko."
+  },
+  "status": {
+    "available": "Ikhona",
+    "busy": "Ixakekile",
+    "doNotDisturb": "Musa ukuphazamisa",
+    "beRightBack": "Ndiza kubuya kungekudala",
+    "away": "Akakho",
+    "offline": "Akadibanisiwe"
+  },
+  "schedule": {
+    "title": "Ishedyuli",
+    "help": "Imeko esetwa sisandiso kwi-Teams kwicandelo ngalinye losuku. NgoMgqibelo nangeCawa, imeko engaphandle kwamaxesha omsebenzi isebenza usuku lonke.",
+    "times": "Amaxesha",
+    "workStart": "Ukuqala kosuku",
+    "lunchStart": "Ukuqala kwekhefu lasemini",
+    "lunchEnd": "Ukuphela kwekhefu lasemini",
+    "workEnd": "Ukuphela kosuku",
+    "order": "Amaxesha amane kufuneka alandele ulandelelwano losuku.",
+    "statuses": "Iimeko",
+    "duringWork": "Ngexesha lomsebenzi",
+    "duringLunch": "Ngexesha lekhefu lasemini",
+    "afterWork": "Ngaphandle kwamaxesha omsebenzi nempelaveki",
+    "afterWorkHelp": "Isebenza phambi kokuqala kosuku, emva kokuphela kosuku, nosuku lonke NgoMgqibelo nangeCawa.",
+    "save": "Gcina",
+    "reset": "Setha kwakhona kwezingagqibekanga",
+    "resetDone": "Ixabiso elingagqibekanga libuyile.",
+    "errorFill": "Zalisa onke amaxesha amane.",
+    "errorOrder": "Amaxesha amane kufuneka alandele ulandelelwano losuku: ukuqala, ukuqala kwasemini, ukuphela kwasemini, ukuphela."
+  },
+  "popup": {
+    "off": "Inkqubo ezenzekelayo icinyiwe. I-Teams ihlala injalo.",
+    "accessNeeded": "Isandiso sidinga imvume yakho ukusebenza kwi-Teams (i-Firefox iyayibuza endaweni yokuyinika ekufakweni).",
+    "grantAccess": "Vumela ukufikelela kwi-Teams",
+    "accessGranted": "Ukufikelela kunikiwe: layisha kwakhona ithebhu yakho ye-Teams.",
+    "paused": "Imisiwe okwethutyana: kwenziwe utshintsho kwi-Teams. Isandiso siphinda siyithathe kutshintsho olulandelayo lweshedyuli, okanye ngoko nangoko ngoqhosha olungezantsi.",
+    "target": "Imeko yeshedyuli",
+    "lastApplied": "Imeko yokugqibela esetiweyo",
+    "token": "Iseshoni ye-Teams",
+    "captured": "ibanjiwe",
+    "notCaptured": "ayibanjwanga",
+    "resume": "Qhubeka nenkqubo ezenzekelayo",
+    "resumeSent": "Ukuqhubeka kuthunyelwe.",
+    "noTab": "Akukho thebhu ye-Teams evuliweyo.",
+    "debug": "Imowudi yokulungisa iimpazamo",
+    "configure": "Ishedyuli neesetingi"
+  }
+}
