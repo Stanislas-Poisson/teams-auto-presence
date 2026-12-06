@@ -54,7 +54,7 @@ describe(`the extension in ${browser}`, { timeout: 300_000 }, () => {
     assert.equal(await value('statusDuringWork'), 'busy')
     assert.equal(await value('statusDuringLunch'), 'away')
     assert.equal(await value('statusAfterWork'), 'offline')
-    assert.equal((await driver.findElements(By.css('header nav a'))).length, 4)
+    assert.equal((await driver.findElements(By.css('header nav a'))).length, 5)
   })
 
   test('the current view is marked for a screen reader', async () => {

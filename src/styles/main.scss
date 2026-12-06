@@ -216,6 +216,12 @@ fieldset.setting {
     align-items: center;
     grid-template-columns: var(--ext-columns);
     gap: mithril.get-spacing(sm);
+
+    // On a narrow screen, or at a high zoom, the label is above the field: nothing scrolls sideways.
+    @media (width <= 36rem) {
+      justify-content: stretch;
+      grid-template-columns: minmax(0, 1fr);
+    }
   }
 
   .field select,
