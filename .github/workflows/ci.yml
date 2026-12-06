@@ -92,7 +92,7 @@ jobs:
       - run: npm ci
 
       - name: Take the build
-        uses: actions/download-artifact@v7
+        uses: actions/download-artifact@v8
         with:
           name: dist
           path: dist/
@@ -132,7 +132,7 @@ jobs:
       - run: npm ci
 
       - name: Take the build that was checked and tested
-        uses: actions/download-artifact@v7
+        uses: actions/download-artifact@v8
         with:
           name: dist
           path: dist/
