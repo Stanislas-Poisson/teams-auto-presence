@@ -1,0 +1,617 @@
+@use 'sass:map';
+@use '@zairakai/mithril-scss' as mithril;
+@use '@zairakai/mithril-scss/components';
+@use 'appearance';
+@use 'themes';
+
+// The styles of the components and the light and dark tokens come from mithril-scss. What follows is what every page
+// of an extension needs, and it is the base of the accessibility of the pages.
+
+// The shape of a pill, from the shapes of the framework (the tokens of the components stop at the large ones).
+:root {
+  --ext-radius-full: #{mithril.px-to-rem(map.get(mithril.$shape-radius, full))};
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  display: flex;
+  justify-content: center;
+  margin: 0;
+  padding: mithril.get-spacing(lg) mithril.get-spacing(sm);
+  font-family:
+    system-ui,
+    -apple-system,
+    'Segoe UI',
+    sans-serif;
+  font-size: mithril.get-type(body-medium, size);
+  line-height: var(--ext-line-height, normal);
+  letter-spacing: var(--ext-letter-spacing, 0);
+  word-spacing: var(--ext-word-spacing, 0);
+  color: var(--on-background);
+  background: var(--background);
+}
+
+// The spacing of the letters is for scripts that have letters apart. In the ones that join them (Arabic and the scripts
+// written the same way) or draw a syllable as one block (the Indic scripts and those of South-East Asia), it breaks the
+// word: the spacing of the words and of the lines stays. The language of the page is on the root.
+body:lang(
+  ar,
+  fa,
+  ur,
+  ps,
+  sd,
+  ug,
+  ckb,
+  dv,
+  hi,
+  bn,
+  ta,
+  te,
+  mr,
+  gu,
+  kn,
+  ml,
+  pa,
+  or,
+  as,
+  ne,
+  si,
+  my,
+  km,
+  lo,
+  th
+) {
+  letter-spacing: 0;
+}
+
+.log {
+  max-block-size: mithril.px-to-rem(384px);
+  margin-block-start: mithril.get-spacing(sm);
+  padding: mithril.get-spacing(xs);
+  border: mithril.px-to-rem(1px) solid var(--zk-border, currentcolor);
+  font-family: ui-monospace, 'Cascadia Code', Consolas, monospace;
+  overflow: auto;
+
+  ol {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+
+  time {
+    opacity: 0.8;
+  }
+}
+
+// The page is one column; the header holds the name, and the views are the tabs under it.
+#app {
+  inline-size: 100%;
+  max-inline-size: mithril.px-to-rem(672px);
+}
+
+header {
+  margin-block-end: mithril.get-spacing(sm);
+
+  h1 {
+    margin: 0;
+    font-size: mithril.get-type(title-large, size);
+  }
+
+  .brand {
+    display: flex;
+    align-items: center;
+    gap: mithril.px-to-rem(12px);
+    margin-block-end: mithril.px-to-rem(12px);
+  }
+
+  .brand-icon {
+    inline-size: mithril.get-spacing(40);
+    block-size: mithril.get-spacing(40);
+    border-radius: var(--zk-radius);
+  }
+
+  nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: mithril.get-spacing(4);
+    border-block-end: mithril.px-to-rem(1px) solid var(--zk-border);
+
+    a {
+      padding: mithril.get-spacing(xs) mithril.px-to-rem(14px);
+      border-block-end: mithril.px-to-rem(3px) solid transparent;
+      border-radius: var(--zk-radius) var(--zk-radius) 0 0;
+      text-decoration: none;
+      color: inherit;
+
+      &:hover {
+        background: var(--zk-pressed);
+      }
+
+      // The current view is marked by a line and by the weight, not only by the colour.
+      &[aria-current='page'] {
+        border-block-end-color: var(--primary);
+        font-weight: 700;
+      }
+    }
+  }
+}
+
+// The view is a card.
+main {
+  padding: mithril.get-spacing(md);
+  border: mithril.px-to-rem(1px) solid var(--zk-border);
+  border-radius: var(--zk-radius-lg);
+  color: var(--on-surface);
+  background: var(--surface);
+  box-shadow: var(--zk-shadow-2);
+
+  h2 {
+    margin-block: 0 mithril.get-spacing(sm);
+    font-size: mithril.get-type(title-medium, size);
+  }
+
+  > p {
+    margin-block: 0 mithril.get-spacing(sm);
+    color: var(--zk-muted);
+  }
+}
+
+// A setting: its name and its control on one line, the explanation under them.
+.setting {
+  padding-block: mithril.px-to-rem(14px);
+  border-block-end: mithril.px-to-rem(1px) solid var(--zk-border);
+
+  &:last-of-type {
+    border-block-end: 0;
+  }
+
+  .field {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: mithril.get-spacing(sm);
+  }
+
+  label {
+    font-weight: 500;
+  }
+
+  .hint {
+    margin: mithril.px-to-rem(6px) 0 0;
+    font-size: mithril.get-type(body-small, size);
+    line-height: 1.4;
+    color: var(--zk-muted);
+  }
+}
+
+// A group of fields (the hours, the statuses): no frame of the browser, a title instead of the legend, and room between
+// the fields. A label and its field sit next to each other on a grid with a fixed width for the field.
+fieldset.setting {
+  // The label, then the field: a fixed width for each.
+  --ext-columns: #{mithril.px-to-rem(256px)} #{mithril.px-to-rem(192px)};
+
+  display: grid;
+  gap: mithril.get-spacing(xs);
+  min-inline-size: 0;
+  margin: 0;
+  padding-inline: 0;
+  border-block-start: 0;
+  border-inline: 0;
+
+  legend {
+    margin-block-end: mithril.get-spacing(xs);
+    padding: 0;
+    font-size: mithril.get-type(title-small, size);
+    font-weight: 600;
+  }
+
+  .field {
+    display: grid;
+    justify-content: start;
+    align-items: center;
+    grid-template-columns: var(--ext-columns);
+    gap: mithril.get-spacing(sm);
+  }
+
+  .field select,
+  .field input {
+    inline-size: 100%;
+  }
+
+  .hint {
+    margin-block-start: mithril.get-spacing(4);
+  }
+}
+
+// The popup: one narrow column of blocks, the state as rows of a name and a value.
+main.popup {
+  display: grid;
+  gap: mithril.get-spacing(sm);
+  inline-size: mithril.px-to-rem(320px);
+
+  h1 {
+    margin: 0;
+    font-size: mithril.get-type(title-medium, size);
+  }
+
+  > p {
+    margin: 0;
+  }
+
+  // The banner that asks for the access to Teams.
+  > div {
+    display: grid;
+    gap: mithril.get-spacing(xs);
+  }
+
+  dl {
+    display: grid;
+    gap: mithril.get-spacing(4);
+    margin: 0;
+  }
+
+  dl > div {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    gap: mithril.get-spacing(sm);
+    padding-block: mithril.get-spacing(4);
+    border-block-end: mithril.px-to-rem(1px) solid var(--zk-border);
+
+    &:last-child {
+      border-block-end: 0;
+    }
+  }
+
+  dt {
+    color: var(--zk-muted);
+  }
+
+  dd {
+    margin: 0;
+    text-align: end;
+  }
+}
+
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: mithril.get-spacing(xs);
+  margin-block-start: mithril.get-spacing(sm);
+}
+
+input[type='number'],
+input[type='time'],
+select {
+  min-block-size: mithril.px-to-rem(36px);
+  padding: mithril.px-to-rem(6px) mithril.px-to-rem(10px);
+  border: mithril.px-to-rem(1px) solid var(--zk-border-strong);
+  border-radius: var(--zk-radius);
+  font: inherit;
+  color: inherit;
+  background: var(--surface);
+}
+
+input[type='number'] {
+  inline-size: mithril.px-to-rem(96px);
+}
+
+button {
+  min-block-size: mithril.px-to-rem(36px);
+  padding: mithril.get-spacing(xs) mithril.get-spacing(sm);
+  border: mithril.px-to-rem(1px) solid var(--zk-border-strong);
+  border-radius: var(--zk-radius);
+  font: inherit;
+  color: inherit;
+  background: var(--surface);
+  cursor: pointer;
+
+  &:hover {
+    background: var(--zk-pressed);
+  }
+}
+
+// A switch built on a checkbox: no image, and it keeps the semantics of the checkbox.
+.switch {
+  position: relative;
+  flex-shrink: 0;
+  inline-size: mithril.px-to-rem(42px);
+  block-size: mithril.get-spacing(md);
+  border: mithril.px-to-rem(1px) solid var(--zk-border-strong);
+  border-radius: var(--ext-radius-full);
+  background: var(--zk-border-strong);
+  transition: background var(--zk-duration) var(--zk-easing);
+  cursor: pointer;
+  appearance: none;
+
+  &::before {
+    content: '';
+    position: absolute;
+    inset-block-start: mithril.px-to-rem(1px);
+    inset-inline-start: mithril.px-to-rem(1px);
+    inline-size: calc(#{mithril.get-spacing(md)} - #{mithril.get-spacing(4)});
+    block-size: calc(#{mithril.get-spacing(md)} - #{mithril.get-spacing(4)});
+    border-radius: 50%;
+    background: var(--surface);
+    transition: transform var(--zk-duration) var(--zk-easing);
+  }
+
+  &:checked {
+    border-color: var(--primary);
+    background: var(--primary);
+
+    &::before {
+      background: var(--on-primary);
+      transform: translateX(#{mithril.px-to-rem(18px)});
+    }
+
+    // The knob starts at the right in a right-to-left page: it moves to the left.
+    [dir='rtl'] &::before {
+      transform: translateX(#{mithril.px-to-rem(-18px)});
+    }
+  }
+}
+
+// The preview of the appearance: the same controls and states as the pages, under the current choices.
+.preview {
+  margin-block-start: mithril.get-spacing(sm);
+  padding: mithril.get-spacing(sm);
+  border: mithril.px-to-rem(1px) dashed var(--zk-border-strong);
+  border-radius: var(--zk-radius-lg);
+
+  h3 {
+    margin-block: 0 mithril.get-spacing(4);
+    font-size: mithril.get-type(title-small, size);
+  }
+
+  .hint {
+    margin: 0 0 mithril.px-to-rem(12px);
+    font-size: mithril.get-type(body-small, size);
+    color: var(--zk-muted);
+  }
+
+  > p {
+    margin-block: 0 mithril.px-to-rem(12px);
+  }
+
+  .preview-actions {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: mithril.px-to-rem(12px);
+  }
+
+  button.preview-main {
+    border-color: var(--primary);
+    color: var(--on-primary);
+    background: var(--primary);
+  }
+}
+
+.palette {
+  display: flex;
+  flex-wrap: wrap;
+  gap: mithril.get-spacing(xs);
+  margin: 0 0 mithril.px-to-rem(12px);
+  padding: 0;
+  list-style: none;
+}
+
+// A state: the colour is on the symbol and the border, the word is in the normal text colour.
+.chip,
+.notice {
+  --state: var(--primary);
+
+  &.state-success {
+    --state: var(--zk-success);
+  }
+
+  &.state-warning {
+    --state: var(--zk-warning);
+  }
+
+  &.state-error {
+    --state: var(--error);
+  }
+
+  &.state-info {
+    --state: var(--zk-info);
+  }
+}
+
+.chip {
+  display: inline-flex;
+  align-items: center;
+  gap: mithril.px-to-rem(6px);
+  padding: mithril.get-spacing(4) mithril.px-to-rem(12px) mithril.get-spacing(4)
+    mithril.get-spacing(4);
+  border: mithril.px-to-rem(2px) solid var(--state);
+  border-radius: var(--ext-radius-full);
+  font-size: mithril.get-type(body-medium, size);
+}
+
+.symbol {
+  display: inline-flex;
+  flex-shrink: 0;
+  justify-content: center;
+  align-items: center;
+  inline-size: mithril.get-spacing(md);
+  block-size: mithril.get-spacing(md);
+  font-size: mithril.px-to-rem(18px);
+  line-height: 1;
+}
+
+.notices {
+  display: grid;
+  gap: mithril.get-spacing(xs);
+}
+
+.notice {
+  display: flex;
+  align-items: flex-start;
+  gap: mithril.px-to-rem(10px);
+  margin: 0;
+  padding: mithril.px-to-rem(10px) mithril.px-to-rem(12px);
+  border: mithril.px-to-rem(1px) solid var(--state);
+  border-inline-start-width: mithril.px-to-rem(5px);
+  border-radius: var(--zk-radius);
+  background: color-mix(in srgb, var(--state) 10%, var(--surface));
+}
+
+// Text for a screen reader that the page does not show.
+.visually-hidden {
+  position: absolute;
+  inline-size: mithril.px-to-rem(1px);
+  block-size: mithril.px-to-rem(1px);
+  margin: mithril.px-to-rem(-1px);
+  padding: 0;
+  border: 0;
+  white-space: nowrap;
+  clip-path: inset(50%);
+  overflow: hidden;
+}
+
+// A link in a list is a target of at least 24 px (WCAG 2.5.8), whatever the size of the text.
+main ul a {
+  display: inline-block;
+  min-block-size: mithril.px-to-rem(24px);
+  padding-block: mithril.get-spacing(2);
+}
+
+// A link shown as a badge: a pill with a border, a target of 24 px at least, and no colour of its own.
+.badges {
+  display: flex;
+  flex-wrap: wrap;
+  gap: mithril.get-spacing(4);
+  margin: 0 0 mithril.get-spacing(sm);
+  padding: 0;
+  list-style: none;
+}
+
+.badge {
+  --badge-bg: var(--surface);
+  --badge-fg: var(--on-surface);
+
+  display: inline-flex;
+  align-items: center;
+  gap: mithril.px-to-rem(7px);
+  min-block-size: mithril.px-to-rem(30px);
+  padding: mithril.px-to-rem(3px) mithril.px-to-rem(14px);
+  border: mithril.px-to-rem(1px) solid var(--zk-border-strong);
+  border-radius: var(--ext-radius-full);
+  font-size: mithril.get-type(body-medium, size);
+  text-decoration: none;
+  color: var(--badge-fg);
+  background: var(--badge-bg);
+
+  svg {
+    flex-shrink: 0;
+  }
+
+  &:hover {
+    filter: brightness(1.12);
+  }
+}
+
+// The colours of the services are theirs; the text colour is chosen for a contrast of 4.5 at least.
+.badge-github {
+  --badge-bg: #181717;
+  --badge-fg: #fff;
+}
+
+.badge-gitlab {
+  --badge-bg: #fc6d26;
+  --badge-fg: #1a1a1a;
+}
+
+.badge-linkedin {
+  --badge-bg: #0a66c2;
+  --badge-fg: #fff;
+}
+
+.badge-twitch {
+  --badge-bg: #772ce8;
+  --badge-fg: #fff;
+}
+
+.badge-linktree {
+  --badge-bg: #43e55e;
+  --badge-fg: #1a1a1a;
+}
+
+.badge-support {
+  --badge-bg: #ff5a5f;
+  --badge-fg: #1a1a1a;
+}
+
+.badge-website {
+  --badge-bg: #f4efe6;
+  --badge-fg: #161310;
+}
+
+// The links of the project take the colours of the states, like the preview of the appearance.
+.badge-source,
+.badge-issues,
+.badge-privacy {
+  border-color: var(--state);
+  background: color-mix(in srgb, var(--state) 12%, var(--surface));
+
+  svg {
+    color: var(--state);
+  }
+}
+
+.badge-source {
+  --state: var(--primary);
+}
+
+.badge-issues {
+  --state: var(--zk-warning);
+}
+
+.badge-privacy {
+  --state: var(--zk-info);
+}
+
+.about-footer {
+  margin-block-start: mithril.get-spacing(md);
+  padding-block-start: mithril.get-spacing(sm);
+  border-block-start: mithril.px-to-rem(1px) solid var(--zk-border);
+
+  h3 {
+    margin-block: 0 mithril.get-spacing(xs);
+    font-size: mithril.get-type(body-medium, size);
+  }
+
+  p {
+    margin-block: 0 mithril.px-to-rem(12px);
+  }
+
+  .hint {
+    margin-block: mithril.px-to-rem(12px) 0;
+    font-size: mithril.get-type(body-small, size);
+    color: var(--zk-muted);
+  }
+}
+
+// The main area takes the focus by the script when a view changes, not by the user: no ring around the page.
+main[tabindex='-1']:focus {
+  outline: none;
+}
+
+:focus-visible {
+  outline: mithril.px-to-rem(3px) solid var(--primary);
+  outline-offset: mithril.get-spacing(2);
+}
+
+// The ring of a time field: its parts (hours, minutes) are what the keyboard stops on, and the field itself is not
+// "focus-visible" for the browser, so the ring follows :focus-within.
+main input[type='time']:focus-within {
+  outline: mithril.px-to-rem(3px) solid var(--primary);
+  outline-offset: mithril.get-spacing(2);
+}

@@ -8,14 +8,18 @@ indent_style = space
 insert_final_newline = true
 trim_trailing_whitespace = true
 
-[*.py]
-indent_size = 4
-max_line_length = 88
+# Google JavaScript Style Guide: 80 columns
+[*.{cjs,cts,js,mjs,mts,ts}]
+max_line_length = 80
 
-[*.{sh,bash}]
+# Google Shell Style Guide: 2 spaces, 80 columns
+[*.{bash,bats,sh}]
 indent_size = 2
 max_line_length = 80
 
 [*.md]
 trim_trailing_whitespace = false
-max_line_length = 120
+indent_size = unset
+
+[{Makefile,*.mk}]
+indent_style = tab

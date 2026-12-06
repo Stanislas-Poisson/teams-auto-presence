@@ -1,0 +1,142 @@
+{
+  "ext": {
+    "name": "Teams Auto Presence",
+    "description": "Change votre présence Microsoft Teams selon un horaire : travail, pause déjeuner et hors horaires."
+  },
+  "options": {
+    "title": "Réglages",
+    "enabled": "Activée",
+    "enabledHelp": "Coupe l'automatisation sans supprimer l'extension. Teams reste tel quel.",
+    "language": "Langue",
+    "languageAuto": "Suivre le navigateur",
+    "languageUnreviewed": "Cette traduction n'a pas été relue par une personne qui parle la langue. Elle peut contenir des erreurs.",
+    "languageReport": "Signaler une erreur",
+    "languageEdit": "Corriger dans le fichier",
+    "debug": "Journal de débogage",
+    "debugHelp": "Garde un journal de ce que l'extension fait sur Teams, affiché dans la vue Journal de débogage, et écrit plus de détails dans la console de la page Teams. Désactivé par défaut.",
+    "saved": "Enregistré.",
+    "navigation": "Sections des réglages",
+    "about": "À propos"
+  },
+  "about": {
+    "text": "Change votre présence Microsoft Teams selon un horaire, pour que votre statut suive votre journée. Elle lit en mémoire le jeton de session de Teams pour appeler le service de présence de Teams, et rien ne quitte votre navigateur en dehors de cet appel.",
+    "project": "Projet",
+    "source": "Code source",
+    "issues": "Signaler un problème",
+    "privacy": "Politique de confidentialité",
+    "licence": "Licence MIT",
+    "version": "Version :version",
+    "website": "Site web",
+    "support": "Soutenir le stream",
+    "madeBy": "Fait par Stanislas Poisson (Zairakai)",
+    "profiles": "Me retrouver",
+    "footerTitle": "À propos de l'auteur",
+    "footerText": "Stanislas Poisson, développeur fullstack senior, construit l'écosystème Zairakai en public et le code en direct sur Twitch.",
+    "group": "Le groupe Zairakai"
+  },
+  "debug": {
+    "title": "Journal de débogage",
+    "record": "Enregistrer le journal",
+    "on": "Le journal est activé.",
+    "off": "Le journal est désactivé. Rien n'est enregistré.",
+    "clear": "Effacer",
+    "empty": "Rien n'a encore été journalisé."
+  },
+  "appearance": {
+    "title": "Apparence",
+    "help": "Couleurs, contraste, mouvement et texte, pour la façon dont vous voyez et lisez le mieux. Chaque page de l'extension suit ces choix.",
+    "themeLabel": "Thème",
+    "theme": {
+      "auto": "Suivre le système",
+      "light": "Clair",
+      "dark": "Sombre"
+    },
+    "visionLabel": "Vision des couleurs",
+    "vision": {
+      "standard": "Standard",
+      "red-green": "Daltonisme rouge-vert",
+      "blue-yellow": "Daltonisme bleu-jaune",
+      "monochrome": "Sans couleur"
+    },
+    "contrastLabel": "Contraste",
+    "contrast": {
+      "auto": "Suivre le système",
+      "standard": "Standard",
+      "high": "Élevé"
+    },
+    "motionLabel": "Mouvement",
+    "motion": {
+      "auto": "Suivre le système",
+      "reduce": "Réduit"
+    },
+    "scaleLabel": "Taille du texte",
+    "spacingLabel": "Espacement du texte",
+    "spacing": {
+      "default": "Habituel",
+      "wide": "Large",
+      "wcag": "Minimum de WCAG 1.4.12",
+      "widest": "Très large"
+    },
+    "previewTitle": "Aperçu",
+    "previewHelp": "Ce que donnent les pages avec vos choix. Chaque changement se voit ici tout de suite.",
+    "previewText": "Ceci est un paragraphe d'exemple, pour juger la taille du texte et l'espace entre les lettres, les mots et les lignes.",
+    "previewLink": "Un lien",
+    "previewPrimary": "Action principale",
+    "previewSecondary": "Autre action",
+    "palette": "Couleurs",
+    "primary": "Principale",
+    "success": "Réussite",
+    "warning": "Avertissement",
+    "error": "Erreur",
+    "info": "Information",
+    "successText": "Le réglage est enregistré.",
+    "warningText": "L'extension va se recharger.",
+    "errorText": "La valeur est hors limites.",
+    "infoText": "Le changement s'applique tout de suite."
+  },
+  "status": {
+    "available": "Disponible",
+    "busy": "Occupé",
+    "doNotDisturb": "Ne pas déranger",
+    "beRightBack": "De retour dans un instant",
+    "away": "Absent",
+    "offline": "Hors ligne"
+  },
+  "schedule": {
+    "title": "Horaire",
+    "help": "Le statut que l'extension applique sur Teams pour chaque moment de la journée. Le samedi et le dimanche, le statut hors horaires s'applique toute la journée.",
+    "times": "Heures",
+    "workStart": "Début de journée",
+    "lunchStart": "Début de la pause déjeuner",
+    "lunchEnd": "Fin de la pause déjeuner",
+    "workEnd": "Fin de journée",
+    "order": "Les quatre heures doivent suivre l'ordre de la journée.",
+    "statuses": "Statuts",
+    "duringWork": "Pendant le travail",
+    "duringLunch": "Pendant la pause déjeuner",
+    "afterWork": "Hors horaires et week-end",
+    "afterWorkHelp": "Appliqué avant le début de journée, après la fin de journée, et toute la journée le samedi et le dimanche.",
+    "save": "Enregistrer",
+    "reset": "Rétablir les valeurs par défaut",
+    "resetDone": "Les valeurs par défaut sont rétablies.",
+    "errorFill": "Renseignez les quatre heures.",
+    "errorOrder": "Les quatre heures doivent suivre l'ordre de la journée : début, début de pause, fin de pause, fin."
+  },
+  "popup": {
+    "off": "L'automatisation est coupée. Teams reste tel quel.",
+    "accessNeeded": "L'extension a besoin de votre autorisation pour travailler sur Teams (Firefox la demande au lieu de l'accorder à l'installation).",
+    "grantAccess": "Autoriser l'accès à Teams",
+    "accessGranted": "Accès accordé : rechargez votre onglet Teams.",
+    "paused": "En pause : un changement a été fait dans Teams. L'extension reprend au prochain changement d'horaire, ou tout de suite avec le bouton ci-dessous.",
+    "target": "Statut de l'horaire",
+    "lastApplied": "Dernier statut appliqué",
+    "token": "Session Teams",
+    "captured": "capturée",
+    "notCaptured": "non capturée",
+    "resume": "Reprendre l'automatisation",
+    "resumeSent": "Reprise envoyée.",
+    "noTab": "Aucun onglet Teams n'est ouvert.",
+    "debug": "Mode débogage",
+    "configure": "Horaire et réglages"
+  }
+}

@@ -1,0 +1,20 @@
+@use 'sass:map';
+@use '@zairakai/mithril-scss' as mithril;
+@use '@zairakai/mithril-scss/components' as components;
+
+// A theme built on light or dark, for the tokens of mithril-scss it changes (HOWTO.md#the-themes):
+// @include theme('ocean', dark, (primary: #4dd0e1, surface: #0b1d26));
+@mixin theme($id, $base, $tokens: ()) {
+  // More specific than the tokens of the base, so that the theme wins without `!important`.
+  :root[data-skin='#{$id}'][data-theme='#{$base}'] {
+    $resolved: $tokens;
+
+    @if $base == dark {
+      $resolved: map.merge(components.$dark-theme, $tokens);
+    }
+
+    @include mithril.generate-theme($resolved, $base);
+
+    color-scheme: $base;
+  }
+}

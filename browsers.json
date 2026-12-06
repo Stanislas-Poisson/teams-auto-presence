@@ -1,0 +1,10 @@
+{
+  "chromium": {
+    "label": "Chrome, Edge, Brave and Opera",
+    "manifest": "manifests/chromium.json"
+  },
+  "firefox": {
+    "label": "Firefox",
+    "manifest": "manifests/firefox.json"
+  }
+}
