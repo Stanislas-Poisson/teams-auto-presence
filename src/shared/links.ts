@@ -1,6 +1,6 @@
-// The address of the repository where a translation is reported or corrected: the one of GitHub, set by scripts/init.sh.
-// It is empty when the project is not on GitHub or has no repository: the notice of a translation that nobody checked
-// then has no link (the forms of an issue and the edit of a file are the ones of GitHub).
+// The address of the repository where a translation is reported or corrected: the one of GitHub.
+// When it is empty, the notice of a translation that nobody checked has no link (the forms of an issue and the edit of a
+// file are the ones of GitHub).
 export const TRANSLATION_REPOSITORY =
   'https://github.com/Stanislas-Poisson/teams-auto-presence'
 

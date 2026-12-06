@@ -14,6 +14,59 @@ make build      # one build per browser of browsers.json, in dist/<browser>/
 Load `dist/<browser>/` unpacked: `chrome://extensions` (Developer mode, then Load unpacked) in Chrome, Edge, Brave and
 Opera, or `about:debugging` (This Firefox, then Load Temporary Add-on, and pick the `manifest.json`) in Firefox.
 
+## Architecture
+
+The extension reads the `x-skypetoken` header of the requests that Teams makes itself, then calls
+`PUT /ups/global/v1/me/forceavailability/` with it: there is no Azure AD or app registration to set up. A content script of the isolated world gets its own copy of `fetch`: wrapping it there never sees the requests of the
+page. The script that watches the requests (`src/content/main.ts`) is therefore declared with `"world": "MAIN"`, and runs
+in the page itself. It has no `chrome.*` API: the settings and the actions of the popup reach it through
+`src/content/bridge.ts` (isolated world, with `chrome.storage` and `chrome.runtime`), which passes them with
+`window.postMessage`, under the name `teams-auto-presence`.
+
+```mermaid
+flowchart LR
+    A["options and popup<br/>(schedule, statuses, actions)"]
+    B["content/bridge.ts<br/>(isolated world)"]
+    C["content/main.ts<br/>(world MAIN)<br/>requests, schedule, presence API"]
+
+    A <-->|chrome.storage| B
+    B <-->|postMessage| C
+```
+
+The logic is written once, in TypeScript, and tested without a browser: `src/shared/presence.ts` (the schedule, the
+statuses, the call) and `src/content/presence.ts` (the state of a Teams page). The options page and the Teams page use
+the same code, so there is no copy to keep in step.
+
+### The folders
+
+| Folder | What is in it |
+| :--- | :--- |
+| `src/content` | `main.ts` (the page of Teams), `bridge.ts` (the isolated world) and `presence.ts` (the state of a page). Built apart, one file each, because a content script cannot import a module. |
+| `src/options`, `src/popup` | The pages, in Vue with `@zairakai/vue-components` and `@zairakai/mithril-scss`. |
+| `src/shared` | The schedule and the statuses (`presence.ts`), the settings, the storage, the translations and the debug log. |
+| `src/stores` | The Pinia stores: the settings, the log and the state of the presence. |
+| `src/locales` | The texts, one nested file for each language, and the list of the languages. |
+| `manifests`, `browsers.json` | The manifest, and what each browser changes in it. |
+| `tests` | `unit` (Vitest) and `e2e` (a real browser, with axe, and a fake Teams page). |
+| `store-assets` | The images and the texts of the store listings. |
+
+### The icons and the store visuals
+
+The logo is an SVG file in `store-assets/svg/`. One script renders it to the PNG files of `public/icons/` and
+`store-assets/`:
+
+```sh
+pip install cairosvg pillow
+python3 store-assets/render.py
+```
+
+The screenshots and the promotional images of the listing are made by `store-assets/build-listing.mjs`, from the build
+of the extension (`make build` first) in a headless Chrome:
+
+```sh
+node store-assets/build-listing.mjs
+```
+
 ## Check it
 
 | Command | What it checks |
@@ -134,8 +187,8 @@ wants them:
 A name is made of letters, digits, `_`, `@` and `-`. The code of a file is the one of the browsers, with an underscore
 (`en_GB`, `pt_BR`, `zh_CN`).
 
-The template has English, the language of the stores: an extension that is published has one language, and gets the
-others when somebody translates it.
+English is the default language, the one of the stores. The others are translations: only English and French were checked by
+a person, and the list (`languages.ts`) marks the rest as not checked.
 
 - **Translator**: the pages read the texts with `t('path')` from `src/shared/i18n.ts`, which is
   [`@zairakai/js-i18n`](https://www.npmjs.com/package/@zairakai/js-i18n) over the files above: a replacement is written
@@ -165,8 +218,8 @@ The build checks the languages (`tools/locales.mjs`) and stops with the list of 
   `` `appearance.${key}` ``), so that no text ships for nothing.
 
 A language that lacks some texts is not an error: the build warns and lists them, and the extension shows them in the
-default language. The notice links to the form of a translation issue and to the file on GitHub: `scripts/init.sh` sets
-the address of the repository (`TRANSLATION_URL`) when the project is on GitHub, and the notice has no link otherwise.
+default language. The notice links to the form of a translation issue and to the file on GitHub: the address of the repository is
+`TRANSLATION_REPOSITORY` in `src/shared/links.ts`, and the notice has no link when it is empty.
 
 ## The themes
 

@@ -16,7 +16,7 @@ Only the latest version of this extension receives security updates.
 | Channel | Description | Contact / Link |
 | :--- | :--- | :--- |
 | **Issues** | For non-sensitive issues (bugs, public vulnerabilities). | [Open Issue][issues] |
-| **Email** | Private contact, for a vulnerability. | `stanislas.p@the-white-rabbits.fr` |
+| **Email** | Private contact, for a vulnerability. | `contact@stanislas-poisson.fr` |
 
 Please **do not disclose vulnerabilities publicly** until they have been reviewed.
 
@@ -28,7 +28,7 @@ Please **do not disclose vulnerabilities publicly** until they have been reviewe
 | :--- | :--- |
 | **Permissions** | The manifest asks for the least: what the extension does not use is not requested. |
 | **Code** | No remote code: everything that runs is in the package. Strict TypeScript and ESLint. |
-| **Data** | The settings stay in the storage of the browser; nothing is sent anywhere. |
+| **Data** | The settings stay in the storage of the browser. The only call that leaves it is the one to the presence service of Teams. |
 | **Supply chain** | Dependencies are updated and audited automatically; commits and tags are signed. |
 | **CI** | The quality gate, the tests in a real browser and the zips are made by the pipeline. |
 

@@ -13,10 +13,8 @@
 A Chrome, Edge, Brave, Opera and Firefox extension (Manifest V3) that switches your Teams presence status (Available,
 Busy, Away, Offline, Do not disturb, Be right back) on a schedule: start of day, lunch break, end of day, weekend.
 
-> This extension captures a Teams session token (in memory, never stored or sent anywhere other than Microsoft's own
-> presence API) and changes the status your colleagues see based on a schedule rather than your actual activity. See
-> [PRIVACY.md](PRIVACY.md) for the full detail of what is read and stored, and use it in line with your organization's
-> policies.
+> It changes the status your colleagues see based on a schedule rather than your activity: use it in line with your
+> organization's policies. What it reads and stores is in [PRIVACY.md](PRIVACY.md).
 
 ## Install
 
@@ -34,91 +32,24 @@ From a release, or from the sources:
    grant the permission to work on Teams at install: open the popup and click **Allow access to Teams**, then reload
    your Teams tab.
 
-## Configuration
+## Use
 
-Everything is set in the extension, no file to edit.
+Everything is set in the extension, no file to edit, in 129 languages (English and French checked by a person, the others
+marked as not checked).
 
-- **Options** (right-click the toolbar icon, then **Options**):
-  - **Schedule**: four times (start of day, lunch break start and end, end of day) and the status of each part of the
-    day (during work, during the lunch break, outside hours and weekend).
-  - **Settings**: turn the automation off without removing the extension, the language (English, French and Arabic), the debug
-    log.
-  - **Appearance**: theme, colour vision modes, contrast, movement, size and spacing of the text.
-  - **Debug log**: what the extension did on Teams, with times.
-- **Popup** (left-click the toolbar icon): the status of the schedule, the last status set, whether a Teams session was
-  captured, **Resume the automation** (after a change made by hand in Teams, to take over at once instead of at the next
-  change of the schedule), and the debug switch. Once the debug mode is on, the console of the Teams tab (F12) shows
-  every intercepted request and call, with a time. Turn it off when done.
+- **Options** (right-click the toolbar icon, then **Options**): the schedule (four times and a status for each part of the
+  day), the settings, the appearance (theme, colour vision, contrast, movement, text size and spacing) and the debug log.
+- **Popup** (left-click the icon): the status of the schedule, the last status set, and **Resume the automation** after a
+  change made by hand in Teams.
 
-## Behavior
-
-- Every 60 seconds, the status of the schedule is applied again, without trusting a local cache: Teams can silently
-  override a forced status.
-- Every 90 seconds, a small mouse move keeps Teams from going to "Away" by itself.
-- A status that you set by hand in Teams pauses the automation, as long as the status of the schedule stays the same.
-  It takes over by itself at the next change of the schedule, or at once with **Resume the automation**.
-- Before the start and after the end of the day, and all day on Saturday and Sunday, the "outside hours" status applies.
-
-The extension reads the `x-skypetoken` header of the requests that Teams makes itself, then calls
-`PUT /ups/global/v1/me/forceavailability/` with it. There is no Azure AD or app registration to set up.
-
-## Architecture
-
-A content script of the isolated world gets its own copy of `fetch`: wrapping it there never sees the requests of the
-page. The script that watches the requests (`src/content/main.ts`) is therefore declared with `"world": "MAIN"`, and runs
-in the page itself. It has no `chrome.*` API: the settings and the actions of the popup reach it through
-`src/content/bridge.ts` (isolated world, with `chrome.storage` and `chrome.runtime`), which passes them with
-`window.postMessage`, under the name `teams-auto-presence`.
-
-```mermaid
-flowchart LR
-    A["options and popup<br/>(schedule, statuses, actions)"]
-    B["content/bridge.ts<br/>(isolated world)"]
-    C["content/main.ts<br/>(world MAIN)<br/>requests, schedule, presence API"]
-
-    A <-->|chrome.storage| B
-    B <-->|postMessage| C
-```
-
-The logic is written once, in TypeScript, and tested without a browser: `src/shared/presence.ts` (the schedule, the
-statuses, the call) and `src/content/presence.ts` (the state of a Teams page). The options page and the Teams page use
-the same code, so there is no copy to keep in step.
+The status of the schedule is applied again every 60 seconds, and a small mouse move every 90 seconds keeps Teams from going
+"Away". A status that you set by hand in Teams pauses the automation until the next change of the schedule, or until you
+resume it. Outside the day, and all day on Saturday and Sunday, the "outside hours" status applies.
 
 ## Develop
 
-Everything runs in the Node image through `make`, never on the host. The [HOWTO](HOWTO.md) says how to check, test and
-release; `make help` lists the commands.
-
-| Folder | What is in it |
-| :--- | :--- |
-| `src/content` | `main.ts` (the page of Teams), `bridge.ts` (the isolated world) and `presence.ts` (the state of a page). Built apart, one file each, because a content script cannot import a module. |
-| `src/options`, `src/popup` | The pages, in Vue with `@zairakai/vue-components` and `@zairakai/mithril-scss`. |
-| `src/shared` | The schedule and the statuses (`presence.ts`), the settings, the storage, the translations and the debug log. |
-| `src/stores` | The Pinia stores: the settings, the log and the state of the presence. |
-| `src/locales` | The texts, one nested file for each language, and the list of the languages. |
-| `manifests`, `browsers.json` | The manifest, and what each browser changes in it. |
-| `tests` | `unit` (Vitest) and `e2e` (a real browser, with axe, and a fake Teams page). |
-| `store-assets` | The images and the texts of the store listings. |
-
-<details>
-<summary>Rebuilding the icons and the store visuals</summary>
-
-The logo is an SVG file in `store-assets/svg/`. One script renders it to the PNG files of `public/icons/` and
-`store-assets/`:
-
-```sh
-pip install cairosvg pillow
-python3 store-assets/render.py
-```
-
-The screenshots and the promotional images of the listing are made by `store-assets/build-listing.mjs`, from the build
-of the extension (`make build` first) in a headless Chrome:
-
-```sh
-node store-assets/build-listing.mjs
-```
-
-</details>
+Everything runs through `make`, in the Node image. How to build, test, add a language and release is in the
+[HOWTO](HOWTO.md); how the extension is made is in [its architecture](HOWTO.md#architecture).
 
 ## Privacy
 
