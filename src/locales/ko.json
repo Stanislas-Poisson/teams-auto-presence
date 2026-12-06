@@ -1,0 +1,142 @@
+{
+  "ext": {
+    "name": "Teams: 자동 상태",
+    "description": "Microsoft Teams 상태를 일정에 따라 전환합니다: 근무, 점심시간, 근무 시간 외."
+  },
+  "options": {
+    "title": "설정",
+    "enabled": "사용",
+    "enabledHelp": "확장 프로그램을 제거하지 않고 자동화를 끕니다. Teams는 그대로 유지됩니다.",
+    "language": "언어",
+    "languageAuto": "브라우저 따르기",
+    "languageUnreviewed": "이 번역은 해당 언어를 쓰는 사람이 검토하지 않았습니다. 오류가 있을 수 있습니다.",
+    "languageReport": "오류 신고",
+    "languageEdit": "파일에서 수정",
+    "debug": "디버그 로그",
+    "debugHelp": "확장 프로그램이 Teams에서 하는 일의 로그를 보관하고, 디버그 로그 보기에 표시하며, Teams 페이지의 콘솔에 더 자세한 내용을 기록합니다. 기본값은 꺼짐입니다.",
+    "saved": "저장했습니다.",
+    "navigation": "설정 섹션",
+    "about": "정보"
+  },
+  "about": {
+    "text": "Microsoft Teams 상태를 일정에 따라 전환하여 상태가 하루를 따르도록 합니다. 메모리에서 Teams 세션 토큰을 읽어 Teams 상태 서비스를 호출하며, 그 호출 외에는 브라우저에서 나가는 것이 없습니다.",
+    "project": "프로젝트",
+    "source": "소스 코드",
+    "issues": "문제 신고",
+    "privacy": "개인정보 처리방침",
+    "licence": "MIT 라이선스",
+    "version": "버전 :version",
+    "website": "웹사이트",
+    "support": "스트림 후원",
+    "madeBy": "제작: Stanislas Poisson (Zairakai)",
+    "profiles": "찾아보기",
+    "footerTitle": "작성자 소개",
+    "footerText": "시니어 fullstack 개발자 Stanislas Poisson은 Zairakai 생태계를 공개적으로 구축하며 그 코드를 Twitch에서 라이브로 작성합니다.",
+    "group": "Zairakai 그룹"
+  },
+  "debug": {
+    "title": "디버그 로그",
+    "record": "로그 기록",
+    "on": "로그가 켜져 있습니다.",
+    "off": "로그가 꺼져 있습니다. 아무것도 기록되지 않습니다.",
+    "clear": "지우기",
+    "empty": "아직 기록된 것이 없습니다."
+  },
+  "appearance": {
+    "title": "모양",
+    "help": "색상, 대비, 움직임, 텍스트를 조정해 가장 잘 보고 읽을 수 있게 합니다. 확장 프로그램의 모든 페이지가 이 선택을 따릅니다.",
+    "themeLabel": "테마",
+    "theme": {
+      "auto": "시스템 따르기",
+      "light": "밝게",
+      "dark": "어둡게"
+    },
+    "visionLabel": "색 인식",
+    "vision": {
+      "standard": "표준",
+      "red-green": "적록 색각 이상",
+      "blue-yellow": "청황 색각 이상",
+      "monochrome": "색 없음"
+    },
+    "contrastLabel": "대비",
+    "contrast": {
+      "auto": "시스템 따르기",
+      "standard": "표준",
+      "high": "높음"
+    },
+    "motionLabel": "움직임",
+    "motion": {
+      "auto": "시스템 따르기",
+      "reduce": "줄임"
+    },
+    "scaleLabel": "텍스트 크기",
+    "spacingLabel": "텍스트 간격",
+    "spacing": {
+      "default": "보통",
+      "wide": "넓게",
+      "wcag": "WCAG 1.4.12 최소값",
+      "widest": "가장 넓게"
+    },
+    "previewTitle": "미리보기",
+    "previewHelp": "선택한 설정으로 페이지가 이렇게 보입니다. 변경 사항은 여기에 바로 나타납니다.",
+    "previewText": "글자 크기와 글자, 단어, 줄 사이의 간격을 확인하기 위한 예시 문단입니다.",
+    "previewLink": "링크",
+    "previewPrimary": "주요 동작",
+    "previewSecondary": "다른 동작",
+    "palette": "색상",
+    "primary": "기본",
+    "success": "성공",
+    "warning": "경고",
+    "error": "오류",
+    "info": "정보",
+    "successText": "설정을 저장했습니다.",
+    "warningText": "확장 프로그램이 다시 로드됩니다.",
+    "errorText": "값이 범위를 벗어났습니다.",
+    "infoText": "변경 사항이 즉시 적용됩니다."
+  },
+  "status": {
+    "available": "대화 가능",
+    "busy": "다른 용무 중",
+    "doNotDisturb": "방해 금지",
+    "beRightBack": "곧 돌아옴",
+    "away": "자리 비움",
+    "offline": "오프라인"
+  },
+  "schedule": {
+    "title": "일정",
+    "help": "확장 프로그램이 하루의 각 시간대에 Teams에 설정하는 상태입니다. 토요일과 일요일에는 근무 시간 외 상태가 하루 종일 적용됩니다.",
+    "times": "시간",
+    "workStart": "하루 시작",
+    "lunchStart": "점심시간 시작",
+    "lunchEnd": "점심시간 종료",
+    "workEnd": "하루 종료",
+    "order": "네 개의 시간은 하루의 순서를 따라야 합니다.",
+    "statuses": "상태",
+    "duringWork": "근무 중",
+    "duringLunch": "점심시간 중",
+    "afterWork": "근무 시간 외 및 주말",
+    "afterWorkHelp": "하루 시작 전, 하루 종료 후, 그리고 토요일과 일요일에는 하루 종일 적용됩니다.",
+    "save": "저장",
+    "reset": "기본값으로 재설정",
+    "resetDone": "기본값이 복원되었습니다.",
+    "errorFill": "네 개의 시간을 모두 입력하세요.",
+    "errorOrder": "네 개의 시간은 하루의 순서를 따라야 합니다: 시작, 점심 시작, 점심 종료, 종료."
+  },
+  "popup": {
+    "off": "자동화가 꺼져 있습니다. Teams는 그대로 유지됩니다.",
+    "accessNeeded": "확장 프로그램이 Teams에서 작동하려면 권한이 필요합니다 (Firefox는 설치 시 부여하지 않고 요청합니다).",
+    "grantAccess": "Teams 접근 허용",
+    "accessGranted": "접근이 허용되었습니다: Teams 탭을 다시 로드하세요.",
+    "paused": "일시 중지됨: Teams에서 변경이 이루어졌습니다. 확장 프로그램은 다음 일정 변경 시 또는 아래 버튼으로 즉시 다시 이어받습니다.",
+    "target": "일정 상태",
+    "lastApplied": "마지막으로 설정한 상태",
+    "token": "Teams 세션",
+    "captured": "캡처됨",
+    "notCaptured": "캡처되지 않음",
+    "resume": "자동화 재개",
+    "resumeSent": "재개를 보냈습니다.",
+    "noTab": "열려 있는 Teams 탭이 없습니다.",
+    "debug": "디버그 모드",
+    "configure": "일정 및 설정"
+  }
+}

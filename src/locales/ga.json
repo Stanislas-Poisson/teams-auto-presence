@@ -1,0 +1,142 @@
+{
+  "ext": {
+    "name": "Teams Auto Presence",
+    "description": "Athraíonn sé do láithreacht i Microsoft Teams de réir sceidil: obair, sos lóin agus lasmuigh d'uaireanta oibre."
+  },
+  "options": {
+    "title": "Socruithe",
+    "enabled": "Cumasaithe",
+    "enabledHelp": "Díghníomhachtaíonn sé an uathoibriú gan an breiseán a bhaint. Fanann Teams mar atá.",
+    "language": "Teanga",
+    "languageAuto": "Lean an brabhsálaí",
+    "languageUnreviewed": "Níor sheiceáil duine a labhraíonn an teanga an t-aistriúchán seo. D'fhéadfadh botúin a bheith ann.",
+    "languageReport": "Tuairiscigh botún",
+    "languageEdit": "Ceartaigh sa chomhad é",
+    "debug": "Logchomhad dífhabhtaithe",
+    "debugHelp": "Coinníonn sé log den méid a dhéanann an breiseán i Teams, taispeánta san amharc Log dífhabhtaithe, agus scríobhann sé tuilleadh sonraí i gconsól leathanach Teams. As de réir réamhshocraithe.",
+    "saved": "Sábháilte.",
+    "navigation": "Rannáin na socruithe",
+    "about": "Maidir leis"
+  },
+  "about": {
+    "text": "Athraíonn sé do láithreacht i Microsoft Teams de réir sceidil, ionas go leanfaidh do stádas do lá. Léann sé comhartha seisiúin Teams sa chuimhne chun seirbhís láithreachta Teams a ghlaoch, agus ní fhágann aon rud do bhrabhsálaí ach an glaoch sin.",
+    "project": "Tionscadal",
+    "source": "Cód foinseach",
+    "issues": "Tuairiscigh fadhb",
+    "privacy": "Polasaí príobháideachta",
+    "licence": "Ceadúnas MIT",
+    "version": "Leagan :version",
+    "website": "Suíomh gréasáin",
+    "support": "Tacaigh leis an sruth",
+    "madeBy": "Déanta ag Stanislas Poisson (Zairakai)",
+    "profiles": "Faigh mé",
+    "footerTitle": "Faoin údar",
+    "footerText": "Tógann Stanislas Poisson, forbróir fullstack sinsearach, éiceachóras Zairakai go hoscailte agus códaíonn sé beo ar Twitch é.",
+    "group": "Grúpa Zairakai"
+  },
+  "debug": {
+    "title": "Logchomhad dífhabhtaithe",
+    "record": "Taifead an logchomhad",
+    "on": "Tá an log ar siúl.",
+    "off": "Tá an logchomhad múchta. Ní thaifeadtar aon rud.",
+    "clear": "Glan",
+    "empty": "Níl aon rud logáilte go fóill."
+  },
+  "appearance": {
+    "title": "Cuma",
+    "help": "Dathanna, codarsnacht, gluaiseacht agus téacs, chun go bhfeicfidh agus go léifidh tú ar an mbealach is fearr. Leanann gach leathanach den síneadh na roghanna seo.",
+    "themeLabel": "Téama",
+    "theme": {
+      "auto": "Lean an córas",
+      "light": "Éadrom",
+      "dark": "Dorcha"
+    },
+    "visionLabel": "Radharc dathanna",
+    "vision": {
+      "standard": "Caighdeánach",
+      "red-green": "Dallacht dhath dearg-glas",
+      "blue-yellow": "Dallacht dhath gorm-buí",
+      "monochrome": "Gan dath"
+    },
+    "contrastLabel": "Codarsnacht",
+    "contrast": {
+      "auto": "Lean an córas",
+      "standard": "Caighdeánach",
+      "high": "Ard"
+    },
+    "motionLabel": "Gluaiseacht",
+    "motion": {
+      "auto": "Lean an córas",
+      "reduce": "Laghdaithe"
+    },
+    "scaleLabel": "Méid an téacs",
+    "spacingLabel": "Spásáil an téacs",
+    "spacing": {
+      "default": "Gnáth",
+      "wide": "Leathan",
+      "wcag": "Íosmhéid WCAG 1.4.12",
+      "widest": "Is leithne"
+    },
+    "previewTitle": "Réamhamharc",
+    "previewHelp": "Seo mar a fheictear na leathanaigh le do roghanna. Taispeántar gach athrú anseo láithreach.",
+    "previewText": "Seo mír shamplach, chun méid an téacs agus an spás idir litreacha, focail agus línte a mheas.",
+    "previewLink": "Nasc",
+    "previewPrimary": "Príomhghníomh",
+    "previewSecondary": "Gníomh eile",
+    "palette": "Dathanna",
+    "primary": "Príomhúil",
+    "success": "Rath",
+    "warning": "Rabhadh",
+    "error": "Earráid",
+    "info": "Eolas",
+    "successText": "Sábháladh an socrú.",
+    "warningText": "Athlódálfar an breiseán.",
+    "errorText": "Tá an luach as raon.",
+    "infoText": "Cuirtear an t-athrú i bhfeidhm láithreach."
+  },
+  "status": {
+    "available": "Ar fáil",
+    "busy": "Gnóthach",
+    "doNotDisturb": "Ná cuir isteach orm",
+    "beRightBack": "Fillfidh mé gan mhoill",
+    "away": "Amach",
+    "offline": "As líne"
+  },
+  "schedule": {
+    "title": "Sceideal",
+    "help": "An stádas a shocraíonn an breiseán i Teams do gach cuid den lá. Ar an Satharn agus ar an Domhnach, baineann an stádas lasmuigh d'uaireanta oibre leis an lá ar fad.",
+    "times": "Amanna",
+    "workStart": "Tús an lae",
+    "lunchStart": "Tús an tsosa lóin",
+    "lunchEnd": "Deireadh an tsosa lóin",
+    "workEnd": "Deireadh an lae",
+    "order": "Ní mór don cheithre am ord an lae a leanúint.",
+    "statuses": "Stádais",
+    "duringWork": "Le linn na hoibre",
+    "duringLunch": "Le linn an tsosa lóin",
+    "afterWork": "Lasmuigh d'uaireanta oibre agus deireadh seachtaine",
+    "afterWorkHelp": "Baineann sé le tús an lae, tar éis dheireadh an lae, agus an lá ar fad ar an Satharn agus ar an Domhnach.",
+    "save": "Sábháil",
+    "reset": "Athshocraigh go dtí na réamhshocruithe",
+    "resetDone": "Tá na réamhshocruithe ar ais.",
+    "errorFill": "Líon isteach na ceithre am.",
+    "errorOrder": "Ní mór don cheithre am ord an lae a leanúint: tús, tús an lóin, deireadh an lóin, deireadh."
+  },
+  "popup": {
+    "off": "Tá an t-uathoibriú as. Fanann Teams mar atá.",
+    "accessNeeded": "Teastaíonn do chead ón mbreiseán chun oibriú i Teams (iarrann Firefox é in ionad é a dheonú le linn suiteála).",
+    "grantAccess": "Ceadaigh rochtain ar Teams",
+    "accessGranted": "Rochtain deonaithe: athlódáil do chluaisín Teams.",
+    "paused": "Curtha ar sos: rinneadh athrú i Teams. Glacann an breiseán seilbh arís ag an gcéad athrú eile ar an sceideal, nó láithreach leis an gcnaipe thíos.",
+    "target": "Stádas an sceidil",
+    "lastApplied": "An stádas deireanach a socraíodh",
+    "token": "Seisiún Teams",
+    "captured": "gafa",
+    "notCaptured": "gan a bheith gafa",
+    "resume": "Lean ar aghaidh leis an uathoibriú",
+    "resumeSent": "Seoladh an t-atosú.",
+    "noTab": "Níl aon chluaisín Teams oscailte.",
+    "debug": "Mód dífhabhtaithe",
+    "configure": "Sceideal agus socruithe"
+  }
+}

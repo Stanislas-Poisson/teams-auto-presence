@@ -1,0 +1,142 @@
+{
+  "ext": {
+    "name": "Teams Auto Presence",
+    "description": "Microsoft Teams durumunuzu bir programa göre değiştirir: çalışma, öğle arası ve mesai dışı."
+  },
+  "options": {
+    "title": "Ayarlar",
+    "enabled": "Etkin",
+    "enabledHelp": "Eklentiyi kaldırmadan otomasyonu kapatır. Teams olduğu gibi kalır.",
+    "language": "Dil",
+    "languageAuto": "Tarayıcıyı izle",
+    "languageUnreviewed": "Bu çeviri, dili konuşan bir kişi tarafından kontrol edilmedi. Hatalar içerebilir.",
+    "languageReport": "Hata bildir",
+    "languageEdit": "Dosyada düzelt",
+    "debug": "Hata ayıklama günlüğü",
+    "debugHelp": "Eklentinin Teams'te yaptıklarının bir günlüğünü tutar, Hata ayıklama günlüğü görünümünde gösterir ve Teams sayfasının konsoluna daha fazla ayrıntı yazar. Varsayılan olarak kapalıdır.",
+    "saved": "Kaydedildi.",
+    "navigation": "Ayar bölümleri",
+    "about": "Hakkında"
+  },
+  "about": {
+    "text": "Microsoft Teams durumunuzu bir programa göre değiştirir, böylece durumunuz gününüzü izler. Teams'in sunum hizmetini çağırmak için Teams oturum belirtecini bellekte okur ve bu çağrı dışında tarayıcınızdan hiçbir şey çıkmaz.",
+    "project": "Proje",
+    "source": "Kaynak kodu",
+    "issues": "Sorun bildir",
+    "privacy": "Gizlilik politikası",
+    "licence": "MIT lisansı",
+    "version": "Sürüm :version",
+    "website": "Web sitesi",
+    "support": "Yayını destekle",
+    "madeBy": "Yapan: Stanislas Poisson (Zairakai)",
+    "profiles": "Beni bulun",
+    "footerTitle": "Yazar hakkında",
+    "footerText": "Kıdemli fullstack geliştirici Stanislas Poisson, Zairakai ekosistemini açık olarak geliştiriyor ve Twitch'te canlı kodluyor.",
+    "group": "Zairakai grubu"
+  },
+  "debug": {
+    "title": "Hata ayıklama günlüğü",
+    "record": "Günlüğü kaydet",
+    "on": "Günlük açık.",
+    "off": "Günlük kapalı. Hiçbir şey kaydedilmiyor.",
+    "clear": "Temizle",
+    "empty": "Henüz hiçbir şey kaydedilmedi."
+  },
+  "appearance": {
+    "title": "Görünüm",
+    "help": "Renkler, kontrast, hareket ve metin; en iyi şekilde görmeniz ve okumanız için. Uzantının her sayfası bu seçimleri izler.",
+    "themeLabel": "Tema",
+    "theme": {
+      "auto": "Sistemi izle",
+      "light": "Açık",
+      "dark": "Koyu"
+    },
+    "visionLabel": "Renk görme",
+    "vision": {
+      "standard": "Standart",
+      "red-green": "Kırmızı-yeşil renk körlüğü",
+      "blue-yellow": "Mavi-sarı renk körlüğü",
+      "monochrome": "Renksiz"
+    },
+    "contrastLabel": "Kontrast",
+    "contrast": {
+      "auto": "Sistemi izle",
+      "standard": "Standart",
+      "high": "Yüksek"
+    },
+    "motionLabel": "Hareket",
+    "motion": {
+      "auto": "Sistemi izle",
+      "reduce": "Azaltılmış"
+    },
+    "scaleLabel": "Metin boyutu",
+    "spacingLabel": "Metin aralığı",
+    "spacing": {
+      "default": "Olağan",
+      "wide": "Geniş",
+      "wcag": "WCAG 1.4.12 alt sınırı",
+      "widest": "En geniş"
+    },
+    "previewTitle": "Önizleme",
+    "previewHelp": "Sayfalar seçimlerinizle böyle görünür. Her değişiklik burada hemen görünür.",
+    "previewText": "Bu, metin boyutunu ve harfler, sözcükler ve satırlar arasındaki boşluğu değerlendirmek için örnek bir paragraftır.",
+    "previewLink": "Bir bağlantı",
+    "previewPrimary": "Ana eylem",
+    "previewSecondary": "Diğer eylem",
+    "palette": "Renkler",
+    "primary": "Birincil",
+    "success": "Başarılı",
+    "warning": "Uyarı",
+    "error": "Hata",
+    "info": "Bilgi",
+    "successText": "Ayar kaydedildi.",
+    "warningText": "Eklenti yeniden yüklenecek.",
+    "errorText": "Değer aralığın dışında.",
+    "infoText": "Değişiklik hemen uygulanır."
+  },
+  "status": {
+    "available": "Müsait",
+    "busy": "Meşgul",
+    "doNotDisturb": "Rahatsız etmeyin",
+    "beRightBack": "Hemen döneceğim",
+    "away": "Uzakta",
+    "offline": "Çevrimdışı"
+  },
+  "schedule": {
+    "title": "Program",
+    "help": "Eklentinin günün her bölümü için Teams'te ayarladığı durum. Cumartesi ve pazar günleri mesai dışı durumu bütün gün geçerlidir.",
+    "times": "Saatler",
+    "workStart": "Günün başlangıcı",
+    "lunchStart": "Öğle arasının başlangıcı",
+    "lunchEnd": "Öğle arasının sonu",
+    "workEnd": "Günün sonu",
+    "order": "Dört saat günün sırasını izlemelidir.",
+    "statuses": "Durumlar",
+    "duringWork": "Çalışırken",
+    "duringLunch": "Öğle arasında",
+    "afterWork": "Mesai dışı ve hafta sonu",
+    "afterWorkHelp": "Günün başlangıcından önce, gün sonundan sonra ve cumartesi ile pazar günleri bütün gün uygulanır.",
+    "save": "Kaydet",
+    "reset": "Varsayılanlara sıfırla",
+    "resetDone": "Varsayılanlar geri geldi.",
+    "errorFill": "Dört saati de doldurun.",
+    "errorOrder": "Dört saat günün sırasını izlemelidir: başlangıç, öğle arası başlangıcı, öğle arası sonu, son."
+  },
+  "popup": {
+    "off": "Otomasyon kapalı. Teams olduğu gibi kalır.",
+    "accessNeeded": "Eklentinin Teams'te çalışması için izninize ihtiyacı var (Firefox bunu kurulumda vermek yerine ister).",
+    "grantAccess": "Teams erişimine izin ver",
+    "accessGranted": "Erişim verildi: Teams sekmenizi yeniden yükleyin.",
+    "paused": "Duraklatıldı: Teams'te bir değişiklik yapıldı. Eklenti, programın bir sonraki değişiminde ya da aşağıdaki düğmeyle hemen yeniden devralır.",
+    "target": "Programın durumu",
+    "lastApplied": "Ayarlanan son durum",
+    "token": "Teams oturumu",
+    "captured": "yakalandı",
+    "notCaptured": "yakalanmadı",
+    "resume": "Otomasyona devam et",
+    "resumeSent": "Devam isteği gönderildi.",
+    "noTab": "Açık bir Teams sekmesi yok.",
+    "debug": "Hata ayıklama modu",
+    "configure": "Program ve ayarlar"
+  }
+}

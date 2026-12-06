@@ -1,0 +1,142 @@
+{
+  "ext": {
+    "name": "Teams Auto Presence",
+    "description": "Ebongoli bozali na yo na Microsoft Teams engé ya mokanda ya mosala: mosala, kopema ya midi mpe libanda ya ngonga ya mosala."
+  },
+  "options": {
+    "title": "Ba réglages",
+    "enabled": "Esili kobanda",
+    "enabledHelp": "Ezimisi mosala ya moko moko soki ebimisi te eloko oyo ebakisami. Teams ezali kotikala ndenge ezali.",
+    "language": "Monɔkɔ",
+    "languageAuto": "Kolanda navigateur",
+    "languageUnreviewed": "Moto oyo alobaka monɔkɔ ayekoli naino ntina oyo te. Ekoki kozala na mabunga.",
+    "languageReport": "Koyebisa libunga",
+    "languageEdit": "Kobongisa yango na fichier",
+    "debug": "Journal ya débogage",
+    "debugHelp": "Ebombi mokanda ya makambo oyo eloko oyo ebakisami esalaka na Teams, emonisami na lolenge Mokanda ya kosilisa mabunga, mpe ekomi makambo mingi na console ya lokasa ya Teams. Ezimisami na kotiya.",
+    "saved": "Ebombami.",
+    "navigation": "Bisika ya ba réglages",
+    "about": "Mpo na"
+  },
+  "about": {
+    "text": "Ebongoli bozali na yo na Microsoft Teams engé ya mokanda ya mosala, mpo ete tango na yo elanda mokolo na yo. Elingi kotánga token ya likita ya Teams na makanisi mpo na kobenga mosala ya bozali ya Teams, mpe eloko moko te elongwe na navigateur na yo longola benga wana.",
+    "project": "Projet",
+    "source": "Code ya source",
+    "issues": "Koyebisa mokakatano",
+    "privacy": "Politiki ya sekele",
+    "licence": "Licence MIT",
+    "version": "Lolenge :version",
+    "website": "Site web",
+    "support": "Kosunga stream",
+    "madeBy": "Esalemi na Stanislas Poisson (Zairakai)",
+    "profiles": "Luka ngai",
+    "footerTitle": "Mpo na mokomi",
+    "footerText": "Stanislas Poisson, développeur fullstack ya likolo, azali kotongela système ya Zairakai na polele mpe azali kokoma code na yango na Twitch na ngonga moko.",
+    "group": "Etuluku ya Zairakai"
+  },
+  "debug": {
+    "title": "Journal ya débogage",
+    "record": "Koloba mokanda ya makambo",
+    "on": "Mokanda ya makambo efungwami.",
+    "off": "Mokanda ya makambo ezali kozimba. Eloko moko te ekomami.",
+    "clear": "Longola",
+    "empty": "Eloko moko te ekomami naino."
+  },
+  "appearance": {
+    "title": "Lolenge",
+    "help": "Mbala, bokeseni ya mwinda, mouvement mpe makomi, mpo ozala komona mpe kotanga malamu. Lokasa nyonso ya extension elandi ba choix oyo.",
+    "themeLabel": "Thème",
+    "theme": {
+      "auto": "Kolanda système",
+      "light": "Pole",
+      "dark": "Moindo"
+    },
+    "visionLabel": "Komona mbala",
+    "vision": {
+      "standard": "Ya kati",
+      "red-green": "Bolembu ya komona mbala motane-vert",
+      "blue-yellow": "Bolembu ya komona mbala bleu-jaune",
+      "monochrome": "Mbala te"
+    },
+    "contrastLabel": "Bokeseni ya mwinda",
+    "contrast": {
+      "auto": "Kolanda système",
+      "standard": "Ya kati",
+      "high": "Likolo"
+    },
+    "motionLabel": "Mouvement",
+    "motion": {
+      "auto": "Kolanda système",
+      "reduce": "Ekitisami"
+    },
+    "scaleLabel": "Monene ya makomi",
+    "spacingLabel": "Esika ya makomi",
+    "spacing": {
+      "default": "Ya mokolo na mokolo",
+      "wide": "Monene",
+      "wcag": "Mokuse ya WCAG 1.4.12",
+      "widest": "Monene koleka"
+    },
+    "previewTitle": "Komona liboso",
+    "previewHelp": "Boye nde ba lokasa ezali komonana na ba choix na yo. Mbongwana nyonso ezali komonana awa mbala moko.",
+    "previewText": "Oyo ezali paragraphe ya ndakisa, mpo na kosambisa monene ya makomi mpe esika kati ya nsima, maloba mpe milongo.",
+    "previewLink": "Lien",
+    "previewPrimary": "Mosala monene",
+    "previewSecondary": "Mosala mosusu",
+    "palette": "Mbala",
+    "primary": "Ya liboso",
+    "success": "Elonga",
+    "warning": "Likebisi",
+    "error": "Libunga",
+    "info": "Boyebi",
+    "successText": "Réglage ebombami.",
+    "warningText": "Eloko oyo ebakisami ekozwa lisusu.",
+    "errorText": "Motuya ezali libanda ya ntango.",
+    "infoText": "Mbongwana esalaka noki."
+  },
+  "status": {
+    "available": "Azali",
+    "busy": "Azali na mosala",
+    "doNotDisturb": "Bópekisa ngai te",
+    "beRightBack": "Nakozonga noki",
+    "away": "Azali te",
+    "offline": "Azali na linkola te"
+  },
+  "schedule": {
+    "title": "Mokanda ya mosala",
+    "help": "Tango oyo eloko oyo ebakisami etiaka na Teams mpo na biteni nyonso ya mokolo. Na Mposo mpe na Eyenga, tango ya libanda ya ngonga ya mosala esalaka mokolo mobimba.",
+    "times": "Ngonga",
+    "workStart": "Ebandeli ya mokolo",
+    "lunchStart": "Ebandeli ya kopema ya midi",
+    "lunchEnd": "Suka ya kopema ya midi",
+    "workEnd": "Suka ya mokolo",
+    "order": "Ngonga minei esengeli kolanda ndenge ya mokolo.",
+    "statuses": "Bikalaki",
+    "duringWork": "Na ntango ya mosala",
+    "duringLunch": "Na ntango ya kopema ya midi",
+    "afterWork": "Libanda ya ngonga ya mosala mpe suka ya poso",
+    "afterWorkHelp": "Esalaka liboso ya ebandeli ya mokolo, nsima ya suka ya mokolo, mpe mokolo mobimba na Mposo mpe na Eyenga.",
+    "save": "Kobomba",
+    "reset": "Kozongisa makambo ya kotiya",
+    "resetDone": "Makambo ya kotiya ezongi.",
+    "errorFill": "Etondisa ngonga minei nyonso.",
+    "errorOrder": "Ngonga minei esengeli kolanda ndenge ya mokolo: ebandeli, ebandeli ya midi, suka ya midi, suka."
+  },
+  "popup": {
+    "off": "Mosala ya moko moko ezimisami. Teams ezali kotikala ndenge ezali.",
+    "accessNeeded": "Eloko oyo ebakisami esengi nzela na yo mpo esala na Teams (Firefox esengi yango na esika ya kopesa yango na ntango ya kotia).",
+    "grantAccess": "Pesa nzela ya kokota na Teams",
+    "accessGranted": "Nzela ya kokota epesami: zongisa ttabu ya Teams na yo.",
+    "paused": "Ebwakisami: mbongwana esalemi na Teams. Eloko oyo ebakisami ekozwa lisusu na mbongwana oyo ekolanda ya mokanda ya mosala, to noki na elongo ya mpo ya nse.",
+    "target": "Bokalaki ya mokanda ya mosala",
+    "lastApplied": "Bokalaki ya suka oyo etiami",
+    "token": "Likita ya Teams",
+    "captured": "ezwami",
+    "notCaptured": "ezwami te",
+    "resume": "Kokoba mosala ya moko moko",
+    "resumeSent": "Kokoba etindami.",
+    "noTab": "Ttabu ya Teams moko te efungwami.",
+    "debug": "Lolenge ya kosilisa mabunga",
+    "configure": "Mokanda ya mosala mpe bilengeli"
+  }
+}

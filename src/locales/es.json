@@ -1,0 +1,142 @@
+{
+  "ext": {
+    "name": "Teams Auto Presence",
+    "description": "Cambia tu presencia en Microsoft Teams según un horario: trabajo, pausa para comer y fuera de horario."
+  },
+  "options": {
+    "title": "Ajustes",
+    "enabled": "Activada",
+    "enabledHelp": "Desactiva la automatización sin quitar la extensión. Teams se queda como está.",
+    "language": "Idioma",
+    "languageAuto": "Seguir el navegador",
+    "languageUnreviewed": "Esta traducción no la ha revisado una persona que hable el idioma. Puede contener errores.",
+    "languageReport": "Informar de un error",
+    "languageEdit": "Corregirlo en el archivo",
+    "debug": "Registro de depuración",
+    "debugHelp": "Guarda un registro de lo que hace la extensión en Teams, que se muestra en la vista Registro de depuración, y escribe más detalles en la consola de la página de Teams. Desactivado de forma predeterminada.",
+    "saved": "Guardado.",
+    "navigation": "Secciones de los ajustes",
+    "about": "Acerca de"
+  },
+  "about": {
+    "text": "Cambia tu presencia en Microsoft Teams según un horario, para que tu estado siga tu jornada. Lee en memoria el token de sesión de Teams para llamar al servicio de presencia de Teams, y nada sale de tu navegador salvo esa llamada.",
+    "project": "Proyecto",
+    "source": "Código fuente",
+    "issues": "Informar de un problema",
+    "privacy": "Política de privacidad",
+    "licence": "Licencia MIT",
+    "version": "Versión :version",
+    "website": "Sitio web",
+    "support": "Apoyar el stream",
+    "madeBy": "Hecho por Stanislas Poisson (Zairakai)",
+    "profiles": "Encuéntrame",
+    "footerTitle": "Sobre el autor",
+    "footerText": "Stanislas Poisson, desarrollador fullstack sénior, construye el ecosistema Zairakai en abierto y lo programa en directo en Twitch.",
+    "group": "El grupo Zairakai"
+  },
+  "debug": {
+    "title": "Registro de depuración",
+    "record": "Registrar el historial",
+    "on": "El registro está activado.",
+    "off": "El historial está desactivado. No se registra nada.",
+    "clear": "Borrar",
+    "empty": "Aún no se ha registrado nada."
+  },
+  "appearance": {
+    "title": "Apariencia",
+    "help": "Colores, contraste, movimiento y texto, para ver y leer lo mejor posible. Cada página de la extensión sigue estas opciones.",
+    "themeLabel": "Tema",
+    "theme": {
+      "auto": "Seguir el sistema",
+      "light": "Claro",
+      "dark": "Oscuro"
+    },
+    "visionLabel": "Visión del color",
+    "vision": {
+      "standard": "Estándar",
+      "red-green": "Daltonismo rojo-verde",
+      "blue-yellow": "Daltonismo azul-amarillo",
+      "monochrome": "Sin color"
+    },
+    "contrastLabel": "Contraste",
+    "contrast": {
+      "auto": "Seguir el sistema",
+      "standard": "Estándar",
+      "high": "Alto"
+    },
+    "motionLabel": "Movimiento",
+    "motion": {
+      "auto": "Seguir el sistema",
+      "reduce": "Reducido"
+    },
+    "scaleLabel": "Tamaño del texto",
+    "spacingLabel": "Espaciado del texto",
+    "spacing": {
+      "default": "Habitual",
+      "wide": "Amplio",
+      "wcag": "Mínimo de WCAG 1.4.12",
+      "widest": "El más amplio"
+    },
+    "previewTitle": "Vista previa",
+    "previewHelp": "Así se ven las páginas con tus opciones. Cada cambio se muestra aquí al instante.",
+    "previewText": "Este es un párrafo de ejemplo, para juzgar el tamaño del texto y el espacio entre las letras, las palabras y las líneas.",
+    "previewLink": "Un enlace",
+    "previewPrimary": "Acción principal",
+    "previewSecondary": "Otra acción",
+    "palette": "Colores",
+    "primary": "Principal",
+    "success": "Éxito",
+    "warning": "Advertencia",
+    "error": "Error",
+    "info": "Información",
+    "successText": "El ajuste se ha guardado.",
+    "warningText": "La extensión se va a recargar.",
+    "errorText": "El valor está fuera de rango.",
+    "infoText": "El cambio se aplica al instante."
+  },
+  "status": {
+    "available": "Disponible",
+    "busy": "Ocupado",
+    "doNotDisturb": "No molestar",
+    "beRightBack": "Vuelvo enseguida",
+    "away": "Ausente",
+    "offline": "Sin conexión"
+  },
+  "schedule": {
+    "title": "Horario",
+    "help": "El estado que la extensión pone en Teams en cada parte del día. Sábados y domingos, el estado de fuera de horario se aplica todo el día.",
+    "times": "Horas",
+    "workStart": "Inicio de la jornada",
+    "lunchStart": "Inicio de la pausa para comer",
+    "lunchEnd": "Fin de la pausa para comer",
+    "workEnd": "Fin de la jornada",
+    "order": "Las cuatro horas deben seguir el orden del día.",
+    "statuses": "Estados",
+    "duringWork": "Durante el trabajo",
+    "duringLunch": "Durante la pausa para comer",
+    "afterWork": "Fuera de horario y fin de semana",
+    "afterWorkHelp": "Se aplica antes del inicio de la jornada, después de su fin, y todo el día los sábados y domingos.",
+    "save": "Guardar",
+    "reset": "Restablecer los valores predeterminados",
+    "resetDone": "Los valores predeterminados han vuelto.",
+    "errorFill": "Rellena las cuatro horas.",
+    "errorOrder": "Las cuatro horas deben seguir el orden del día: inicio, inicio de la pausa, fin de la pausa, fin."
+  },
+  "popup": {
+    "off": "La automatización está desactivada. Teams se queda como está.",
+    "accessNeeded": "La extensión necesita tu permiso para funcionar en Teams (Firefox lo pide en lugar de concederlo en la instalación).",
+    "grantAccess": "Permitir el acceso a Teams",
+    "accessGranted": "Acceso concedido: recarga tu pestaña de Teams.",
+    "paused": "En pausa: se hizo un cambio en Teams. La extensión retoma el control en el próximo cambio del horario, o al instante con el botón de abajo.",
+    "target": "Estado del horario",
+    "lastApplied": "Último estado aplicado",
+    "token": "Sesión de Teams",
+    "captured": "capturada",
+    "notCaptured": "no capturada",
+    "resume": "Reanudar la automatización",
+    "resumeSent": "Reanudación enviada.",
+    "noTab": "No hay ninguna pestaña de Teams abierta.",
+    "debug": "Modo de depuración",
+    "configure": "Horario y ajustes"
+  }
+}

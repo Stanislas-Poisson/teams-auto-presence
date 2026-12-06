@@ -1,0 +1,142 @@
+{
+  "ext": {
+    "name": "Teams Auto Presence",
+    "description": "Ó ń yí wíwà rẹ padà ní Microsoft Teams gẹ́gẹ́ bí àkókò: iṣẹ́, ìsinmi oúnjẹ ọ̀sán àti ní òde àkókò iṣẹ́."
+  },
+  "options": {
+    "title": "Àwọn ètò",
+    "enabled": "A ti tan án",
+    "enabledHelp": "Ó ń pa ìṣiṣẹ́ aládàáṣe láìyọ ohun àfikún náà kúrò. Teams yóò wà bí ó ṣe wà.",
+    "language": "Èdè",
+    "languageAuto": "Tẹ̀lé aṣàwákiri",
+    "languageUnreviewed": "Ẹni tó ń sọ èdè náà kò tíì yẹ ìtúmọ̀ yìí wò. Ó lè ní àṣìṣe.",
+    "languageReport": "Fi àṣìṣe ránṣẹ́",
+    "languageEdit": "Tún un ṣe nínú fáìlì",
+    "debug": "Àkọsílẹ̀ àtúnṣe àṣìṣe",
+    "debugHelp": "Ó ń tọ́jú àkọsílẹ̀ ohun tí ohun àfikún náà ń ṣe ní Teams, tí a fihàn nínú ìwòran Àkọsílẹ̀ àtúnṣe, ó sì ń kọ àlàyé síwájú sí i sínú kọ́nsọ́lù ojú-ewé Teams. A ti pa á ní àìyípadà.",
+    "saved": "A ti fi pamọ́.",
+    "navigation": "Àwọn apá àwọn ètò",
+    "about": "Nípa"
+  },
+  "about": {
+    "text": "Ó ń yí wíwà rẹ padà ní Microsoft Teams gẹ́gẹ́ bí àkókò, kí ipò rẹ lè tẹ̀lé ọjọ́ rẹ. Ó ń ka àmì ìgbà Teams nínú ìrántí láti pe iṣẹ́ wíwà Teams, kò sì sí ohun tí ó ń jáde kúrò nínú aṣàwákiri rẹ yàtọ̀ sí ìpè yẹn.",
+    "project": "Iṣẹ́ àkànṣe",
+    "source": "Kóòdù orísun",
+    "issues": "Fi ìṣòro ránṣẹ́",
+    "privacy": "Ìlànà ìpamọ́",
+    "licence": "Ìwé àṣẹ MIT",
+    "version": "Ẹ̀dà :version",
+    "website": "Ojú-òpó wẹ́ẹ̀bù",
+    "support": "Ṣe àtìlẹ́yìn fún ìgbékalẹ̀",
+    "madeBy": "Stanislas Poisson (Zairakai) ló ṣe é",
+    "profiles": "Wá mi",
+    "footerTitle": "Nípa òǹkọ̀wé",
+    "footerText": "Stanislas Poisson, olùdàgbàsókè fullstack àgbà, ń kọ́ ètò Zairakai ní gbangba, ó sì ń kọ kóòdù rẹ̀ láàyè lórí Twitch.",
+    "group": "Ẹgbẹ́ Zairakai"
+  },
+  "debug": {
+    "title": "Àkọsílẹ̀ àtúnṣe àṣìṣe",
+    "record": "Gbà àkọsílẹ̀ náà sílẹ̀",
+    "on": "Àkọsílẹ̀ náà ti wà ní títàn.",
+    "off": "A ti pa àkọsílẹ̀ náà. A kò gbà nǹkan kankan sílẹ̀.",
+    "clear": "Parẹ́",
+    "empty": "Kò tíì sí ohun tí a kọ sílẹ̀."
+  },
+  "appearance": {
+    "title": "Ìrísí",
+    "help": "Àwọn àwọ̀, ìyàtọ̀ ìmọ́lẹ̀, ìṣípòpadà àti ọ̀rọ̀, kí o lè rí kí o sì kà dáadáa. Gbogbo ojú-ìwé àfikún náà ń tẹ̀lé àwọn yíyàn wọ̀nyí.",
+    "themeLabel": "Àkòrí",
+    "theme": {
+      "auto": "Tẹ̀lé ètò",
+      "light": "Ìmọ́lẹ̀",
+      "dark": "Dúdú"
+    },
+    "visionLabel": "Ìríran àwọ̀",
+    "vision": {
+      "standard": "Déédé",
+      "red-green": "Àìríran àwọ̀ pupa-ewé",
+      "blue-yellow": "Àìríran àwọ̀ búlúù-ofeefee",
+      "monochrome": "Kò sí àwọ̀"
+    },
+    "contrastLabel": "Ìyàtọ̀ ìmọ́lẹ̀",
+    "contrast": {
+      "auto": "Tẹ̀lé ètò",
+      "standard": "Déédé",
+      "high": "Gíga"
+    },
+    "motionLabel": "Ìṣípòpadà",
+    "motion": {
+      "auto": "Tẹ̀lé ètò",
+      "reduce": "A ti dín kù"
+    },
+    "scaleLabel": "Ìwọ̀n ọ̀rọ̀",
+    "spacingLabel": "Àlàfo ọ̀rọ̀",
+    "spacing": {
+      "default": "Àìléwu",
+      "wide": "Fífẹ̀",
+      "wcag": "Ìwọ̀n kéré jù ti WCAG 1.4.12",
+      "widest": "Fífẹ̀ jù lọ"
+    },
+    "previewTitle": "Àgbéyẹ̀wò",
+    "previewHelp": "Báyìí ni àwọn ojú-ìwé ṣe rí pẹ̀lú àwọn yíyàn rẹ. Gbogbo àyípadà ń hàn níbí lẹ́sẹ̀kẹsẹ̀.",
+    "previewText": "Èyí ni ìpínrọ̀ àpẹẹrẹ láti díwọ̀n ìwọ̀n ọ̀rọ̀ àti àlàfo láàrin àwọn lẹ́tà, ọ̀rọ̀ àti ìlà.",
+    "previewLink": "Ìjápọ̀",
+    "previewPrimary": "Iṣẹ́ pàtàkì",
+    "previewSecondary": "Iṣẹ́ mìíràn",
+    "palette": "Àwọn àwọ̀",
+    "primary": "Àkọ́kọ́",
+    "success": "Àṣeyọrí",
+    "warning": "Ìkìlọ̀",
+    "error": "Àṣìṣe",
+    "info": "Ìròyìn",
+    "successText": "A ti fi ètò náà pamọ́.",
+    "warningText": "A ó tún ohun àfikún náà gbà wọlé.",
+    "errorText": "Iye náà wà lẹ́yìn ààlà.",
+    "infoText": "Àyípadà náà ń ṣiṣẹ́ lẹ́sẹ̀kẹsẹ̀."
+  },
+  "status": {
+    "available": "Wà",
+    "busy": "Ó rọ́ṣẹ́",
+    "doNotDisturb": "Má dà mí láàmú",
+    "beRightBack": "Mo ń pada bọ̀ láìpẹ́",
+    "away": "Kò sí níbẹ̀",
+    "offline": "Kò sí lórí ayélujára"
+  },
+  "schedule": {
+    "title": "Àkókò",
+    "help": "Ipò tí ohun àfikún náà ń ṣètò ní Teams fún apá kọ̀ọ̀kan ọjọ́. Ní Ọjọ́ Àbámẹ́ta àti Ọjọ́ Ìsinmi, ipò òde àkókò iṣẹ́ ń ṣiṣẹ́ ní gbogbo ọjọ́.",
+    "times": "Àwọn àkókò",
+    "workStart": "Ìbẹ̀rẹ̀ ọjọ́",
+    "lunchStart": "Ìbẹ̀rẹ̀ ìsinmi oúnjẹ ọ̀sán",
+    "lunchEnd": "Òpin ìsinmi oúnjẹ ọ̀sán",
+    "workEnd": "Òpin ọjọ́",
+    "order": "Àwọn àkókò mẹ́rin gbọ́dọ̀ tẹ̀lé ọ̀nà ọjọ́.",
+    "statuses": "Àwọn ipò",
+    "duringWork": "Nígbà iṣẹ́",
+    "duringLunch": "Nígbà ìsinmi oúnjẹ ọ̀sán",
+    "afterWork": "Òde àkókò iṣẹ́ àti ìparí ọ̀sẹ̀",
+    "afterWorkHelp": "Ó ń ṣiṣẹ́ ṣáájú ìbẹ̀rẹ̀ ọjọ́, lẹ́yìn òpin ọjọ́, àti ní gbogbo ọjọ́ ní Ọjọ́ Àbámẹ́ta àti Ọjọ́ Ìsinmi.",
+    "save": "Fipamọ́",
+    "reset": "Tún padà sí àwọn àìyípadà",
+    "resetDone": "Àwọn àìyípadà ti padà.",
+    "errorFill": "Kún àwọn àkókò mẹ́rẹ̀ẹ̀rin.",
+    "errorOrder": "Àwọn àkókò mẹ́rin gbọ́dọ̀ tẹ̀lé ọ̀nà ọjọ́: ìbẹ̀rẹ̀, ìbẹ̀rẹ̀ oúnjẹ ọ̀sán, òpin oúnjẹ ọ̀sán, òpin."
+  },
+  "popup": {
+    "off": "A ti pa ìṣiṣẹ́ aládàáṣe. Teams yóò wà bí ó ṣe wà.",
+    "accessNeeded": "Ohun àfikún náà nílò ìyọ̀ǹda rẹ láti ṣiṣẹ́ ní Teams (Firefox ń béèrè rẹ̀ dípò kí ó fúnni nígbà ìfisílẹ̀).",
+    "grantAccess": "Gba ààyè sí Teams láàyè",
+    "accessGranted": "A ti fúnni ní ààyè: tún táàbù Teams rẹ gbà wọlé.",
+    "paused": "A ti dúró: a ṣe àyípadà kan ní Teams. Ohun àfikún náà yóò tún gbà á ní àyípadà àkókò tó kàn, tàbí lẹ́sẹ̀kẹsẹ̀ pẹ̀lú bọ́tìnì tó wà ní ìsàlẹ̀.",
+    "target": "Ipò àkókò",
+    "lastApplied": "Ipò ìkẹyìn tí a ṣètò",
+    "token": "Ìgbà Teams",
+    "captured": "a ti mú",
+    "notCaptured": "a kò tíì mú",
+    "resume": "Tẹ̀síwájú ìṣiṣẹ́ aládàáṣe",
+    "resumeSent": "A ti fi ìtẹ̀síwájú ránṣẹ́.",
+    "noTab": "Kò sí táàbù Teams tí ó ṣí.",
+    "debug": "Ipò àtúnṣe",
+    "configure": "Àkókò àti àwọn ètò"
+  }
+}

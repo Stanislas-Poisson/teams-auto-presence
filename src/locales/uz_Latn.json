@@ -1,0 +1,142 @@
+{
+  "ext": {
+    "name": "Teams Auto Presence",
+    "description": "Microsoft Teams'dagi mavjudligingizni jadvalga ko'ra o'zgartiradi: ish, tushlik tanaffusi va ish vaqtidan tashqari."
+  },
+  "options": {
+    "title": "Sozlamalar",
+    "enabled": "Yoqilgan",
+    "enabledHelp": "Kengaytmani olib tashlamasdan avtomatlashtirishni o'chiradi. Teams avvalgidek qoladi.",
+    "language": "Til",
+    "languageAuto": "Brauzerga ergashish",
+    "languageUnreviewed": "Bu tarjimani tilda so‘zlashuvchi shaxs tekshirmagan. Xatolar bo‘lishi mumkin.",
+    "languageReport": "Xato haqida xabar berish",
+    "languageEdit": "Faylda tuzatish",
+    "debug": "Nosozliklarni tuzatish jurnali",
+    "debugHelp": "Kengaytmaning Teams'da qilgan ishlari jurnalini yuritadi, uni Nosozliklarni tuzatish jurnali ko'rinishida ko'rsatadi va Teams sahifasi konsoliga ko'proq tafsilotlar yozadi. Standart holatda o'chiq.",
+    "saved": "Saqlandi.",
+    "navigation": "Sozlamalar bo‘limlari",
+    "about": "Haqida"
+  },
+  "about": {
+    "text": "Microsoft Teams'dagi mavjudligingizni jadvalga ko'ra o'zgartiradi, shunda holatingiz kuningizga ergashadi. U Teams seans tokenini xotirada o'qib, Teams'ning mavjudlik xizmatini chaqiradi va bu chaqiruvdan boshqa hech narsa brauzeringizdan chiqmaydi.",
+    "project": "Loyiha",
+    "source": "Manba kodi",
+    "issues": "Muammo haqida xabar berish",
+    "privacy": "Maxfiylik siyosati",
+    "licence": "MIT litsenziyasi",
+    "version": "Versiya :version",
+    "website": "Veb-sayt",
+    "support": "Translyatsiyani qo‘llab-quvvatlash",
+    "madeBy": "Muallif: Stanislas Poisson (Zairakai)",
+    "profiles": "Meni toping",
+    "footerTitle": "Muallif haqida",
+    "footerText": "Katta fullstack dasturchi Stanislas Poisson Zairakai ekotizimini ochiq qurmoqda va uni Twitch’da jonli dasturlamoqda.",
+    "group": "Zairakai guruhi"
+  },
+  "debug": {
+    "title": "Nosozliklarni tuzatish jurnali",
+    "record": "Jurnalni yozib borish",
+    "on": "Jurnal yoqilgan.",
+    "off": "Jurnal o‘chirilgan. Hech narsa yozilmaydi.",
+    "clear": "Tozalash",
+    "empty": "Hozircha hech narsa yozilmagan."
+  },
+  "appearance": {
+    "title": "Ko‘rinish",
+    "help": "Ranglar, kontrast, harakat va matn, eng yaxshi ko‘rish va o‘qish uchun. Kengaytmaning har bir sahifasi bu tanlovlarga amal qiladi.",
+    "themeLabel": "Mavzu",
+    "theme": {
+      "auto": "Tizimga ergashish",
+      "light": "Yorug‘",
+      "dark": "Qorong‘i"
+    },
+    "visionLabel": "Rang ko‘rish",
+    "vision": {
+      "standard": "Standart",
+      "red-green": "Qizil-yashil rang ko‘rligi",
+      "blue-yellow": "Ko‘k-sariq rang ko‘rligi",
+      "monochrome": "Rangsiz"
+    },
+    "contrastLabel": "Kontrast",
+    "contrast": {
+      "auto": "Tizimga ergashish",
+      "standard": "Standart",
+      "high": "Yuqori"
+    },
+    "motionLabel": "Harakat",
+    "motion": {
+      "auto": "Tizimga ergashish",
+      "reduce": "Kamaytirilgan"
+    },
+    "scaleLabel": "Matn o‘lchami",
+    "spacingLabel": "Matn oralig‘i",
+    "spacing": {
+      "default": "Odatiy",
+      "wide": "Keng",
+      "wcag": "WCAG 1.4.12 minimumi",
+      "widest": "Eng keng"
+    },
+    "previewTitle": "Oldindan ko‘rish",
+    "previewHelp": "Sahifalar tanlovlaringiz bilan shunday ko‘rinadi. Har bir o‘zgarish shu yerda darhol ko‘rinadi.",
+    "previewText": "Bu matn o‘lchamini hamda harflar, so‘zlar va qatorlar orasidagi masofani baholash uchun namunaviy xatboshi.",
+    "previewLink": "Havola",
+    "previewPrimary": "Asosiy amal",
+    "previewSecondary": "Boshqa amal",
+    "palette": "Ranglar",
+    "primary": "Asosiy",
+    "success": "Muvaffaqiyat",
+    "warning": "Ogohlantirish",
+    "error": "Xato",
+    "info": "Ma’lumot",
+    "successText": "Sozlama saqlandi.",
+    "warningText": "Kengaytma qayta yuklanadi.",
+    "errorText": "Qiymat oraliqdan tashqarida.",
+    "infoText": "O'zgarish darhol qo'llanadi."
+  },
+  "status": {
+    "available": "Mavjud",
+    "busy": "Band",
+    "doNotDisturb": "Bezovta qilmang",
+    "beRightBack": "Tez orada qaytaman",
+    "away": "Uzoqda",
+    "offline": "Oflayn"
+  },
+  "schedule": {
+    "title": "Jadval",
+    "help": "Kengaytma Teams'da kunning har bir qismi uchun belgilaydigan holat. Shanba va yakshanba kunlari ish vaqtidan tashqari holat butun kun amal qiladi.",
+    "times": "Vaqtlar",
+    "workStart": "Kunning boshlanishi",
+    "lunchStart": "Tushlik tanaffusining boshlanishi",
+    "lunchEnd": "Tushlik tanaffusining tugashi",
+    "workEnd": "Kunning tugashi",
+    "order": "To'rt vaqt kunning tartibiga amal qilishi kerak.",
+    "statuses": "Holatlar",
+    "duringWork": "Ish vaqtida",
+    "duringLunch": "Tushlik tanaffusida",
+    "afterWork": "Ish vaqtidan tashqari va dam olish kunlari",
+    "afterWorkHelp": "Kun boshlanishidan oldin, kun tugagandan keyin hamda shanba va yakshanba kunlari butun kun qo'llanadi.",
+    "save": "Saqlash",
+    "reset": "Standart qiymatlarga qaytarish",
+    "resetDone": "Standart qiymatlar qaytdi.",
+    "errorFill": "To'rt vaqtning hammasini to'ldiring.",
+    "errorOrder": "To'rt vaqt kunning tartibiga amal qilishi kerak: boshlanish, tushlik boshlanishi, tushlik tugashi, tugash."
+  },
+  "popup": {
+    "off": "Avtomatlashtirish o'chiq. Teams avvalgidek qoladi.",
+    "accessNeeded": "Kengaytma Teams'da ishlashi uchun sizning ruxsatingiz kerak (Firefox uni o'rnatishda bermasdan, so'raydi).",
+    "grantAccess": "Teams'ga kirishga ruxsat berish",
+    "accessGranted": "Kirish berildi: Teams varag'ini qayta yuklang.",
+    "paused": "To'xtatildi: Teams'da o'zgarish qilindi. Kengaytma jadvalning keyingi o'zgarishida yoki quyidagi tugma bilan darhol qayta egallaydi.",
+    "target": "Jadval holati",
+    "lastApplied": "Oxirgi o'rnatilgan holat",
+    "token": "Teams seansi",
+    "captured": "ushlangan",
+    "notCaptured": "ushlanmagan",
+    "resume": "Avtomatlashtirishni davom ettirish",
+    "resumeSent": "Davom ettirish yuborildi.",
+    "noTab": "Hech bir Teams varag'i ochiq emas.",
+    "debug": "Nosozliklarni tuzatish rejimi",
+    "configure": "Jadval va sozlamalar"
+  }
+}

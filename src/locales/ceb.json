@@ -1,0 +1,142 @@
+{
+  "ext": {
+    "name": "Teams Auto Presence",
+    "description": "Ginabag-o ang imong presensya sa Microsoft Teams sumala sa iskedyul: trabaho, pahulay sa paniudto ug gawas sa oras sa trabaho."
+  },
+  "options": {
+    "title": "Mga setting",
+    "enabled": "Gipaandar",
+    "enabledHelp": "Gipalong ang automation nga dili tangtangon ang extension. Magpabilin ang Teams sama sa kaniadto.",
+    "language": "Pinulongan",
+    "languageAuto": "Sunda ang browser",
+    "languageUnreviewed": "Kini nga hubad wala gisusi sa tawo nga nagsulti sa pinulongan. Mahimong adunay mga sayop.",
+    "languageReport": "Isumbong ang sayop",
+    "languageEdit": "Ayuha sa file",
+    "debug": "Debug log",
+    "debugHelp": "Nagtipig og log sa gibuhat sa extension sa Teams, gipakita sa view nga Debug log, ug nagsulat og dugang detalye sa console sa panid sa Teams. Gipalong sa default.",
+    "saved": "Natipigan.",
+    "navigation": "Mga seksyon sa mga setting",
+    "about": "Mahitungod"
+  },
+  "about": {
+    "text": "Ginabag-o ang imong presensya sa Microsoft Teams sumala sa iskedyul, aron ang imong status mosunod sa imong adlaw. Gibasa niini ang session token sa Teams sa memorya aron tawgon ang presence service sa Teams, ug walay mogawas sa imong browser gawas sa maong tawag.",
+    "project": "Proyekto",
+    "source": "Source code",
+    "issues": "Isumbong ang problema",
+    "privacy": "Palisiya sa pagkapribado",
+    "licence": "Lisensya sa MIT",
+    "version": "Bersyon :version",
+    "website": "Website",
+    "support": "Suportahi ang stream",
+    "madeBy": "Gihimo ni Stanislas Poisson (Zairakai)",
+    "profiles": "Pangitaa ko",
+    "footerTitle": "Mahitungod sa tagsulat",
+    "footerText": "Si Stanislas Poisson, senior fullstack developer, nagtukod sa ecosystem sa Zairakai nga dayag ug live niya kining gi-code sa Twitch.",
+    "group": "Ang grupo sa Zairakai"
+  },
+  "debug": {
+    "title": "Debug log",
+    "record": "I-record ang log",
+    "on": "Gipaandar ang log.",
+    "off": "Gipalong ang log. Walay narekord.",
+    "clear": "Papasa",
+    "empty": "Wala pay na-log."
+  },
+  "appearance": {
+    "title": "Hitsura",
+    "help": "Mga kolor, contrast, lihok, ug teksto, aron makakita ug makabasa ka sa labing maayo. Gisunod sa matag panid sa extension kining mga pilion.",
+    "themeLabel": "Tema",
+    "theme": {
+      "auto": "Sunda ang sistema",
+      "light": "Hayag",
+      "dark": "Itom"
+    },
+    "visionLabel": "Panan-aw sa kolor",
+    "vision": {
+      "standard": "Standard",
+      "red-green": "Pula-berde nga pagkabuta sa kolor",
+      "blue-yellow": "Asul-dalag nga pagkabuta sa kolor",
+      "monochrome": "Walay kolor"
+    },
+    "contrastLabel": "Contrast",
+    "contrast": {
+      "auto": "Sunda ang sistema",
+      "standard": "Standard",
+      "high": "Taas"
+    },
+    "motionLabel": "Lihok",
+    "motion": {
+      "auto": "Sunda ang sistema",
+      "reduce": "Gipamenos"
+    },
+    "scaleLabel": "Gidak-on sa teksto",
+    "spacingLabel": "Gintang sa teksto",
+    "spacing": {
+      "default": "Naandan",
+      "wide": "Lapad",
+      "wcag": "Minimum sa WCAG 1.4.12",
+      "widest": "Pinakalapad"
+    },
+    "previewTitle": "Preview",
+    "previewHelp": "Mao kini ang hitsura sa mga panid sa imong mga pilion. Makita dayon dinhi ang matag kausaban.",
+    "previewText": "Kini usa ka sample nga paragraph aron tagdon ang gidak-on sa teksto ug ang gintang tali sa mga letra, pulong, ug linya.",
+    "previewLink": "Usa ka link",
+    "previewPrimary": "Panguna nga aksyon",
+    "previewSecondary": "Laing aksyon",
+    "palette": "Mga kolor",
+    "primary": "Panguna",
+    "success": "Malampuson",
+    "warning": "Pasidaan",
+    "error": "Sayop",
+    "info": "Impormasyon",
+    "successText": "Natipigan ang setting.",
+    "warningText": "I-reload ang extension.",
+    "errorText": "Ang bili naa sa gawas sa sakup.",
+    "infoText": "Ang pagbag-o gigamit dayon."
+  },
+  "status": {
+    "available": "Anaa",
+    "busy": "Busy",
+    "doNotDisturb": "Ayaw pagpahulga",
+    "beRightBack": "Mobalik dayon",
+    "away": "Layo",
+    "offline": "Offline"
+  },
+  "schedule": {
+    "title": "Iskedyul",
+    "help": "Ang status nga gitakda sa extension sa Teams alang sa matag bahin sa adlaw. Sa Sabado ug Domingo, ang status gawas sa oras sa trabaho magamit sa tibuok adlaw.",
+    "times": "Mga oras",
+    "workStart": "Sugod sa adlaw",
+    "lunchStart": "Sugod sa pahulay sa paniudto",
+    "lunchEnd": "Katapusan sa pahulay sa paniudto",
+    "workEnd": "Katapusan sa adlaw",
+    "order": "Ang upat ka oras kinahanglan mosunod sa han-ay sa adlaw.",
+    "statuses": "Mga status",
+    "duringWork": "Samtang nagtrabaho",
+    "duringLunch": "Samtang pahulay sa paniudto",
+    "afterWork": "Gawas sa oras sa trabaho ug katapusan sa semana",
+    "afterWorkHelp": "Magamit una sa sugod sa adlaw, human sa katapusan sa adlaw, ug tibuok adlaw sa Sabado ug Domingo.",
+    "save": "I-save",
+    "reset": "I-reset sa mga default",
+    "resetDone": "Nibalik na ang mga default.",
+    "errorFill": "Pun-a ang tanang upat ka oras.",
+    "errorOrder": "Ang upat ka oras kinahanglan mosunod sa han-ay sa adlaw: sugod, sugod sa paniudto, katapusan sa paniudto, katapusan."
+  },
+  "popup": {
+    "off": "Gipalong ang automation. Magpabilin ang Teams sama sa kaniadto.",
+    "accessNeeded": "Kinahanglan sa extension ang imong pagtugot aron molihok sa Teams (gihangyo kini sa Firefox imbes nga ihatag sa pag-install).",
+    "grantAccess": "Tugoti ang pag-access sa Teams",
+    "accessGranted": "Gihatagan na ang access: i-reload ang imong tab sa Teams.",
+    "paused": "Gihunong: adunay pagbag-o nga gihimo sa Teams. Mopuli na usab ang extension sa sunod nga pagbag-o sa iskedyul, o dayon pinaagi sa buton sa ubos.",
+    "target": "Status sa iskedyul",
+    "lastApplied": "Katapusang status nga gitakda",
+    "token": "Session sa Teams",
+    "captured": "nakuha",
+    "notCaptured": "wala nakuha",
+    "resume": "Ipadayon ang automation",
+    "resumeSent": "Napadala ang pagpadayon.",
+    "noTab": "Walay abli nga tab sa Teams.",
+    "debug": "Debug mode",
+    "configure": "Iskedyul ug mga setting"
+  }
+}

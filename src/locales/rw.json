@@ -1,0 +1,142 @@
+{
+  "ext": {
+    "name": "Teams Auto Presence",
+    "description": "Ihindura kuboneka kwawe muri Microsoft Teams hakurikijwe gahunda: akazi, ikiruhuko cya saa sita no hanze y'amasaha y'akazi."
+  },
+  "options": {
+    "title": "Igenamiterere",
+    "enabled": "Byafunguwe",
+    "enabledHelp": "Izimya gukora ubwayo itavanye igikoresho cyongerwaho. Teams ikomeza uko iri.",
+    "language": "Ururimi",
+    "languageAuto": "Kurikira mushakisha",
+    "languageUnreviewed": "Uru ruhinduzi ntirwagenzuwe n'umuntu uvuga ururimi. Rushobora kuba rurimo amakosa.",
+    "languageReport": "Menyesha ikosa",
+    "languageEdit": "Rikosore muri dosiye",
+    "debug": "Inyandiko y'ikosorwa ry'amakosa",
+    "debugHelp": "Ibika inyandiko y'ibyo igikoresho cyongerwaho gikora muri Teams, igaragazwa mu rwego Inyandiko yo gukosora amakosa, kandi yandika andi makuru kuri konsole y'urupapuro rwa Teams. Izimijwe mu buryo busanzwe.",
+    "saved": "Byabitswe.",
+    "navigation": "Ibice by'igenamiterere",
+    "about": "Ibyerekeye"
+  },
+  "about": {
+    "text": "Ihindura kuboneka kwawe muri Microsoft Teams hakurikijwe gahunda, kugira ngo imiterere yawe ikurikire umunsi wawe. Isoma ikimenyetso cy'igihe cya Teams mu bubiko kugira ngo ihamagare serivisi yo kuboneka ya Teams, kandi nta kintu na kimwe kiva mu mushakisha wawe uretse iryo hamagara.",
+    "project": "Umushinga",
+    "source": "Kode y'inkomoko",
+    "issues": "Menyesha ikibazo",
+    "privacy": "Politiki y'ubuzima bwite",
+    "licence": "Uruhushya rwa MIT",
+    "version": "Verisiyo :version",
+    "website": "Urubuga",
+    "support": "Shyigikira stream",
+    "madeBy": "Byakozwe na Stanislas Poisson (Zairakai)",
+    "profiles": "Nshakisha",
+    "footerTitle": "Ku mwanditsi",
+    "footerText": "Stanislas Poisson, umushinga wa fullstack w'inararibonye, yubaka ibidukikije bya Zairakai mu mucyo kandi akandika kode yabyo imbonankubone kuri Twitch.",
+    "group": "Itsinda rya Zairakai"
+  },
+  "debug": {
+    "title": "Inyandiko y'ikosorwa ry'amakosa",
+    "record": "Bika inyandiko",
+    "on": "Inyandiko yarafunguwe.",
+    "off": "Inyandiko yazimijwe. Nta kintu cyandikwa.",
+    "clear": "Siba",
+    "empty": "Nta kintu kirandikwa."
+  },
+  "appearance": {
+    "title": "Isura",
+    "help": "Amabara, itandukaniro ry'urumuri, imigendere n'inyandiko, kugira ngo ubone kandi usome neza. Buri rupapuro rw'umugereka rukurikiza ayo mahitamo.",
+    "themeLabel": "Insanganyamatsiko",
+    "theme": {
+      "auto": "Kurikira sisitemu",
+      "light": "Itanga urumuri",
+      "dark": "Yijimye"
+    },
+    "visionLabel": "Kubona amabara",
+    "vision": {
+      "standard": "Bisanzwe",
+      "red-green": "Ubuhumyi bw'amabara atukura-icyatsi",
+      "blue-yellow": "Ubuhumyi bw'amabara ubururu-umuhondo",
+      "monochrome": "Nta bara"
+    },
+    "contrastLabel": "Itandukaniro ry'urumuri",
+    "contrast": {
+      "auto": "Kurikira sisitemu",
+      "standard": "Bisanzwe",
+      "high": "Hejuru"
+    },
+    "motionLabel": "Imigendere",
+    "motion": {
+      "auto": "Kurikira sisitemu",
+      "reduce": "Yagabanyijwe"
+    },
+    "scaleLabel": "Ingano y'inyandiko",
+    "spacingLabel": "Umwanya w'inyandiko",
+    "spacing": {
+      "default": "Bisanzwe",
+      "wide": "Bunini",
+      "wcag": "Hasi cyane ya WCAG 1.4.12",
+      "widest": "Bunini cyane"
+    },
+    "previewTitle": "Kureba mbere",
+    "previewHelp": "Dore uko impapuro zisa n'amahitamo yawe. Buri mpinduka igaragara hano ako kanya.",
+    "previewText": "Iki ni igika cy'urugero, cyo gupima ingano y'inyandiko n'umwanya uri hagati y'inyuguti, amagambo n'imirongo.",
+    "previewLink": "Umurongo",
+    "previewPrimary": "Igikorwa nyamukuru",
+    "previewSecondary": "Ikindi gikorwa",
+    "palette": "Amabara",
+    "primary": "Ibanze",
+    "success": "Intsinzi",
+    "warning": "Imenyesha",
+    "error": "Ikosa",
+    "info": "Amakuru",
+    "successText": "Igenamiterere ryabitswe.",
+    "warningText": "Igikoresho cyongerwaho kizongera gutangizwa.",
+    "errorText": "Agaciro kari hanze y'urugero.",
+    "infoText": "Impinduka ikora ako kanya."
+  },
+  "status": {
+    "available": "Uraboneka",
+    "busy": "Ahuze",
+    "doNotDisturb": "Ntimundogoye",
+    "beRightBack": "Ndagaruka vuba",
+    "away": "Ntahari",
+    "offline": "Ntari ku murongo"
+  },
+  "schedule": {
+    "title": "Gahunda",
+    "help": "Imiterere igikoresho cyongerwaho gishyiraho muri Teams ku gice cyose cy'umunsi. Ku wa gatandatu no ku cyumweru, imiterere y'hanze y'amasaha y'akazi ikora umunsi wose.",
+    "times": "Amasaha",
+    "workStart": "Itangira ry'umunsi",
+    "lunchStart": "Itangira ry'ikiruhuko cya saa sita",
+    "lunchEnd": "Iherezo ry'ikiruhuko cya saa sita",
+    "workEnd": "Iherezo ry'umunsi",
+    "order": "Amasaha ane agomba gukurikiza uko umunsi uteye.",
+    "statuses": "Imiterere",
+    "duringWork": "Mu gihe cy'akazi",
+    "duringLunch": "Mu gihe cy'ikiruhuko cya saa sita",
+    "afterWork": "Hanze y'amasaha y'akazi no ku mpera z'icyumweru",
+    "afterWorkHelp": "Ikora mbere y'itangira ry'umunsi, nyuma y'iherezo ry'umunsi, no ku munsi wose ku wa gatandatu no ku cyumweru.",
+    "save": "Bika",
+    "reset": "Subiza ku bisanzwe",
+    "resetDone": "Ibisanzwe byarongeye kugaruka.",
+    "errorFill": "Uzuza amasaha ane yose.",
+    "errorOrder": "Amasaha ane agomba gukurikiza uko umunsi uteye: itangira, itangira rya saa sita, iherezo rya saa sita, iherezo."
+  },
+  "popup": {
+    "off": "Gukora ubwayo kwarazimijwe. Teams ikomeza uko iri.",
+    "accessNeeded": "Igikoresho cyongerwaho gikeneye uruhushya rwawe kugira ngo gikore muri Teams (Firefox irusaba aho kurutanga mu gihe cyo kwinjiza).",
+    "grantAccess": "Emerera kugera kuri Teams",
+    "accessGranted": "Uruhushya rwatanzwe: ongera utangize ikarita ya Teams yawe.",
+    "paused": "Byahagaritswe: hari impinduka yakozwe muri Teams. Igikoresho cyongerwaho kizongera gufata mu mpinduka ikurikira ya gahunda, cyangwa ako kanya ukoresheje buto iri hasi.",
+    "target": "Imiterere ya gahunda",
+    "lastApplied": "Imiterere iheruka gushyirwaho",
+    "token": "Igihe cya Teams",
+    "captured": "cyafashwe",
+    "notCaptured": "ntigifashwe",
+    "resume": "Komeza gukora ubwayo",
+    "resumeSent": "Gukomeza byoherejwe.",
+    "noTab": "Nta karita ya Teams ifunguye.",
+    "debug": "Uburyo bwo gukosora amakosa",
+    "configure": "Gahunda n'igenamiterere"
+  }
+}

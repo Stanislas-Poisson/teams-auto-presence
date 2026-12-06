@@ -1,0 +1,142 @@
+{
+  "ext": {
+    "name": "Teams Auto Presence",
+    "description": "Kikyusa okubeerawo kwo mu Microsoft Teams okusinziira ku nteekateeka: omulimu, okuwummula mu ttuntu n'ebweru w'essaawa z'omulimu."
+  },
+  "options": {
+    "title": "Ennongoosereza",
+    "enabled": "Kiggule",
+    "enabledHelp": "Kizikiza okukola kw'ekyokka nga tolinzeeko kyongerwako. Teams esigala nga bw'eri.",
+    "language": "Olulimi",
+    "languageAuto": "Goberera ekyokulaba",
+    "languageUnreviewed": "Omuntu ayogera olulimi tannaba kwekebejja omubaaka guno. Guyinza okuba n'ensobi.",
+    "languageReport": "Lipoota ensobi",
+    "languageEdit": "Gitereeze mu fayiro",
+    "debug": "Ebiwandiiko by'okuggyawo ensobi",
+    "debugHelp": "Kikuuma ebiwandiiko by'ebyo ekyongerwako kye kikola mu Teams, ebiragibwa mu kulaba Ebiwandiiko by'okugenda mu nsobi, era kiwandiika ebisingako mu console y'olupapula lwa Teams. Kizikiddwa mu bulijjo.",
+    "saved": "Kitereddwa.",
+    "navigation": "Ebitundu by'ennongoosereza",
+    "about": "Ebikwata ku"
+  },
+  "about": {
+    "text": "Kikyusa okubeerawo kwo mu Microsoft Teams okusinziira ku nteekateeka, embeera yo esobole okugoberera olunaku lwo. Kisoma token y'olutuula lwa Teams mu mutwe okuyita empeereza y'okubeerawo eya Teams, era tewali kivaamu mu browser yo okuggyako okuyita okwo.",
+    "project": "Pulojekiti",
+    "source": "Koodi y'ensibuko",
+    "issues": "Lipoota ekizibu",
+    "privacy": "Enkola y'ekyama",
+    "licence": "Layisinsi ya MIT",
+    "version": "Enkyusa :version",
+    "website": "Omukutu",
+    "support": "Kwasa omukutu",
+    "madeBy": "Kikoleddwa Stanislas Poisson (Zairakai)",
+    "profiles": "Mpeereza",
+    "footerTitle": "Ebikwata ku mutandisi",
+    "footerText": "Stanislas Poisson, omukolo wa fullstack asinga, azimba enkola ya Zairakai mu lwatu era agikolera koodi butereevu ku Twitch.",
+    "group": "Ekibinja kya Zairakai"
+  },
+  "debug": {
+    "title": "Ebiwandiiko by'okuggyawo ensobi",
+    "record": "Wandiika ebiwandiiko",
+    "on": "Ebiwandiiko biggule.",
+    "off": "Ebiwandiiko bizikiddwa. Tewali kiwandiikibwa.",
+    "clear": "Longoosa",
+    "empty": "Tewali kiwandiikiddwa ekiseera kino."
+  },
+  "appearance": {
+    "title": "Endabika",
+    "help": "Langi, enjawulo y'ekitangaala, entambula n'ebiwandiiko, olabe era osome bulungi. Buli lupapula lw'ekyongerezeddwako lugoberera okulonda kuno.",
+    "themeLabel": "Omulamwa",
+    "theme": {
+      "auto": "Goberera enkola",
+      "light": "Kyeru",
+      "dark": "Kikwafu"
+    },
+    "visionLabel": "Okulaba langi",
+    "vision": {
+      "standard": "Ya bulijjo",
+      "red-green": "Obuzibe bwa langi emmyuufu-kiragala",
+      "blue-yellow": "Obuzibe bwa langi eya bbululu-kyenvu",
+      "monochrome": "Nga tewali langi"
+    },
+    "contrastLabel": "Enjawulo y'ekitangaala",
+    "contrast": {
+      "auto": "Goberera enkola",
+      "standard": "Ya bulijjo",
+      "high": "Waggulu"
+    },
+    "motionLabel": "Entambula",
+    "motion": {
+      "auto": "Goberera enkola",
+      "reduce": "Ekendezeddwa"
+    },
+    "scaleLabel": "Obunene bw'ebiwandiiko",
+    "spacingLabel": "Ebbanga ly'ebiwandiiko",
+    "spacing": {
+      "default": "Eya bulijjo",
+      "wide": "Ennene",
+      "wcag": "Wansi wa WCAG 1.4.12",
+      "widest": "Eyennyiriddwa ennyo"
+    },
+    "previewTitle": "Okulaba nga bukyali",
+    "previewHelp": "Bwe zityo empapula bwe zirabika n'okulonda kwo. Buli nkyukakyuka erabika wano mangu ddala.",
+    "previewText": "Guno ye lunyiriri lw'ekyokulabirako, okwekkaanya obunene bw'ebiwandiiko n'ebbanga wakati w'ennukuta, ebigambo n'ennyiriri.",
+    "previewLink": "Ekiyungo",
+    "previewPrimary": "Ekikolwa ekikulu",
+    "previewSecondary": "Ekikolwa ekirala",
+    "palette": "Langi",
+    "primary": "Ekikulu",
+    "success": "Obuwanguzi",
+    "warning": "Okulabula",
+    "error": "Ensobi",
+    "info": "Amawulire",
+    "successText": "Ennongoosereza etereddwa.",
+    "warningText": "Ekyongerwako kijja kuddamu okuteekebwa.",
+    "errorText": "Omuwendo guli bweru w'ekibinja.",
+    "infoText": "Enkyukakyuka ekola mangu."
+  },
+  "status": {
+    "available": "Aliwo",
+    "busy": "Mwesigwa",
+    "doNotDisturb": "Totaataaganya",
+    "beRightBack": "Nja kudda mangu",
+    "away": "Taliiwo",
+    "offline": "Tali ku mutimbagano"
+  },
+  "schedule": {
+    "title": "Enteekateeka",
+    "help": "Embeera ekyongerwako gye kiteeka mu Teams ku kitundu ky'olunaku kyonna. Ku Lwomukaaga ne ku Ssande, embeera ey'ebweru w'essaawa z'omulimu ekola olunaku lwonna.",
+    "times": "Ebiseera",
+    "workStart": "Entandikwa y'olunaku",
+    "lunchStart": "Entandikwa y'okuwummula mu ttuntu",
+    "lunchEnd": "Enkomerero y'okuwummula mu ttuntu",
+    "workEnd": "Enkomerero y'olunaku",
+    "order": "Ebiseera ebina birina okugoberera ennongoosereza y'olunaku.",
+    "statuses": "Embeera",
+    "duringWork": "Mu kiseera ky'omulimu",
+    "duringLunch": "Mu kiseera ky'okuwummula mu ttuntu",
+    "afterWork": "Ebweru w'essaawa z'omulimu n'enkomerero y'wiiki",
+    "afterWorkHelp": "Ekola nga olunaku terunnatandika, olunaku nga luwedde, n'olunaku lwonna ku Lwomukaaga ne ku Ssande.",
+    "save": "Tereka",
+    "reset": "Zzaawo ebya bulijjo",
+    "resetDone": "Ebya bulijjo bizzeemu.",
+    "errorFill": "Jjuza ebiseera ebina byonna.",
+    "errorOrder": "Ebiseera ebina birina okugoberera ennongoosereza y'olunaku: entandikwa, entandikwa y'ettuntu, enkomerero y'ettuntu, enkomerero."
+  },
+  "popup": {
+    "off": "Okukola kw'ekyokka kuzikiddwa. Teams esigala nga bw'eri.",
+    "accessNeeded": "Ekyongerwako kyetaaga olukusa lwo okukola mu Teams (Firefox eruyigiriza mu kifo ky'okulugaba mu kuteekebwa).",
+    "grantAccess": "Kkiriza okuyingira mu Teams",
+    "accessGranted": "Okuyingira kuweereddwa: zzaamu okuteeka ttabu ya Teams.",
+    "paused": "Kiyimirizibbwa: enkyukakyuka ekoleddwa mu Teams. Ekyongerwako kijja kuddamu okukitwala ku nkyukakyuka eddako ey'enteekateeka, oba mangu n'ekitone wansi.",
+    "target": "Embeera y'enteekateeka",
+    "lastApplied": "Embeera esembayo eteekeddwawo",
+    "token": "Olutuula lwa Teams",
+    "captured": "kikwatiddwa",
+    "notCaptured": "tekikwatiddwa",
+    "resume": "Weyongereyo n'okukola kw'ekyokka",
+    "resumeSent": "Okweyongerayo kutumiddwa.",
+    "noTab": "Tewali ttabu ya Teams eggule.",
+    "debug": "Embeera y'okukola ensobi",
+    "configure": "Enteekateeka n'ensengeka"
+  }
+}

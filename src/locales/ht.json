@@ -1,0 +1,142 @@
+{
+  "ext": {
+    "name": "Teams Auto Presence",
+    "description": "Li chanje prezans ou nan Microsoft Teams dapre yon orè: travay, poz manje midi ak deyò lè travay."
+  },
+  "options": {
+    "title": "Paramèt",
+    "enabled": "Aktive",
+    "enabledHelp": "Li dezaktive otomatizasyon an san li pa retire ekstansyon an. Teams rete jan li ye a.",
+    "language": "Lang",
+    "languageAuto": "Swiv navigatè a",
+    "languageUnreviewed": "Okenn moun ki pale lang nan pa verifye tradiksyon sa a. Li ka genyen erè.",
+    "languageReport": "Rapòte yon erè",
+    "languageEdit": "Korije l nan fichye a",
+    "debug": "Jounal debogaj",
+    "debugHelp": "Li kenbe yon jounal sou sa ekstansyon an fè nan Teams, montre nan vi Jounal debogaj, epi li ekri plis detay nan konsòl paj Teams lan. Dezaktive pa default.",
+    "saved": "Anrejistre.",
+    "navigation": "Seksyon paramèt yo",
+    "about": "Sou"
+  },
+  "about": {
+    "text": "Li chanje prezans ou nan Microsoft Teams dapre yon orè, pou estati ou swiv jounen ou. Li li tokèn sesyon Teams nan memwa pou rele sèvis prezans Teams, e anyen pa kite navigatè ou ankò eksepte apèl sa a.",
+    "project": "Pwojè",
+    "source": "Kòd sous",
+    "issues": "Rapòte yon pwoblèm",
+    "privacy": "Politik konfidansyalite",
+    "licence": "Lisans MIT",
+    "version": "Vèsyon :version",
+    "website": "Sit wèb",
+    "support": "Sipòte difizyon an",
+    "madeBy": "Fè pa Stanislas Poisson (Zairakai)",
+    "profiles": "Jwenn mwen",
+    "footerTitle": "Sou otè a",
+    "footerText": "Stanislas Poisson, devlopè fullstack sènyè, bati ekosistèm Zairakai a an piblik epi li pwograme l an dirèk sou Twitch.",
+    "group": "Gwoup Zairakai"
+  },
+  "debug": {
+    "title": "Jounal debogaj",
+    "record": "Anrejistre jounal la",
+    "on": "Jounal la aktive.",
+    "off": "Jounal la fèmen. Pa gen anyen ki anrejistre.",
+    "clear": "Efase",
+    "empty": "Anyen pa anrejistre ankò."
+  },
+  "appearance": {
+    "title": "Aparans",
+    "help": "Koulè, kontras, mouvman ak tèks, pou ou wè epi li pi byen. Chak paj ekstansyon an swiv chwa sa yo.",
+    "themeLabel": "Tèm",
+    "theme": {
+      "auto": "Swiv sistèm nan",
+      "light": "Klè",
+      "dark": "Fonse"
+    },
+    "visionLabel": "Vizyon koulè",
+    "vision": {
+      "standard": "Estanda",
+      "red-green": "Daltonis wouj-vèt",
+      "blue-yellow": "Daltonis ble-jòn",
+      "monochrome": "San koulè"
+    },
+    "contrastLabel": "Kontras",
+    "contrast": {
+      "auto": "Swiv sistèm nan",
+      "standard": "Estanda",
+      "high": "Wo"
+    },
+    "motionLabel": "Mouvman",
+    "motion": {
+      "auto": "Swiv sistèm nan",
+      "reduce": "Redui"
+    },
+    "scaleLabel": "Gwosè tèks",
+    "spacingLabel": "Espasman tèks",
+    "spacing": {
+      "default": "Òdinè",
+      "wide": "Laj",
+      "wcag": "Minimòm WCAG 1.4.12",
+      "widest": "Pi laj"
+    },
+    "previewTitle": "Apèsi",
+    "previewHelp": "Se konsa paj yo parèt ak chwa ou yo. Chak chanjman parèt isit la touswit.",
+    "previewText": "Sa a se yon paragraf egzanp, pou jije gwosè tèks la ak espas ant lèt, mo ak liy yo.",
+    "previewLink": "Yon lyen",
+    "previewPrimary": "Aksyon prensipal",
+    "previewSecondary": "Lòt aksyon",
+    "palette": "Koulè",
+    "primary": "Prensipal",
+    "success": "Siksè",
+    "warning": "Avètisman",
+    "error": "Erè",
+    "info": "Enfòmasyon",
+    "successText": "Paramèt la anrejistre.",
+    "warningText": "Ekstansyon an pral rechaje.",
+    "errorText": "Valè a deyò limit yo.",
+    "infoText": "Chanjman an aplike touswit."
+  },
+  "status": {
+    "available": "Disponib",
+    "busy": "Okipe",
+    "doNotDisturb": "Pa deranje",
+    "beRightBack": "M ap tounen talè",
+    "away": "Absan",
+    "offline": "Aliy"
+  },
+  "schedule": {
+    "title": "Orè",
+    "help": "Estati ekstansyon an mete nan Teams pou chak pati nan jounen an. Samdi ak dimanch, estati deyò lè travay la aplike tout jounen an.",
+    "times": "Lè",
+    "workStart": "Kòmansman jounen an",
+    "lunchStart": "Kòmansman poz manje midi",
+    "lunchEnd": "Fen poz manje midi",
+    "workEnd": "Fen jounen an",
+    "order": "Kat lè yo dwe swiv lòd jounen an.",
+    "statuses": "Estati",
+    "duringWork": "Pandan travay la",
+    "duringLunch": "Pandan poz manje midi",
+    "afterWork": "Deyò lè travay ak fen semèn",
+    "afterWorkHelp": "Aplike anvan kòmansman jounen an, apre fen jounen an, ak tout jounen samdi ak dimanch.",
+    "save": "Sove",
+    "reset": "Reyajiste sou valè default yo",
+    "resetDone": "Valè default yo tounen.",
+    "errorFill": "Ranpli kat lè yo.",
+    "errorOrder": "Kat lè yo dwe swiv lòd jounen an: kòmansman, kòmansman manje midi, fen manje midi, fen."
+  },
+  "popup": {
+    "off": "Otomatizasyon an dezaktive. Teams rete jan li ye a.",
+    "accessNeeded": "Ekstansyon an bezwen pèmisyon ou pou travay nan Teams (Firefox mande l olye li bay li pandan enstalasyon).",
+    "grantAccess": "Pèmèt aksè nan Teams",
+    "accessGranted": "Aksè akòde: rechaje onglè Teams ou a.",
+    "paused": "Mete sou poz: yon chanjman fèt nan Teams. Ekstansyon an reprann kontwòl nan pwochen chanjman orè a, oswa touswit ak bouton ki anba a.",
+    "target": "Estati orè a",
+    "lastApplied": "Dènye estati ki mete",
+    "token": "Sesyon Teams",
+    "captured": "kaptire",
+    "notCaptured": "pa kaptire",
+    "resume": "Kontinye otomatizasyon an",
+    "resumeSent": "Kontinye voye.",
+    "noTab": "Pa gen okenn onglè Teams ki louvri.",
+    "debug": "Mòd debogaj",
+    "configure": "Orè ak paramèt"
+  }
+}

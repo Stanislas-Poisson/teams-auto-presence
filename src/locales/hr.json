@@ -1,0 +1,142 @@
+{
+  "ext": {
+    "name": "Teams Auto Presence",
+    "description": "Mijenja vašu prisutnost u Microsoft Teamsu prema rasporedu: rad, stanka za ručak i izvan radnog vremena."
+  },
+  "options": {
+    "title": "Postavke",
+    "enabled": "Uključeno",
+    "enabledHelp": "Isključuje automatizaciju bez uklanjanja proširenja. Teams ostaje kakav jest.",
+    "language": "Jezik",
+    "languageAuto": "Prema pregledniku",
+    "languageUnreviewed": "Ovaj prijevod nije provjerila osoba koja govori taj jezik. Može sadržavati pogreške.",
+    "languageReport": "Prijavi pogrešku",
+    "languageEdit": "Ispravi u datoteci",
+    "debug": "Zapisnik otklanjanja pogrešaka",
+    "debugHelp": "Vodi zapisnik o tome što proširenje radi u Teamsu, prikazan u prikazu Zapisnik otklanjanja pogrešaka, i upisuje više detalja u konzolu stranice Teamsa. Prema zadanim postavkama isključeno.",
+    "saved": "Spremljeno.",
+    "navigation": "Odjeljci postavki",
+    "about": "O proširenju"
+  },
+  "about": {
+    "text": "Mijenja vašu prisutnost u Microsoft Teamsu prema rasporedu, tako da vaš status prati vaš dan. Čita token sesije Teamsa u memoriji kako bi pozvalo uslugu prisutnosti Teamsa, a iz vašeg preglednika ne izlazi ništa osim tog poziva.",
+    "project": "Projekt",
+    "source": "Izvorni kod",
+    "issues": "Prijavi problem",
+    "privacy": "Pravila privatnosti",
+    "licence": "MIT licencija",
+    "version": "Verzija :version",
+    "website": "Web-stranica",
+    "support": "Podrži stream",
+    "madeBy": "Autor: Stanislas Poisson (Zairakai)",
+    "profiles": "Pronađite me",
+    "footerTitle": "O autoru",
+    "footerText": "Stanislas Poisson, viši fullstack programer, otvoreno gradi ekosustav Zairakai i programira ga uživo na Twitchu.",
+    "group": "Skupina Zairakai"
+  },
+  "debug": {
+    "title": "Zapisnik otklanjanja pogrešaka",
+    "record": "Bilježi dnevnik",
+    "on": "Zapisnik je uključen.",
+    "off": "Dnevnik je isključen. Ništa se ne bilježi.",
+    "clear": "Očisti",
+    "empty": "Još ništa nije zabilježeno."
+  },
+  "appearance": {
+    "title": "Izgled",
+    "help": "Boje, kontrast, kretanje i tekst, da biste vidjeli i čitali što bolje. Svaka stranica proširenja prati ove odabire.",
+    "themeLabel": "Tema",
+    "theme": {
+      "auto": "Prema sustavu",
+      "light": "Svijetla",
+      "dark": "Tamna"
+    },
+    "visionLabel": "Vid boja",
+    "vision": {
+      "standard": "Standardno",
+      "red-green": "Daltonizam crveno-zeleno",
+      "blue-yellow": "Daltonizam plavo-žuto",
+      "monochrome": "Bez boje"
+    },
+    "contrastLabel": "Kontrast",
+    "contrast": {
+      "auto": "Prema sustavu",
+      "standard": "Standardni",
+      "high": "Visok"
+    },
+    "motionLabel": "Kretanje",
+    "motion": {
+      "auto": "Prema sustavu",
+      "reduce": "Smanjeno"
+    },
+    "scaleLabel": "Veličina teksta",
+    "spacingLabel": "Razmak teksta",
+    "spacing": {
+      "default": "Uobičajeno",
+      "wide": "Široko",
+      "wcag": "Minimum prema WCAG 1.4.12",
+      "widest": "Najšire"
+    },
+    "previewTitle": "Pregled",
+    "previewHelp": "Ovako stranice izgledaju s vašim odabirima. Svaka promjena ovdje se vidi odmah.",
+    "previewText": "Ovo je primjer odlomka za procjenu veličine teksta i razmaka između slova, riječi i redaka.",
+    "previewLink": "Poveznica",
+    "previewPrimary": "Glavna radnja",
+    "previewSecondary": "Druga radnja",
+    "palette": "Boje",
+    "primary": "Glavna",
+    "success": "Uspjeh",
+    "warning": "Upozorenje",
+    "error": "Pogreška",
+    "info": "Informacija",
+    "successText": "Postavka je spremljena.",
+    "warningText": "Proširenje će se ponovno učitati.",
+    "errorText": "Vrijednost je izvan raspona.",
+    "infoText": "Promjena vrijedi odmah."
+  },
+  "status": {
+    "available": "Dostupan",
+    "busy": "Zauzet",
+    "doNotDisturb": "Ne ometaj",
+    "beRightBack": "Odmah se vraćam",
+    "away": "Odsutan",
+    "offline": "Izvan mreže"
+  },
+  "schedule": {
+    "title": "Raspored",
+    "help": "Status koji proširenje postavlja u Teamsu za svaki dio dana. U subotu i nedjelju status izvan radnog vremena vrijedi cijeli dan.",
+    "times": "Vremena",
+    "workStart": "Početak dana",
+    "lunchStart": "Početak stanke za ručak",
+    "lunchEnd": "Kraj stanke za ručak",
+    "workEnd": "Kraj dana",
+    "order": "Četiri vremena moraju slijediti redoslijed dana.",
+    "statuses": "Statusi",
+    "duringWork": "Tijekom rada",
+    "duringLunch": "Tijekom stanke za ručak",
+    "afterWork": "Izvan radnog vremena i vikend",
+    "afterWorkHelp": "Vrijedi prije početka dana, nakon kraja dana te cijeli dan u subotu i nedjelju.",
+    "save": "Spremi",
+    "reset": "Vrati na zadane vrijednosti",
+    "resetDone": "Zadane vrijednosti su vraćene.",
+    "errorFill": "Ispunite sva četiri vremena.",
+    "errorOrder": "Četiri vremena moraju slijediti redoslijed dana: početak, početak ručka, kraj ručka, kraj."
+  },
+  "popup": {
+    "off": "Automatizacija je isključena. Teams ostaje kakav jest.",
+    "accessNeeded": "Proširenju je potrebno vaše dopuštenje za rad u Teamsu (Firefox ga traži umjesto da ga dodijeli pri instalaciji).",
+    "grantAccess": "Dopusti pristup Teamsu",
+    "accessGranted": "Pristup odobren: ponovno učitajte karticu Teamsa.",
+    "paused": "Pauzirano: u Teamsu je napravljena promjena. Proširenje ponovno preuzima pri sljedećoj promjeni rasporeda ili odmah gumbom ispod.",
+    "target": "Status rasporeda",
+    "lastApplied": "Zadnji postavljeni status",
+    "token": "Sesija Teamsa",
+    "captured": "uhvaćena",
+    "notCaptured": "neuhvaćena",
+    "resume": "Nastavi automatizaciju",
+    "resumeSent": "Nastavak poslan.",
+    "noTab": "Nijedna kartica Teamsa nije otvorena.",
+    "debug": "Način otklanjanja pogrešaka",
+    "configure": "Raspored i postavke"
+  }
+}

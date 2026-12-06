@@ -1,0 +1,142 @@
+{
+  "ext": {
+    "name": "Teams Auto Presence",
+    "description": "Ishintsha ubukhona bakho ku-Microsoft Teams ngokuya ngesikhathi: umsebenzi, ikhefu lasemini nangaphandle kwamahora omsebenzi."
+  },
+  "options": {
+    "title": "Izilungiselelo",
+    "enabled": "Kuvuliwe",
+    "enabledHelp": "Ivala ukuzenzekela ngaphandle kokususa isandiso. I-Teams ihlala injalo.",
+    "language": "Ulimi",
+    "languageAuto": "Landela isiphequluli",
+    "languageUnreviewed": "Lokhu kuhunyushwa akuhlolwanga umuntu okhuluma ulimi. Kungaba neziphosiso.",
+    "languageReport": "Bika iphutha",
+    "languageEdit": "Kulungise kufayela",
+    "debug": "Irekhodi lokususa amaphutha",
+    "debugHelp": "Igcina irekhodi lalokho okwenziwa isandiso ku-Teams, elibonisiwe kumbono we-Irekhodi lokususa amaphutha, futhi ibhala imininingwane eyengeziwe kukhonsoli yekhasi le-Teams. Ivaliwe ngokuzenzakalelayo.",
+    "saved": "Kulondoloziwe.",
+    "navigation": "Izingxenye zezilungiselelo",
+    "about": "Mayelana"
+  },
+  "about": {
+    "text": "Ishintsha ubukhona bakho ku-Microsoft Teams ngokuya ngesikhathi, ukuze isimo sakho silandele usuku lwakho. Ifunda ithokheni yesikhathi se-Teams kumemori ukuze ibize isevisi yobukhona ye-Teams, futhi akukho okushiya isibhekabheka sakho ngaphandle kwalokho kubiza.",
+    "project": "Iphrojekthi",
+    "source": "Ikhodi yomthombo",
+    "issues": "Bika inkinga",
+    "privacy": "Inqubomgomo yobumfihlo",
+    "licence": "Ilayisense ye-MIT",
+    "version": "Inguqulo :version",
+    "website": "Iwebhusayithi",
+    "support": "Skhela umsakazo",
+    "madeBy": "Yenziwe nguStanislas Poisson (Zairakai)",
+    "profiles": "Ngifune",
+    "footerTitle": "Mayelana nombhali",
+    "footerText": "UStanislas Poisson, umthuthukisi we-fullstack ophezulu, wakha indawo yeZairakai obala futhi uyayikhoda bukhoma ku-Twitch.",
+    "group": "Iqembu leZairakai"
+  },
+  "debug": {
+    "title": "Irekhodi lokususa amaphutha",
+    "record": "Qopha ilogi",
+    "on": "Irekhodi livuliwe.",
+    "off": "Ilogi ivaliwe. Akukho okuqoshwayo.",
+    "clear": "Sula",
+    "empty": "Akukabikho okurekhodiwe okwamanje."
+  },
+  "appearance": {
+    "title": "Ukubukeka",
+    "help": "Imibala, ukuhlukana kokukhanya, ukunyakaza nombhalo, ukuze ubone futhi ufunde kangcono. Ikhasi ngalinye lesandiso lilandela lokhu okukhethile.",
+    "themeLabel": "Itimu",
+    "theme": {
+      "auto": "Landela isistimu",
+      "light": "Kukhanya",
+      "dark": "Kumnyama"
+    },
+    "visionLabel": "Ukubona imibala",
+    "vision": {
+      "standard": "Okujwayelekile",
+      "red-green": "Ubumpumputhe bemibala obubomvu-oluhlaza",
+      "blue-yellow": "Ubumpumputhe bemibala okuluhlaza okwesibhakabhaka-phuzi",
+      "monochrome": "Akukho mbala"
+    },
+    "contrastLabel": "Ukuhlukana kokukhanya",
+    "contrast": {
+      "auto": "Landela isistimu",
+      "standard": "Okujwayelekile",
+      "high": "Phezulu"
+    },
+    "motionLabel": "Ukunyakaza",
+    "motion": {
+      "auto": "Landela isistimu",
+      "reduce": "Kuncishisiwe"
+    },
+    "scaleLabel": "Usayizi wombhalo",
+    "spacingLabel": "Isikhala sombhalo",
+    "spacing": {
+      "default": "Esijwayelekile",
+      "wide": "Banzi",
+      "wcag": "Okuphansi kakhulu kwe-WCAG 1.4.12",
+      "widest": "Okubanzi kakhulu"
+    },
+    "previewTitle": "Ukubuka kuqala",
+    "previewHelp": "Nanku ukuthi amakhasi abukeka kanjani ngokukhetha kwakho. Ukuguquka ngakunye kuvela lapha ngaso leso sikhathi.",
+    "previewText": "Lena ingxenye yesibonelo, yokulinganisa usayizi wombhalo nesikhala phakathi kwezinhlamvu, amagama nemigqa.",
+    "previewLink": "Isixhumanisi",
+    "previewPrimary": "Isenzo esikhulu",
+    "previewSecondary": "Esinye isenzo",
+    "palette": "Imibala",
+    "primary": "Eyinhloko",
+    "success": "Impumelelo",
+    "warning": "Isixwayiso",
+    "error": "Iphutha",
+    "info": "Ulwazi",
+    "successText": "Isilungiselelo sigcinwe.",
+    "warningText": "Isandiso sizalayishwa kabusha.",
+    "errorText": "Inani liphandle kwebanga.",
+    "infoText": "Ushintsho lusebenza ngokushesha."
+  },
+  "status": {
+    "available": "Ukhona",
+    "busy": "Uqeqeshiwe",
+    "doNotDisturb": "Ungaphazamisi",
+    "beRightBack": "Ngizobuya masinyane",
+    "away": "Ukude",
+    "offline": "Akaxhunyiwe"
+  },
+  "schedule": {
+    "title": "Isikhathi",
+    "help": "Isimo esisethwa isandiso ku-Teams ngengxenye ngayinye yosuku. NgoMgqibelo nangeSonto, isimo sangaphandle kwamahora omsebenzi sisebenza usuku lonke.",
+    "times": "Izikhathi",
+    "workStart": "Ukuqala kosuku",
+    "lunchStart": "Ukuqala kwekhefu lasemini",
+    "lunchEnd": "Ukuphela kwekhefu lasemini",
+    "workEnd": "Ukuphela kosuku",
+    "order": "Izikhathi ezine kufanele zilandele ukulandelana kosuku.",
+    "statuses": "Izimo",
+    "duringWork": "Ngesikhathi somsebenzi",
+    "duringLunch": "Ngesikhathi sekhefu lasemini",
+    "afterWork": "Ngaphandle kwamahora omsebenzi nempelasonto",
+    "afterWorkHelp": "Kusebenza ngaphambi kokuqala kosuku, ngemva kokuphela kosuku, nosuku lonke NgoMgqibelo nangeSonto.",
+    "save": "Londoloza",
+    "reset": "Setha kabusha ezijwayelekile",
+    "resetDone": "Amanani ajwayelekile abuyile.",
+    "errorFill": "Gcwalisa zonke izikhathi ezine.",
+    "errorOrder": "Izikhathi ezine kufanele zilandele ukulandelana kosuku: ukuqala, ukuqala kwasemini, ukuphela kwasemini, ukuphela."
+  },
+  "popup": {
+    "off": "Ukuzenzekela kuvaliwe. I-Teams ihlala injalo.",
+    "accessNeeded": "Isandiso sidinga imvume yakho ukusebenza ku-Teams (i-Firefox iyayicela esikhundleni sokuyinikeza ekufakweni).",
+    "grantAccess": "Vumela ukufinyelela ku-Teams",
+    "accessGranted": "Ukufinyelela kunikeziwe: layisha kabusha ithebhu yakho ye-Teams.",
+    "paused": "Kumiswe isikhashana: kwenziwe ushintsho ku-Teams. Isandiso sibuyisa futhi ushintsho olulandelayo lwesikhathi, noma ngokushesha ngenkinobho engezansi.",
+    "target": "Isimo sesikhathi",
+    "lastApplied": "Isimo sokugcina esisethiwe",
+    "token": "Isikhathi se-Teams",
+    "captured": "sithathiwe",
+    "notCaptured": "asithathiwe",
+    "resume": "Qhubeka nokuzenzekela",
+    "resumeSent": "Ukuqhubeka kuthunyelwe.",
+    "noTab": "Alikho ithebhu ye-Teams evuliwe.",
+    "debug": "Imodi yokususa amaphutha",
+    "configure": "Isikhathi nezilungiselelo"
+  }
+}

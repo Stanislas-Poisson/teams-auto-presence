@@ -1,0 +1,142 @@
+{
+  "ext": {
+    "name": "Teams Auto Presence",
+    "description": "Mengubah kehadiran Microsoft Teams Anda menurut jadwal: kerja, istirahat makan siang, dan di luar jam kerja."
+  },
+  "options": {
+    "title": "Pengaturan",
+    "enabled": "Diaktifkan",
+    "enabledHelp": "Mematikan otomatisasi tanpa menghapus ekstensi. Teams tetap seperti apa adanya.",
+    "language": "Bahasa",
+    "languageAuto": "Ikuti browser",
+    "languageUnreviewed": "Terjemahan ini belum diperiksa oleh orang yang menguasai bahasanya. Mungkin ada kesalahan.",
+    "languageReport": "Laporkan kesalahan",
+    "languageEdit": "Perbaiki di file",
+    "debug": "Log debug",
+    "debugHelp": "Menyimpan log tentang apa yang dilakukan ekstensi di Teams, ditampilkan di tampilan Log debug, dan menulis lebih banyak detail di konsol halaman Teams. Nonaktif secara default.",
+    "saved": "Tersimpan.",
+    "navigation": "Bagian pengaturan",
+    "about": "Tentang"
+  },
+  "about": {
+    "text": "Mengubah kehadiran Microsoft Teams Anda menurut jadwal, agar status Anda mengikuti hari Anda. Ekstensi membaca token sesi Teams di memori untuk memanggil layanan kehadiran Teams, dan tidak ada yang keluar dari browser Anda selain panggilan itu.",
+    "project": "Proyek",
+    "source": "Kode sumber",
+    "issues": "Laporkan masalah",
+    "privacy": "Kebijakan privasi",
+    "licence": "Lisensi MIT",
+    "version": "Versi :version",
+    "website": "Situs web",
+    "support": "Dukung streaming",
+    "madeBy": "Dibuat oleh Stanislas Poisson (Zairakai)",
+    "profiles": "Temukan saya",
+    "footerTitle": "Tentang pembuat",
+    "footerText": "Stanislas Poisson, pengembang fullstack senior, membangun ekosistem Zairakai secara terbuka dan memprogramnya langsung di Twitch.",
+    "group": "Grup Zairakai"
+  },
+  "debug": {
+    "title": "Log debug",
+    "record": "Rekam log",
+    "on": "Log aktif.",
+    "off": "Log dimatikan. Tidak ada yang direkam.",
+    "clear": "Hapus",
+    "empty": "Belum ada yang dicatat."
+  },
+  "appearance": {
+    "title": "Tampilan",
+    "help": "Warna, kontras, gerakan, dan teks, agar Anda dapat melihat dan membaca dengan baik. Setiap halaman ekstensi mengikuti pilihan ini.",
+    "themeLabel": "Tema",
+    "theme": {
+      "auto": "Ikuti sistem",
+      "light": "Terang",
+      "dark": "Gelap"
+    },
+    "visionLabel": "Penglihatan warna",
+    "vision": {
+      "standard": "Standar",
+      "red-green": "Buta warna merah-hijau",
+      "blue-yellow": "Buta warna biru-kuning",
+      "monochrome": "Tanpa warna"
+    },
+    "contrastLabel": "Kontras",
+    "contrast": {
+      "auto": "Ikuti sistem",
+      "standard": "Standar",
+      "high": "Tinggi"
+    },
+    "motionLabel": "Gerakan",
+    "motion": {
+      "auto": "Ikuti sistem",
+      "reduce": "Dikurangi"
+    },
+    "scaleLabel": "Ukuran teks",
+    "spacingLabel": "Jarak teks",
+    "spacing": {
+      "default": "Biasa",
+      "wide": "Lebar",
+      "wcag": "Minimum WCAG 1.4.12",
+      "widest": "Terlebar"
+    },
+    "previewTitle": "Pratinjau",
+    "previewHelp": "Begini tampilan halaman dengan pilihan Anda. Setiap perubahan langsung terlihat di sini.",
+    "previewText": "Ini adalah paragraf contoh untuk menilai ukuran teks dan jarak antarhuruf, antarkata, dan antarbaris.",
+    "previewLink": "Sebuah tautan",
+    "previewPrimary": "Tindakan utama",
+    "previewSecondary": "Tindakan lain",
+    "palette": "Warna",
+    "primary": "Utama",
+    "success": "Berhasil",
+    "warning": "Peringatan",
+    "error": "Kesalahan",
+    "info": "Informasi",
+    "successText": "Pengaturan telah disimpan.",
+    "warningText": "Ekstensi akan dimuat ulang.",
+    "errorText": "Nilai berada di luar rentang.",
+    "infoText": "Perubahan berlaku seketika."
+  },
+  "status": {
+    "available": "Tersedia",
+    "busy": "Sibuk",
+    "doNotDisturb": "Jangan ganggu",
+    "beRightBack": "Segera kembali",
+    "away": "Pergi",
+    "offline": "Offline"
+  },
+  "schedule": {
+    "title": "Jadwal",
+    "help": "Status yang ditetapkan ekstensi di Teams untuk setiap bagian hari. Pada hari Sabtu dan Minggu, status di luar jam kerja berlaku sepanjang hari.",
+    "times": "Waktu",
+    "workStart": "Awal hari",
+    "lunchStart": "Awal istirahat makan siang",
+    "lunchEnd": "Akhir istirahat makan siang",
+    "workEnd": "Akhir hari",
+    "order": "Keempat waktu harus mengikuti urutan hari.",
+    "statuses": "Status",
+    "duringWork": "Saat bekerja",
+    "duringLunch": "Saat istirahat makan siang",
+    "afterWork": "Di luar jam kerja dan akhir pekan",
+    "afterWorkHelp": "Berlaku sebelum awal hari, setelah akhir hari, dan sepanjang hari pada hari Sabtu dan Minggu.",
+    "save": "Simpan",
+    "reset": "Setel ulang ke default",
+    "resetDone": "Nilai default telah kembali.",
+    "errorFill": "Isi keempat waktu.",
+    "errorOrder": "Keempat waktu harus mengikuti urutan hari: awal, awal makan siang, akhir makan siang, akhir."
+  },
+  "popup": {
+    "off": "Otomatisasi mati. Teams tetap seperti apa adanya.",
+    "accessNeeded": "Ekstensi memerlukan izin Anda untuk bekerja di Teams (Firefox memintanya alih-alih memberikannya saat pemasangan).",
+    "grantAccess": "Izinkan akses ke Teams",
+    "accessGranted": "Akses diberikan: muat ulang tab Teams Anda.",
+    "paused": "Dijeda: sebuah perubahan dibuat di Teams. Ekstensi mengambil alih lagi pada perubahan jadwal berikutnya, atau seketika dengan tombol di bawah.",
+    "target": "Status jadwal",
+    "lastApplied": "Status terakhir yang ditetapkan",
+    "token": "Sesi Teams",
+    "captured": "tertangkap",
+    "notCaptured": "tidak tertangkap",
+    "resume": "Lanjutkan otomatisasi",
+    "resumeSent": "Permintaan lanjut terkirim.",
+    "noTab": "Tidak ada tab Teams yang terbuka.",
+    "debug": "Mode debug",
+    "configure": "Jadwal dan pengaturan"
+  }
+}

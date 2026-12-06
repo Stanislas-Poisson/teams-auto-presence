@@ -1,0 +1,142 @@
+{
+  "ext": {
+    "name": "Teams Auto Presence",
+    "description": "Ännert deng Präsenz a Microsoft Teams no engem Zäitplang: Aarbecht, Mëttespaus an ausser Aarbechtszäit."
+  },
+  "options": {
+    "title": "Astellungen",
+    "enabled": "Aktivéiert",
+    "enabledHelp": "Schalt d'Automatiséierung aus ouni d'Erweiderung ewechzehuelen. Teams bleift wéi et ass.",
+    "language": "Sprooch",
+    "languageAuto": "Dem Browser follegen",
+    "languageUnreviewed": "Dës Iwwersetzung gouf net vun enger Persoun gepréift, déi d'Sprooch schwätzt. Si ka Feeler enthalen.",
+    "languageReport": "E Feeler mellen",
+    "languageEdit": "An der Datei korrigéieren",
+    "debug": "Debug-Protokoll",
+    "debugHelp": "Féiert e Protokoll doriwwer, wat d'Erweiderung a Teams mécht, gewisen an der Usiicht Debug-Protokoll, an schreift méi Detailer an d'Konsol vun der Teams-Säit. Standardméisseg aus.",
+    "saved": "Gespäichert.",
+    "navigation": "Beräicher vun den Astellungen",
+    "about": "Iwwer"
+  },
+  "about": {
+    "text": "Ännert deng Präsenz a Microsoft Teams no engem Zäitplang, sou datt däi Status dengem Dag follegt. Si liest de Sessiounstoken vun Teams am Gedächtnis fir de Präsenzdéngscht vun Teams opzeruffen, an näischt verléisst däi Browser ausser deem Opruff.",
+    "project": "Projet",
+    "source": "Quellcode",
+    "issues": "E Problem mellen",
+    "privacy": "Dateschutzrichtlinn",
+    "licence": "MIT-Lizenz",
+    "version": "Versioun :version",
+    "website": "Websäit",
+    "support": "De Stream ënnerstëtzen",
+    "madeBy": "Gemaach vum Stanislas Poisson (Zairakai)",
+    "profiles": "Fënnt mech",
+    "footerTitle": "Iwwer den Auteur",
+    "footerText": "De Stanislas Poisson, Senior-Fullstack-Entwéckler, baut d'Zairakai-Ökosystem oppen op a programméiert et live op Twitch.",
+    "group": "D'Zairakai-Grupp"
+  },
+  "debug": {
+    "title": "Debug-Protokoll",
+    "record": "De Logbuch opzeechnen",
+    "on": "De Protokoll ass un.",
+    "off": "De Logbuch ass aus. Et gëtt näischt opgeholl.",
+    "clear": "Eidel maachen",
+    "empty": "Nach näischt protokolléiert."
+  },
+  "appearance": {
+    "title": "Aussoen",
+    "help": "Faarwen, Kontrast, Beweegung an Text, fir esou gutt wéi méiglech ze gesinn an ze liesen. All Säit vun der Erweiderung follegt dës Choixen.",
+    "themeLabel": "Thema",
+    "theme": {
+      "auto": "Dem System follegen",
+      "light": "Hell",
+      "dark": "Däischter"
+    },
+    "visionLabel": "Faarfsinn",
+    "vision": {
+      "standard": "Standard",
+      "red-green": "Rout-gréng Faarfblannheet",
+      "blue-yellow": "Blo-giel Faarfblannheet",
+      "monochrome": "Keng Faarf"
+    },
+    "contrastLabel": "Kontrast",
+    "contrast": {
+      "auto": "Dem System follegen",
+      "standard": "Standard",
+      "high": "Héich"
+    },
+    "motionLabel": "Beweegung",
+    "motion": {
+      "auto": "Dem System follegen",
+      "reduce": "Reduzéiert"
+    },
+    "scaleLabel": "Textgréisst",
+    "spacingLabel": "Textofstand",
+    "spacing": {
+      "default": "Üblech",
+      "wide": "Breet",
+      "wcag": "Minimum vum WCAG 1.4.12",
+      "widest": "Am breetsten"
+    },
+    "previewTitle": "Virschau",
+    "previewHelp": "Esou gesinn d'Säite mat Ären Choixen aus. All Ännerung gëtt hei direkt ugewisen.",
+    "previewText": "Dat ass en Beispillabschnitt, fir d'Textgréisst an den Ofstand tëscht de Bustawen, de Wierder an de Zeilen ze beuerteelen.",
+    "previewLink": "E Link",
+    "previewPrimary": "Haaptaktioun",
+    "previewSecondary": "Aner Aktioun",
+    "palette": "Faarwen",
+    "primary": "Primär",
+    "success": "Erfolleg",
+    "warning": "Warnung",
+    "error": "Feeler",
+    "info": "Informatioun",
+    "successText": "D'Astellung gouf gespäichert.",
+    "warningText": "D'Erweiderung gëtt nei gelueden.",
+    "errorText": "De Wäert ass ausserhalb vum Beräich.",
+    "infoText": "D'Ännerung gëllt direkt."
+  },
+  "status": {
+    "available": "Disponibel",
+    "busy": "Beschäftegt",
+    "doNotDisturb": "Net stéieren",
+    "beRightBack": "Sinn direkt zréck",
+    "away": "Ewech",
+    "offline": "Offline"
+  },
+  "schedule": {
+    "title": "Zäitplang",
+    "help": "De Status, deen d'Erweiderung a Teams fir all Deel vum Dag setzt. Samschdes a sonndes gëllt de Status ausser Aarbechtszäit de ganzen Dag.",
+    "times": "Zäiten",
+    "workStart": "Ufank vum Dag",
+    "lunchStart": "Ufank vun der Mëttespaus",
+    "lunchEnd": "Enn vun der Mëttespaus",
+    "workEnd": "Enn vum Dag",
+    "order": "Déi véier Zäite mussen der Reiefolleg vum Dag follegen.",
+    "statuses": "Statussen",
+    "duringWork": "Wärend der Aarbecht",
+    "duringLunch": "Wärend der Mëttespaus",
+    "afterWork": "Ausser Aarbechtszäit a Weekend",
+    "afterWorkHelp": "Gëllt virum Ufank vum Dag, no dem Enn vum Dag a samschdes a sonndes de ganzen Dag.",
+    "save": "Späicheren",
+    "reset": "Op d'Standardwäerter zrécksetzen",
+    "resetDone": "D'Standardwäerter sinn zréck.",
+    "errorFill": "Fëll all véier Zäiten aus.",
+    "errorOrder": "Déi véier Zäite mussen der Reiefolleg vum Dag follegen: Ufank, Mëttesufank, Mëttesenn, Enn."
+  },
+  "popup": {
+    "off": "D'Automatiséierung ass aus. Teams bleift wéi et ass.",
+    "accessNeeded": "D'Erweiderung brauch deng Erlaabnis fir a Teams ze schaffen (Firefox freet se, amplaz se bei der Installatioun ze ginn).",
+    "grantAccess": "Zougrëff op Teams erlaben",
+    "accessGranted": "Zougrëff ginn: lued däi Teams-Tab nei.",
+    "paused": "Ënnerbrach: a Teams gouf eng Ännerung gemaach. D'Erweiderung iwwerhëlt erëm bei der nächster Ännerung vum Zäitplang, oder direkt mam Knäppchen drënner.",
+    "target": "Status vum Zäitplang",
+    "lastApplied": "Lescht gesate Status",
+    "token": "Teams-Sessioun",
+    "captured": "erfaasst",
+    "notCaptured": "net erfaasst",
+    "resume": "Automatiséierung weiderféieren",
+    "resumeSent": "Weiderféiere geschéckt.",
+    "noTab": "Et ass keen Teams-Tab op.",
+    "debug": "Debug-Modus",
+    "configure": "Zäitplang an Astellungen"
+  }
+}

@@ -1,0 +1,142 @@
+{
+  "ext": {
+    "name": "Teams Auto Presence",
+    "description": "Cambia vòstra preséncia dins Microsoft Teams segon un orari: trabalh, pausa dejunar e defòra de las oras de trabalh."
+  },
+  "options": {
+    "title": "Paramètres",
+    "enabled": "Activada",
+    "enabledHelp": "Desactiva l'automatizacion sens levar l'extension. Teams demòra coma es.",
+    "language": "Lenga",
+    "languageAuto": "Seguir lo navegador",
+    "languageUnreviewed": "Aquesta traduccion es pas estada verificada per una persona que parla la lenga. Pòt contenir d'errors.",
+    "languageReport": "Senhalar una error",
+    "languageEdit": "La corregir dins lo fichièr",
+    "debug": "Jornal de desbugatge",
+    "debugHelp": "Gardar un jornal de çò que fa l'extension dins Teams, afichat dins la vista Jornal de desbugatge, e escriu mai de detalhs dins la consòla de la pagina de Teams. Desactivat per defaut.",
+    "saved": "Enregistrat.",
+    "navigation": "Seccions dels paramètres",
+    "about": "A prepaus"
+  },
+  "about": {
+    "text": "Cambia vòstra preséncia dins Microsoft Teams segon un orari, per que vòstre estat siague lo de vòstra jornada. Legís en memòria lo geton de session de Teams per apelar lo servici de preséncia de Teams, e res non sòrt de vòstre navegador levat aquel apèl.",
+    "project": "Projècte",
+    "source": "Còdi font",
+    "issues": "Senhalar un problèma",
+    "privacy": "Politica de confidencialitat",
+    "licence": "Licéncia MIT",
+    "version": "Version :version",
+    "website": "Site web",
+    "support": "Sostenir lo stream",
+    "madeBy": "Fach per Stanislas Poisson (Zairakai)",
+    "profiles": "Trobatz-me",
+    "footerTitle": "A prepaus de l'autor",
+    "footerText": "Stanislas Poisson, desvolopaire fullstack sènior, bastís l'ecosistèma Zairakai en dobèrt e lo programa en dirècte sus Twitch.",
+    "group": "Lo grop Zairakai"
+  },
+  "debug": {
+    "title": "Jornal de desbugatge",
+    "record": "Enregistrar lo jornal",
+    "on": "Lo jornal es activat.",
+    "off": "Lo jornal es desactivat. Cap de causa es pas enregistrada.",
+    "clear": "Escafar",
+    "empty": "Pas res d'enregistrat enjorn."
+  },
+  "appearance": {
+    "title": "Aparença",
+    "help": "Colors, contraste, movement e tèxt, per veire e legir lo melhor possible. Cada pagina de l'extension seguís aquestas causidas.",
+    "themeLabel": "Tèma",
+    "theme": {
+      "auto": "Seguir lo sistèma",
+      "light": "Clar",
+      "dark": "Fosc"
+    },
+    "visionLabel": "Vision de las colors",
+    "vision": {
+      "standard": "Estandard",
+      "red-green": "Daltonisme ròse-verd",
+      "blue-yellow": "Daltonisme blau-jaune",
+      "monochrome": "Sens color"
+    },
+    "contrastLabel": "Contraste",
+    "contrast": {
+      "auto": "Seguir lo sistèma",
+      "standard": "Estandard",
+      "high": "Naut"
+    },
+    "motionLabel": "Movement",
+    "motion": {
+      "auto": "Seguir lo sistèma",
+      "reduce": "Reduch"
+    },
+    "scaleLabel": "Talha del tèxt",
+    "spacingLabel": "Espaciament del tèxt",
+    "spacing": {
+      "default": "Usual",
+      "wide": "Larg",
+      "wcag": "Minimum de WCAG 1.4.12",
+      "widest": "Lo mai larg"
+    },
+    "previewTitle": "Previsualizacion",
+    "previewHelp": "Parièr se vesent las paginas amb vòstras causidas. Cada cambiament s'afichèt aquí a l'instant.",
+    "previewText": "Aquò es un paragraf d'exemple, per jutjar la talha del tèxt e l'espaci entre las letras, los mots e las linhas.",
+    "previewLink": "Un ligam",
+    "previewPrimary": "Accion principala",
+    "previewSecondary": "Autra accion",
+    "palette": "Colors",
+    "primary": "Principala",
+    "success": "Capitada",
+    "warning": "Avertiment",
+    "error": "Error",
+    "info": "Informacion",
+    "successText": "Lo paramètre es estat enregistrat.",
+    "warningText": "L'extension serà tornada cargar.",
+    "errorText": "La valor es defòra de l'interval.",
+    "infoText": "Lo cambiament s'aplica sul pic."
+  },
+  "status": {
+    "available": "Disponible",
+    "busy": "Ocupat",
+    "doNotDisturb": "Pas desrengar",
+    "beRightBack": "Torni lèu",
+    "away": "Absent",
+    "offline": "Fòra linha"
+  },
+  "schedule": {
+    "title": "Orari",
+    "help": "L'estat qu'estableis l'extension dins Teams per cada part de la jornada. Lo dissabte e lo dimenge, l'estat defòra de las oras de trabalh s'aplica tota la jornada.",
+    "times": "Oras",
+    "workStart": "Començament de la jornada",
+    "lunchStart": "Començament de la pausa dejunar",
+    "lunchEnd": "Fin de la pausa dejunar",
+    "workEnd": "Fin de la jornada",
+    "order": "Las quatre oras devon seguir l'òrdre de la jornada.",
+    "statuses": "Estats",
+    "duringWork": "Pendent lo trabalh",
+    "duringLunch": "Pendent la pausa dejunar",
+    "afterWork": "Defòra de las oras de trabalh e cap de setmana",
+    "afterWorkHelp": "S'aplica abans lo començament de la jornada, aprèp sa fin, e tota la jornada lo dissabte e lo dimenge.",
+    "save": "Enregistrar",
+    "reset": "Reïnicializar los valors per defaut",
+    "resetDone": "Los valors per defaut son tornats.",
+    "errorFill": "Emplena las quatre oras.",
+    "errorOrder": "Las quatre oras devon seguir l'òrdre de la jornada: començament, començament del dejunar, fin del dejunar, fin."
+  },
+  "popup": {
+    "off": "L'automatizacion es desactivada. Teams demòra coma es.",
+    "accessNeeded": "L'extension a besonh de vòstra permission per foncionar dins Teams (Firefox la demanda al lòc de l'acordar a l'installacion).",
+    "grantAccess": "Autorizar l'accès a Teams",
+    "accessGranted": "Accès acordat : tornatz cargar l'onglet de Teams.",
+    "paused": "En pausa : un cambiament es estat fach dins Teams. L'extension tòrna préner lo contraròtle al cambiament seguent de l'orari, o sul pic amb lo boton çai-jos.",
+    "target": "Estat de l'orari",
+    "lastApplied": "Darrièr estat definit",
+    "token": "Session de Teams",
+    "captured": "capturada",
+    "notCaptured": "pas capturada",
+    "resume": "Tornar prene l'automatizacion",
+    "resumeSent": "Represa mandada.",
+    "noTab": "Cap d'onglet de Teams es pas dobèrt.",
+    "debug": "Mòde de desbugatge",
+    "configure": "Orari e paramètres"
+  }
+}

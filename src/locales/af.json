@@ -1,0 +1,142 @@
+{
+  "ext": {
+    "name": "Teams Auto Presence",
+    "description": "Verander jou Microsoft Teams-teenwoordigheid volgens 'n skedule: werk, middagpouse en buite werksure."
+  },
+  "options": {
+    "title": "Instellings",
+    "enabled": "Geaktiveer",
+    "enabledHelp": "Skakel die outomatisering af sonder om die uitbreiding te verwyder. Teams bly soos dit is.",
+    "language": "Taal",
+    "languageAuto": "Volg die blaaier",
+    "languageUnreviewed": "Hierdie vertaling is nie deur iemand wat die taal praat nagegaan nie. Dit kan foute bevat.",
+    "languageReport": "Rapporteer 'n fout",
+    "languageEdit": "Verbeter dit in die lêer",
+    "debug": "Ontfoutlogboek",
+    "debugHelp": "Hou 'n logboek van wat die uitbreiding in Teams doen, wat in die Ontfoutlogboek-aansig gewys word, en skryf meer besonderhede na die konsole van die Teams-bladsy. By verstek af.",
+    "saved": "Gestoor.",
+    "navigation": "Afdelings van die instellings",
+    "about": "Oor"
+  },
+  "about": {
+    "text": "Verander jou Microsoft Teams-teenwoordigheid volgens 'n skedule, sodat jou status jou dag volg. Dit lees die sessietoken van Teams in die geheue om die teenwoordigheidsdiens van Teams te roep, en niks verlaat jou blaaier behalwe daardie oproep nie.",
+    "project": "Projek",
+    "source": "Bronkode",
+    "issues": "Rapporteer 'n probleem",
+    "privacy": "Privaatheidsbeleid",
+    "licence": "MIT-lisensie",
+    "version": "Weergawe :version",
+    "website": "Webwerf",
+    "support": "Ondersteun die stroom",
+    "madeBy": "Gemaak deur Stanislas Poisson (Zairakai)",
+    "profiles": "Vind my",
+    "footerTitle": "Oor die outeur",
+    "footerText": "Stanislas Poisson, senior fullstack-ontwikkelaar, bou die Zairakai-ekosisteem openlik en programmeer dit regstreeks op Twitch.",
+    "group": "Die Zairakai-groep"
+  },
+  "debug": {
+    "title": "Ontfoutlogboek",
+    "record": "Teken die joernaal op",
+    "on": "Die logboek is aan.",
+    "off": "Die joernaal is af. Niks word opgeneem nie.",
+    "clear": "Maak skoon",
+    "empty": "Nog niks aangeteken nie."
+  },
+  "appearance": {
+    "title": "Voorkoms",
+    "help": "Kleure, kontras, beweging en teks, sodat u so goed as moontlik sien en lees. Elke bladsy van die uitbreiding volg hierdie keuses.",
+    "themeLabel": "Tema",
+    "theme": {
+      "auto": "Volg die stelsel",
+      "light": "Lig",
+      "dark": "Donker"
+    },
+    "visionLabel": "Kleursig",
+    "vision": {
+      "standard": "Standaard",
+      "red-green": "Rooi-groen kleurblindheid",
+      "blue-yellow": "Blou-geel kleurblindheid",
+      "monochrome": "Geen kleur"
+    },
+    "contrastLabel": "Kontras",
+    "contrast": {
+      "auto": "Volg die stelsel",
+      "standard": "Standaard",
+      "high": "Hoog"
+    },
+    "motionLabel": "Beweging",
+    "motion": {
+      "auto": "Volg die stelsel",
+      "reduce": "Verminder"
+    },
+    "scaleLabel": "Teksgrootte",
+    "spacingLabel": "Teksspasiëring",
+    "spacing": {
+      "default": "Gewoon",
+      "wide": "Wyd",
+      "wcag": "Minimum van WCAG 1.4.12",
+      "widest": "Wydste"
+    },
+    "previewTitle": "Voorskou",
+    "previewHelp": "Só lyk die bladsye met u keuses. Elke verandering verskyn dadelik hier.",
+    "previewText": "Dit is 'n voorbeeldparagraaf om die teksgrootte en die spasie tussen letters, woorde en reëls te beoordeel.",
+    "previewLink": "'n Skakel",
+    "previewPrimary": "Hoofaksie",
+    "previewSecondary": "Ander aksie",
+    "palette": "Kleure",
+    "primary": "Primêr",
+    "success": "Sukses",
+    "warning": "Waarskuwing",
+    "error": "Fout",
+    "info": "Inligting",
+    "successText": "Die instelling is gestoor.",
+    "warningText": "Die uitbreiding sal herlaai.",
+    "errorText": "Die waarde is buite die reeks.",
+    "infoText": "Die verandering geld dadelik."
+  },
+  "status": {
+    "available": "Beskikbaar",
+    "busy": "Besig",
+    "doNotDisturb": "Moenie pla nie",
+    "beRightBack": "Is dadelik terug",
+    "away": "Weg",
+    "offline": "Vanlyn"
+  },
+  "schedule": {
+    "title": "Skedule",
+    "help": "Die status wat die uitbreiding in Teams stel vir elke deel van die dag. Op Saterdag en Sondag geld die status buite werksure die hele dag.",
+    "times": "Tye",
+    "workStart": "Begin van die dag",
+    "lunchStart": "Begin van die middagpouse",
+    "lunchEnd": "Einde van die middagpouse",
+    "workEnd": "Einde van die dag",
+    "order": "Die vier tye moet die volgorde van die dag volg.",
+    "statuses": "Statusse",
+    "duringWork": "Tydens werk",
+    "duringLunch": "Tydens die middagpouse",
+    "afterWork": "Buite werksure en naweek",
+    "afterWorkHelp": "Geld voor die begin van die dag, na die einde van die dag, en die hele dag op Saterdag en Sondag.",
+    "save": "Stoor",
+    "reset": "Stel terug na verstekwaardes",
+    "resetDone": "Die verstekwaardes is terug.",
+    "errorFill": "Vul al vier tye in.",
+    "errorOrder": "Die vier tye moet die volgorde van die dag volg: begin, begin middagpouse, einde middagpouse, einde."
+  },
+  "popup": {
+    "off": "Die outomatisering is af. Teams bly soos dit is.",
+    "accessNeeded": "Die uitbreiding het jou toestemming nodig om in Teams te werk (Firefox vra daarvoor in plaas daarvan om dit by installasie te gee).",
+    "grantAccess": "Laat toegang tot Teams toe",
+    "accessGranted": "Toegang verleen: herlaai jou Teams-oortjie.",
+    "paused": "Gepouseer: 'n verandering is in Teams gemaak. Die uitbreiding neem weer oor met die volgende verandering van die skedule, of dadelik met die knoppie hieronder.",
+    "target": "Status van die skedule",
+    "lastApplied": "Laaste status gestel",
+    "token": "Teams-sessie",
+    "captured": "vasgevang",
+    "notCaptured": "nie vasgevang nie",
+    "resume": "Hervat die outomatisering",
+    "resumeSent": "Hervat gestuur.",
+    "noTab": "Geen Teams-oortjie is oop nie.",
+    "debug": "Ontfoutmodus",
+    "configure": "Skedule en instellings"
+  }
+}

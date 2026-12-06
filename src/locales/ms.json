@@ -1,0 +1,142 @@
+{
+  "ext": {
+    "name": "Teams Auto Presence",
+    "description": "Menukar kehadiran Microsoft Teams anda mengikut jadual: kerja, rehat makan tengah hari dan di luar waktu bekerja."
+  },
+  "options": {
+    "title": "Tetapan",
+    "enabled": "Dihidupkan",
+    "enabledHelp": "Mematikan automasi tanpa membuang sambungan. Teams kekal seperti sedia ada.",
+    "language": "Bahasa",
+    "languageAuto": "Ikut pelayar",
+    "languageUnreviewed": "Terjemahan ini belum disemak oleh orang yang bertutur dalam bahasa itu. Ia mungkin mengandungi kesilapan.",
+    "languageReport": "Laporkan kesilapan",
+    "languageEdit": "Betulkan dalam fail",
+    "debug": "Log nyahpepijat",
+    "debugHelp": "Menyimpan log tentang apa yang dilakukan sambungan di Teams, dipaparkan dalam paparan Log nyahpepijat, dan menulis lebih banyak butiran dalam konsol halaman Teams. Dimatikan secara lalai.",
+    "saved": "Disimpan.",
+    "navigation": "Bahagian tetapan",
+    "about": "Perihal"
+  },
+  "about": {
+    "text": "Menukar kehadiran Microsoft Teams anda mengikut jadual, supaya status anda mengikut hari anda. Ia membaca token sesi Teams dalam memori untuk memanggil perkhidmatan kehadiran Teams, dan tiada apa-apa meninggalkan pelayar anda kecuali panggilan itu.",
+    "project": "Projek",
+    "source": "Kod sumber",
+    "issues": "Laporkan masalah",
+    "privacy": "Dasar privasi",
+    "licence": "Lesen MIT",
+    "version": "Versi :version",
+    "website": "Laman web",
+    "support": "Sokong strim",
+    "madeBy": "Dibuat oleh Stanislas Poisson (Zairakai)",
+    "profiles": "Cari saya",
+    "footerTitle": "Tentang pembuat",
+    "footerText": "Stanislas Poisson, pembangun fullstack kanan, membina ekosistem Zairakai secara terbuka dan memprogramnya secara langsung di Twitch.",
+    "group": "Kumpulan Zairakai"
+  },
+  "debug": {
+    "title": "Log nyahpepijat",
+    "record": "Rakam log",
+    "on": "Log dihidupkan.",
+    "off": "Log dimatikan. Tiada apa yang dirakam.",
+    "clear": "Kosongkan",
+    "empty": "Belum ada apa-apa direkodkan."
+  },
+  "appearance": {
+    "title": "Rupa",
+    "help": "Warna, kontras, gerakan dan teks, supaya anda dapat melihat dan membaca dengan sebaik mungkin. Setiap halaman sambungan mengikut pilihan ini.",
+    "themeLabel": "Tema",
+    "theme": {
+      "auto": "Ikut sistem",
+      "light": "Cerah",
+      "dark": "Gelap"
+    },
+    "visionLabel": "Penglihatan warna",
+    "vision": {
+      "standard": "Standard",
+      "red-green": "Buta warna merah-hijau",
+      "blue-yellow": "Buta warna biru-kuning",
+      "monochrome": "Tanpa warna"
+    },
+    "contrastLabel": "Kontras",
+    "contrast": {
+      "auto": "Ikut sistem",
+      "standard": "Standard",
+      "high": "Tinggi"
+    },
+    "motionLabel": "Gerakan",
+    "motion": {
+      "auto": "Ikut sistem",
+      "reduce": "Dikurangkan"
+    },
+    "scaleLabel": "Saiz teks",
+    "spacingLabel": "Jarak teks",
+    "spacing": {
+      "default": "Biasa",
+      "wide": "Lebar",
+      "wcag": "Minimum WCAG 1.4.12",
+      "widest": "Paling lebar"
+    },
+    "previewTitle": "Pratonton",
+    "previewHelp": "Beginilah rupa halaman dengan pilihan anda. Setiap perubahan dipaparkan di sini serta-merta.",
+    "previewText": "Ini ialah perenggan contoh untuk menilai saiz teks dan jarak antara huruf, perkataan dan baris.",
+    "previewLink": "Pautan",
+    "previewPrimary": "Tindakan utama",
+    "previewSecondary": "Tindakan lain",
+    "palette": "Warna",
+    "primary": "Utama",
+    "success": "Berjaya",
+    "warning": "Amaran",
+    "error": "Ralat",
+    "info": "Maklumat",
+    "successText": "Tetapan telah disimpan.",
+    "warningText": "Sambungan akan dimuat semula.",
+    "errorText": "Nilai berada di luar julat.",
+    "infoText": "Perubahan berkuat kuasa serta-merta."
+  },
+  "status": {
+    "available": "Tersedia",
+    "busy": "Sibuk",
+    "doNotDisturb": "Jangan ganggu",
+    "beRightBack": "Akan kembali sebentar lagi",
+    "away": "Tiada",
+    "offline": "Luar talian"
+  },
+  "schedule": {
+    "title": "Jadual",
+    "help": "Status yang ditetapkan oleh sambungan di Teams untuk setiap bahagian hari. Pada hari Sabtu dan Ahad, status di luar waktu bekerja terpakai sepanjang hari.",
+    "times": "Waktu",
+    "workStart": "Permulaan hari",
+    "lunchStart": "Permulaan rehat makan tengah hari",
+    "lunchEnd": "Penghujung rehat makan tengah hari",
+    "workEnd": "Penghujung hari",
+    "order": "Keempat-empat waktu mesti mengikut turutan hari.",
+    "statuses": "Status",
+    "duringWork": "Semasa bekerja",
+    "duringLunch": "Semasa rehat makan tengah hari",
+    "afterWork": "Di luar waktu bekerja dan hujung minggu",
+    "afterWorkHelp": "Terpakai sebelum permulaan hari, selepas penghujung hari, dan sepanjang hari pada hari Sabtu dan Ahad.",
+    "save": "Simpan",
+    "reset": "Tetapkan semula kepada nilai lalai",
+    "resetDone": "Nilai lalai telah kembali.",
+    "errorFill": "Isikan keempat-empat waktu.",
+    "errorOrder": "Keempat-empat waktu mesti mengikut turutan hari: permulaan, permulaan makan tengah hari, penghujung makan tengah hari, penghujung."
+  },
+  "popup": {
+    "off": "Automasi dimatikan. Teams kekal seperti sedia ada.",
+    "accessNeeded": "Sambungan memerlukan kebenaran anda untuk berfungsi di Teams (Firefox memintanya dan bukan memberikannya semasa pemasangan).",
+    "grantAccess": "Benarkan akses ke Teams",
+    "accessGranted": "Akses diberikan: muat semula tab Teams anda.",
+    "paused": "Dijeda: satu perubahan dibuat di Teams. Sambungan mengambil alih semula pada perubahan jadual seterusnya, atau serta-merta dengan butang di bawah.",
+    "target": "Status jadual",
+    "lastApplied": "Status terakhir ditetapkan",
+    "token": "Sesi Teams",
+    "captured": "ditangkap",
+    "notCaptured": "tidak ditangkap",
+    "resume": "Sambung semula automasi",
+    "resumeSent": "Sambung semula dihantar.",
+    "noTab": "Tiada tab Teams dibuka.",
+    "debug": "Mod nyahpepijat",
+    "configure": "Jadual dan tetapan"
+  }
+}

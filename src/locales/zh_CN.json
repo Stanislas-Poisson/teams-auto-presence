@@ -1,0 +1,142 @@
+{
+  "ext": {
+    "name": "Teams: 自动状态",
+    "description": "按日程切换你的 Microsoft Teams 状态：工作、午休和非工作时间。"
+  },
+  "options": {
+    "title": "设置",
+    "enabled": "已启用",
+    "enabledHelp": "关闭自动化而不删除扩展程序。Teams 保持原样。",
+    "language": "语言",
+    "languageAuto": "跟随浏览器",
+    "languageUnreviewed": "此翻译尚未经过母语人士审阅，可能存在错误。",
+    "languageReport": "报告错误",
+    "languageEdit": "在文件中修正",
+    "debug": "调试日志",
+    "debugHelp": "保留扩展程序在 Teams 中所做操作的日志，显示在调试日志视图中，并在 Teams 页面的控制台中写入更多详细信息。默认关闭。",
+    "saved": "已保存。",
+    "navigation": "设置分区",
+    "about": "关于"
+  },
+  "about": {
+    "text": "按日程切换你的 Microsoft Teams 状态，让状态跟随你的一天。它在内存中读取 Teams 会话令牌来调用 Teams 的状态服务，除这次调用外，没有任何内容离开你的浏览器。",
+    "project": "项目",
+    "source": "源代码",
+    "issues": "报告问题",
+    "privacy": "隐私政策",
+    "licence": "MIT 许可证",
+    "version": "版本 :version",
+    "website": "网站",
+    "support": "支持直播",
+    "madeBy": "作者：Stanislas Poisson (Zairakai)",
+    "profiles": "找到我",
+    "footerTitle": "关于作者",
+    "footerText": "资深 fullstack 开发者 Stanislas Poisson 公开构建 Zairakai 生态系统，并在 Twitch 上直播编写其代码。",
+    "group": "Zairakai 小组"
+  },
+  "debug": {
+    "title": "调试日志",
+    "record": "记录日志",
+    "on": "日志已开启。",
+    "off": "日志已关闭。不会记录任何内容。",
+    "clear": "清除",
+    "empty": "尚未记录任何内容。"
+  },
+  "appearance": {
+    "title": "外观",
+    "help": "颜色、对比度、动效和文字，让你看得更清楚、读得更舒适。扩展的每个页面都遵循这些选择。",
+    "themeLabel": "主题",
+    "theme": {
+      "auto": "跟随系统",
+      "light": "浅色",
+      "dark": "深色"
+    },
+    "visionLabel": "色彩感知",
+    "vision": {
+      "standard": "标准",
+      "red-green": "红绿色盲",
+      "blue-yellow": "蓝黄色盲",
+      "monochrome": "无色彩"
+    },
+    "contrastLabel": "对比度",
+    "contrast": {
+      "auto": "跟随系统",
+      "standard": "标准",
+      "high": "高"
+    },
+    "motionLabel": "动效",
+    "motion": {
+      "auto": "跟随系统",
+      "reduce": "减弱"
+    },
+    "scaleLabel": "文字大小",
+    "spacingLabel": "文字间距",
+    "spacing": {
+      "default": "默认",
+      "wide": "宽松",
+      "wcag": "WCAG 1.4.12 最低值",
+      "widest": "最宽"
+    },
+    "previewTitle": "预览",
+    "previewHelp": "页面在你的选择下就是这样。每次更改都会立即显示在这里。",
+    "previewText": "这是一段示例文字，用来评估文字大小以及字、词、行之间的间距。",
+    "previewLink": "链接",
+    "previewPrimary": "主要操作",
+    "previewSecondary": "其他操作",
+    "palette": "颜色",
+    "primary": "主色",
+    "success": "成功",
+    "warning": "警告",
+    "error": "错误",
+    "info": "信息",
+    "successText": "设置已保存。",
+    "warningText": "扩展程序将重新加载。",
+    "errorText": "数值超出范围。",
+    "infoText": "更改立即生效。"
+  },
+  "status": {
+    "available": "有空",
+    "busy": "忙碌",
+    "doNotDisturb": "请勿打扰",
+    "beRightBack": "马上回来",
+    "away": "离开",
+    "offline": "离线"
+  },
+  "schedule": {
+    "title": "日程",
+    "help": "扩展程序在 Teams 中为一天的每个时段设置的状态。周六和周日，非工作时间状态全天适用。",
+    "times": "时间",
+    "workStart": "一天开始",
+    "lunchStart": "午休开始",
+    "lunchEnd": "午休结束",
+    "workEnd": "一天结束",
+    "order": "四个时间必须遵循一天的顺序。",
+    "statuses": "状态",
+    "duringWork": "工作期间",
+    "duringLunch": "午休期间",
+    "afterWork": "非工作时间和周末",
+    "afterWorkHelp": "在一天开始前、一天结束后适用，周六和周日全天适用。",
+    "save": "保存",
+    "reset": "重置为默认值",
+    "resetDone": "已恢复默认值。",
+    "errorFill": "请填写全部四个时间。",
+    "errorOrder": "四个时间必须遵循一天的顺序：开始、午休开始、午休结束、结束。"
+  },
+  "popup": {
+    "off": "自动化已关闭。Teams 保持原样。",
+    "accessNeeded": "扩展程序需要你的许可才能在 Teams 中工作（Firefox 会询问，而不是在安装时授予）。",
+    "grantAccess": "允许访问 Teams",
+    "accessGranted": "已授予访问权限：请重新加载你的 Teams 标签页。",
+    "paused": "已暂停：在 Teams 中进行了更改。扩展程序将在日程下次更改时，或通过下方按钮立即重新接管。",
+    "target": "日程状态",
+    "lastApplied": "上次设置的状态",
+    "token": "Teams 会话",
+    "captured": "已捕获",
+    "notCaptured": "未捕获",
+    "resume": "恢复自动化",
+    "resumeSent": "已发送恢复。",
+    "noTab": "没有打开的 Teams 标签页。",
+    "debug": "调试模式",
+    "configure": "日程和设置"
+  }
+}

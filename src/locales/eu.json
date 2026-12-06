@@ -1,0 +1,142 @@
+{
+  "ext": {
+    "name": "Teams Auto Presence",
+    "description": "Microsoft Teams-eko zure presentzia aldatzen du ordutegi baten arabera: lana, bazkaltzeko etena eta lanorduetatik kanpo."
+  },
+  "options": {
+    "title": "Ezarpenak",
+    "enabled": "Gaituta",
+    "enabledHelp": "Automatizazioa desaktibatzen du hedapena kendu gabe. Teams dagoen bezala gelditzen da.",
+    "language": "Hizkuntza",
+    "languageAuto": "Jarraitu nabigatzaileari",
+    "languageUnreviewed": "Itzulpen hau ez du hizkuntza hitz egiten duen pertsona batek berrikusi. Akatsak izan ditzake.",
+    "languageReport": "Akats bat jakinarazi",
+    "languageEdit": "Zuzendu fitxategian",
+    "debug": "Arazketa-erregistroa",
+    "debugHelp": "Hedapenak Teams-en egiten duenaren erregistro bat gordetzen du, Arazketa-erregistroa ikuspegian erakusten da, eta xehetasun gehiago idazten ditu Teams orriaren kontsolan. Lehenespenez desaktibatuta.",
+    "saved": "Gordeta.",
+    "navigation": "Ezarpenen atalak",
+    "about": "Honi buruz"
+  },
+  "about": {
+    "text": "Microsoft Teams-eko zure presentzia aldatzen du ordutegi baten arabera, zure egoerak zure eguna jarrai dezan. Teams-en saio-tokena memorian irakurtzen du Teams-en presentzia-zerbitzua deitzeko, eta ez da deitze hori beste ezer irteten zure nabigatzailetik.",
+    "project": "Proiektua",
+    "source": "Iturburu-kodea",
+    "issues": "Arazo bat jakinarazi",
+    "privacy": "Pribatutasun-politika",
+    "licence": "MIT lizentzia",
+    "version": ":version bertsioa",
+    "website": "Webgunea",
+    "support": "Lagundu streama",
+    "madeBy": "Egilea: Stanislas Poisson (Zairakai)",
+    "profiles": "Aurkitu nazazu",
+    "footerTitle": "Egileari buruz",
+    "footerText": "Stanislas Poisson, fullstack garatzaile seniorra, Zairakai ekosistema irekian eraikitzen du eta Twitch-en zuzenean programatzen du.",
+    "group": "Zairakai taldea"
+  },
+  "debug": {
+    "title": "Arazketa-erregistroa",
+    "record": "Erregistroa grabatu",
+    "on": "Erregistroa aktibatuta dago.",
+    "off": "Erregistroa desaktibatuta dago. Ez da ezer grabatzen.",
+    "clear": "Garbitu",
+    "empty": "Oraindik ez da ezer erregistratu."
+  },
+  "appearance": {
+    "title": "Itxura",
+    "help": "Koloreak, kontrastea, mugimendua eta testua, ahalik eta hobekien ikusi eta irakurtzeko. Luzapenaren orri guztiek aukera hauek jarraitzen dituzte.",
+    "themeLabel": "Gaia",
+    "theme": {
+      "auto": "Jarraitu sistemari",
+      "light": "Argia",
+      "dark": "Iluna"
+    },
+    "visionLabel": "Koloreen ikusmena",
+    "vision": {
+      "standard": "Estandarra",
+      "red-green": "Gorri-berde daltonismoa",
+      "blue-yellow": "Urdin-hori daltonismoa",
+      "monochrome": "Kolorerik gabe"
+    },
+    "contrastLabel": "Kontrastea",
+    "contrast": {
+      "auto": "Jarraitu sistemari",
+      "standard": "Estandarra",
+      "high": "Altua"
+    },
+    "motionLabel": "Mugimendua",
+    "motion": {
+      "auto": "Jarraitu sistemari",
+      "reduce": "Murriztua"
+    },
+    "scaleLabel": "Testuaren tamaina",
+    "spacingLabel": "Testuaren tartea",
+    "spacing": {
+      "default": "Ohikoa",
+      "wide": "Zabala",
+      "wcag": "WCAG 1.4.12ren gutxienekoa",
+      "widest": "Zabalena"
+    },
+    "previewTitle": "Aurrebista",
+    "previewHelp": "Horrela ikusten dira orriak zure aukerekin. Aldaketa guztiak hemen ikusten dira berehala.",
+    "previewText": "Hau adibide-paragrafo bat da, testuaren tamaina eta letren, hitzen eta lerroen arteko tartea baloratzeko.",
+    "previewLink": "Esteka bat",
+    "previewPrimary": "Ekintza nagusia",
+    "previewSecondary": "Beste ekintza bat",
+    "palette": "Koloreak",
+    "primary": "Nagusia",
+    "success": "Arrakasta",
+    "warning": "Abisua",
+    "error": "Errorea",
+    "info": "Informazioa",
+    "successText": "Ezarpena gorde da.",
+    "warningText": "Hedapena berriro kargatuko da.",
+    "errorText": "Balioa tartetik kanpo dago.",
+    "infoText": "Aldaketa berehala aplikatzen da."
+  },
+  "status": {
+    "available": "Eskuragarri",
+    "busy": "Okupatuta",
+    "doNotDisturb": "Ez molestatu",
+    "beRightBack": "Berehala itzuliko naiz",
+    "away": "Kanpoan",
+    "offline": "Lineaz kanpo"
+  },
+  "schedule": {
+    "title": "Ordutegia",
+    "help": "Hedapenak Teams-en egunaren zati bakoitzerako ezartzen duen egoera. Larunbatetan eta igandeetan, lanorduetatik kanpoko egoerak egun osoan balio du.",
+    "times": "Orduak",
+    "workStart": "Egunaren hasiera",
+    "lunchStart": "Bazkaltzeko etenaren hasiera",
+    "lunchEnd": "Bazkaltzeko etenaren amaiera",
+    "workEnd": "Egunaren amaiera",
+    "order": "Lau orduek egunaren ordena jarraitu behar dute.",
+    "statuses": "Egoerak",
+    "duringWork": "Lanean",
+    "duringLunch": "Bazkaltzeko etenean",
+    "afterWork": "Lanorduetatik kanpo eta asteburua",
+    "afterWorkHelp": "Egunaren hasieraren aurretik, egunaren amaieraren ondoren eta larunbat eta igande osoan aplikatzen da.",
+    "save": "Gorde",
+    "reset": "Berrezarri lehenespenetara",
+    "resetDone": "Lehenespenak itzuli dira.",
+    "errorFill": "Bete lau orduak.",
+    "errorOrder": "Lau orduek egunaren ordena jarraitu behar dute: hasiera, bazkariaren hasiera, bazkariaren amaiera, amaiera."
+  },
+  "popup": {
+    "off": "Automatizazioa desaktibatuta dago. Teams dagoen bezala gelditzen da.",
+    "accessNeeded": "Hedapenak zure baimena behar du Teams-en lan egiteko (Firefox-ek eskatzen du, instalatzean eman beharrean).",
+    "grantAccess": "Baimendu Teams-erako sarbidea",
+    "accessGranted": "Sarbidea emana: kargatu berriro Teams fitxa.",
+    "paused": "Pausatuta: Teams-en aldaketa bat egin da. Hedapenak berriro hartuko du ordutegiaren hurrengo aldaketan edo berehala beheko botoiarekin.",
+    "target": "Ordutegiaren egoera",
+    "lastApplied": "Azken egoera ezarria",
+    "token": "Teams saioa",
+    "captured": "harrapatua",
+    "notCaptured": "harrapatu gabe",
+    "resume": "Jarraitu automatizazioarekin",
+    "resumeSent": "Jarraitzea bidalita.",
+    "noTab": "Ez dago Teams fitxarik irekita.",
+    "debug": "Arazketa modua",
+    "configure": "Ordutegia eta ezarpenak"
+  }
+}
