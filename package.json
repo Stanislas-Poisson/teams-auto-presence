@@ -71,7 +71,7 @@
     "@zairakai/js-dev-tools": "^4.11.1",
     "axe-core": "^4.14.1",
     "knip": "^6.52.0",
-    "sass": "^1.108.2",
+    "sass": "^2.3.0",
     "selenium-webdriver": "^4.54.0",
     "typescript": "^6.0.3",
     "vite": "^8.4.1",
