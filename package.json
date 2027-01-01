@@ -65,7 +65,7 @@
   "devDependencies": {
     "@types/chrome": "^0.3.10",
     "@types/node": "^26.6.11",
-    "@vitejs/plugin-vue": "^6.1.1",
+    "@vitejs/plugin-vue": "^6.1.2",
     "fflate": "^0.8.3",
     "@vitest/coverage-v8": "^5.1.2",
     "@zairakai/js-dev-tools": "^4.11.1",
